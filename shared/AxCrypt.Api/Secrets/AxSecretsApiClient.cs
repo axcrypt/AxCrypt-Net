@@ -42,7 +42,7 @@ namespace AxCrypt.Api
         {
             Uri resource = BaseUrl.PathCombine("secrets/get");
 
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("GET", resource, Timeout)).Free();
+            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("GET", resource, Timeout) { SendsPassphrase = true }).Free();
             ApiCaller.EnsureStatusOk(restResponse);
 
             EncryptedSecretApiModel userSecrets = Serializer.Deserialize<EncryptedSecretApiModel>(restResponse.Content);
@@ -69,7 +69,7 @@ namespace AxCrypt.Api
 
             Uri resource = BaseUrl.PathCombine("secrets/save");
             RestContent content = new RestContent(Serializer.Serialize(secretsModel));
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("POST", resource, Timeout, content)).Free();
+            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("POST", resource, Timeout, content) { SendsPassphrase = true }).Free();
             ApiCaller.EnsureStatusOk(restResponse);
 
             return Serializer.Deserialize<bool>(restResponse.Content);
@@ -158,7 +158,7 @@ namespace AxCrypt.Api
         {
             Uri resource = BaseUrl.PathCombine($"global/passwords/suggestion/{level}");
 
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest(resource, Timeout)).Free();
+            RestResponse restResponse = await Caller.RestAsync(new RestIdentity(), new RestRequest(resource, Timeout)).Free();
             ApiCaller.EnsureStatusOk(restResponse);
 
             PasswordSuggestion suggestedPassword = Serializer.Deserialize<PasswordSuggestion>(restResponse.Content);

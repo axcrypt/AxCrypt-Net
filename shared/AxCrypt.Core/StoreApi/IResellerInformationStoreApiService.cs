@@ -1,5 +1,8 @@
 ﻿using AxCrypt.Api.Model.Reseller;
 using AxCrypt.Api.Model.Reseller.Status;
+using System;
+using System.Collections.Generic;
+using System.Text;
 
 namespace AxCrypt.Core.StoreApi
 {

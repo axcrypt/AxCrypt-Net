@@ -36,7 +36,7 @@ namespace AxCrypt.Core.UI
 
         private static bool CheckUserDeviceExpiry(MultiFactorAuthApiModel authStatusApiModel, string currentDeviceInfo)
         {
-            if (authStatusApiModel.RememberUntil == null || string.IsNullOrEmpty(authStatusApiModel.UserDevice))
+            if (authStatusApiModel.RememberUntil == default || string.IsNullOrEmpty(authStatusApiModel.UserDevice))
             {
                 return false;
             }

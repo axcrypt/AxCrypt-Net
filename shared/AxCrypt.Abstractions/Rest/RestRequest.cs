@@ -17,6 +17,15 @@ namespace AxCrypt.Abstractions.Rest
 
         public Uri Url { get; private set; }
 
+        public RestAuthMode AuthMode { get; set; } = RestAuthMode.Bearer;
+
+        /// <summary>
+        /// Set on requests to endpoints that decrypt or re-encrypt the user's keys on the server, which the JWT alone cannot
+        /// unlock. The password is then sent in the X-AxCrypt-Passphrase header. Leave it off everywhere else, so the
+        /// password travels only where it is needed. Applies to <see cref="RestAuthMode.Bearer"/> requests only.
+        /// </summary>
+        public bool SendsPassphrase { get; set; }
+
         public RestRequest(string method, Uri url, TimeSpan timeout, RestContent content)
         {
             Method = method;

@@ -80,7 +80,7 @@ namespace AxCrypt.Api
 
             Uri resource = BaseUrl.PathCombine("usersv2/my/account");
 
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest(resource, Timeout)).Free();
+            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest(resource, Timeout) { SendsPassphrase = true }).Free();
             ApiCaller.EnsureStatusOk(restResponse);
 
             UserAccount userAccount = Serializer.Deserialize<UserAccount>(restResponse.Content);
@@ -91,7 +91,7 @@ namespace AxCrypt.Api
         {
             Uri resource = BaseUrl.PathCombine("users/my/account/keys/current");
 
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest(resource, Timeout)).Free();
+            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest(resource, Timeout) { SendsPassphrase = true }).Free();
             if (restResponse.StatusCode == HttpStatusCode.NotFound)
             {
                 return null;
@@ -107,7 +107,7 @@ namespace AxCrypt.Api
             Uri resource = BaseUrl.PathCombine("users/my/account");
 
             RestContent content = new RestContent(Serializer.Serialize(account));
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("PUT", resource, Timeout, content)).Free();
+            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("PUT", resource, Timeout, content) { SendsPassphrase = true }).Free();
             ApiCaller.EnsureStatusOk(restResponse);
         }
 
@@ -120,7 +120,7 @@ namespace AxCrypt.Api
             Uri resource = BaseUrl.PathCombine("users/my/account/keys");
 
             RestContent content = new RestContent(Serializer.Serialize(accountKeys));
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("PUT", resource, Timeout, content)).Free();
+            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("PUT", resource, Timeout, content) { SendsPassphrase = true }).Free();
             ApiCaller.EnsureStatusOk(restResponse);
         }
 
@@ -147,7 +147,7 @@ namespace AxCrypt.Api
 
             PasswordResetParameters passwordResetParameters = new PasswordResetParameters(newPassword, string.Empty);
             RestContent content = new RestContent(Serializer.Serialize(passwordResetParameters));
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("PUT", resource, Timeout, content)).Free();
+            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("PUT", resource, Timeout, content) { SendsPassphrase = true }).Free();
             ApiCaller.EnsureStatusOk(restResponse);
         }
 
@@ -228,7 +228,9 @@ namespace AxCrypt.Api
 
             Uri resource = BaseUrl.PathCombine("public/all/accounts/{0}/key".With(ApiCaller.PathSegmentEncode(userName)));
 
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest(resource, Timeout)).Free();
+            // The partner API authenticates with the account's API key (as the Basic password), not with a token.
+            RestRequest request = new RestRequest(resource, Timeout) { AuthMode = RestAuthMode.Basic };
+            RestResponse restResponse = await Caller.RestAsync(Identity, request).Free();
             ApiCaller.EnsureStatusOk(restResponse);
 
             AccountKey accountKey = Serializer.Deserialize<AccountKey>(restResponse.Content);
@@ -281,7 +283,9 @@ namespace AxCrypt.Api
 
             PasswordResetParameters passwordResetParameters = new PasswordResetParameters(Identity.Password, verification);
             RestContent content = new RestContent(Serializer.Serialize(passwordResetParameters));
-            RestResponse restResponse = await Caller.RestAsync(Identity, new RestRequest("PUT", resource, Timeout, content)).Free();
+            // The verification code authorises this call. The account has no usable password yet, so do not try to sign in with it.
+            RestRequest request = new RestRequest("PUT", resource, Timeout, content) { AuthMode = RestAuthMode.None };
+            RestResponse restResponse = await Caller.RestAsync(Identity, request).Free();
             ApiCaller.EnsureStatusOk(restResponse);
         }
 
