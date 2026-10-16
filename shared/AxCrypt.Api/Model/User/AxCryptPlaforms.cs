@@ -1,4 +1,8 @@
-﻿namespace AxCrypt.Api.Model.User
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace AxCrypt.Api.Model.User
 {
     public enum AxCryptPlaforms
     {

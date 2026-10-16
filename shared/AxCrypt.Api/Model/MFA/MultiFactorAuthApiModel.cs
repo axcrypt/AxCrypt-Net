@@ -29,7 +29,8 @@ namespace AxCrypt.Api.Model.MFA
         [JsonProperty("userdevice")]
         public string UserDevice { get; set; }
 
-        [JsonProperty("rememberuntil")]
+        // The server may send null when no device is remembered; it is then left at default(DateTime), which callers treat as null (no remember date).
+        [JsonProperty("rememberuntil", NullValueHandling = NullValueHandling.Ignore)]
         public DateTime RememberUntil { get; set; }
     }
 }

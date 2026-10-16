@@ -54,7 +54,7 @@ namespace AxCrypt.Core.Test
         {
             MultiFactorAuthApiModel model = JsonConvert.DeserializeObject<MultiFactorAuthApiModel>("{\"rememberuntil\":null}")!;
 
-            Assert.That(model.RememberUntil, Is.Null);
+            Assert.That(model.RememberUntil, Is.EqualTo(default(DateTime)), "a null from the server is ignored instead of failing the MFA status");
         }
     }
 }
