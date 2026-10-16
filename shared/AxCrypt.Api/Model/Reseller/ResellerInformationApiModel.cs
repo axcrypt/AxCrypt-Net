@@ -96,4 +96,19 @@ namespace AxCrypt.Api.Model.Reseller
         [JsonProperty("members")]
         public IEnumerable<ResellerMemberApiModel> Members { get; set; }
     }
+
+    public class ResellerDashboardApiModel
+    {
+        [JsonProperty("resellerId")]
+        public Guid ResellerId { get; set; }
+
+        [JsonProperty("businesscount")]
+        public int BusinessCount { get; set; }
+
+        [JsonProperty("membercount")]
+        public int MemberCount { get; set; }
+
+        [JsonProperty("rolecount")]
+        public int RoleCount { get; set; }
+    }
 }

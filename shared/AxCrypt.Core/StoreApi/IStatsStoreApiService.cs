@@ -32,6 +32,7 @@ namespace AxCrypt.Core.StoreApi
 
         Task<bool> RefreshCurrentUserListViewAsync(string userEmail);
 
+
         Task<AxCrypt.Abstractions.Rest.RestResponse> GetUserSignUpStatsAsync(RequestOptions requestOptions);
 
         Task<AxCrypt.Abstractions.Rest.RestResponse> GetActiveSubscriptionMetricsAsync(string userEmail);
