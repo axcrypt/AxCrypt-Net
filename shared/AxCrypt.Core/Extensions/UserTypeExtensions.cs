@@ -425,7 +425,7 @@ namespace AxCrypt.Core.Extensions
                 ActiveSubscriptionFromAppStore = highPriorityAccount.ActiveSubscriptionFromAppStore,
                 ActiveSubscriptionFromPlayStore = highPriorityAccount.ActiveSubscriptionFromPlayStore,
                 IsTrialActive = highPriorityAccount.IsTrialActive,
-                GroupMasterKeyPairs = highPriorityAccount.IsMasterKeyEnabled ? mergedMasterKeyPair : null,
+                GroupMasterKeyPairs = highPriorityAccount.IsMasterKeyEnabled ? mergedMasterKeyPair : new List<MasterKeyPairInfo>(),
                 IsMasterKeyEnabled = highPriorityAccount.IsMasterKeyEnabled,
                 BusinessAdmin = highPriorityAccount.BusinessAdmin,
                 HadAnyPaidSubscription = highPriorityAccount.HadAnyPaidSubscription,

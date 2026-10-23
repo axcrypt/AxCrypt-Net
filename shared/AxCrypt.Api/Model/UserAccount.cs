@@ -192,7 +192,7 @@ namespace AxCrypt.Api.Model
             {
                 return false;
             }
-            if (!GroupMasterKeyPairsOrEmpty.SequenceEqual(other.GroupMasterKeyPairsOrEmpty))
+            if (!(GroupMasterKeyPairs ?? Enumerable.Empty<MasterKeyPairInfo>()).SequenceEqual(other.GroupMasterKeyPairs ?? Enumerable.Empty<MasterKeyPairInfo>()))
             {
                 return false;
             }
@@ -224,7 +224,7 @@ namespace AxCrypt.Api.Model
 
         public override int GetHashCode()
         {
-            return UserName.GetHashCode() ^ SubscriptionLevel.GetHashCode() ^ LevelExpiration.GetHashCode() ^ AccountStatus.GetHashCode() ^ AccountKeys.Aggregate(0, (sum, ak) => sum ^ ak.GetHashCode()) ^ GroupMasterKeyPairsOrEmpty.Aggregate(0, (sum, mk) => sum ^ mk.GetHashCode());
+            return UserName.GetHashCode() ^ SubscriptionLevel.GetHashCode() ^ LevelExpiration.GetHashCode() ^ AccountStatus.GetHashCode() ^ AccountKeys.Aggregate(0, (sum, ak) => sum ^ ak.GetHashCode()) ^ (GroupMasterKeyPairs ?? Enumerable.Empty<MasterKeyPairInfo>()).Aggregate(0, (sum, ak) => sum ^ ak.GetHashCode());
         }
 
         /// <summary>
