@@ -189,7 +189,7 @@ namespace AxCrypt.Api.Model
             {
                 return false;
             }
-            if (GroupMasterKeyPairs != other.GroupMasterKeyPairs)
+            if (!GroupMasterKeyPairsOrEmpty.SequenceEqual(other.GroupMasterKeyPairsOrEmpty))
             {
                 return false;
             }
@@ -221,8 +221,14 @@ namespace AxCrypt.Api.Model
 
         public override int GetHashCode()
         {
-            return GroupMasterKeyPairs.GetHashCode() ^ AccountKeys.GetHashCode() ^ UserName.GetHashCode() ^ SubscriptionLevel.GetHashCode() ^ LevelExpiration.GetHashCode() ^ AccountStatus.GetHashCode() ^ AccountKeys.Aggregate(0, (sum, ak) => sum ^ ak.GetHashCode()) ^ GroupMasterKeyPairs.Aggregate(0, (sum, ak) => sum ^ ak.GetHashCode());
+            return UserName.GetHashCode() ^ SubscriptionLevel.GetHashCode() ^ LevelExpiration.GetHashCode() ^ AccountStatus.GetHashCode() ^ AccountKeys.Aggregate(0, (sum, ak) => sum ^ ak.GetHashCode()) ^ GroupMasterKeyPairsOrEmpty.Aggregate(0, (sum, mk) => sum ^ mk.GetHashCode());
         }
+
+        /// <summary>
+        /// Null and empty both mean "no group master key pairs" for equality purposes. The server sends an
+        /// empty list, while MergeWith sets null when master keys are disabled.
+        /// </summary>
+        private IEnumerable<MasterKeyPairInfo> GroupMasterKeyPairsOrEmpty => GroupMasterKeyPairs ?? Enumerable.Empty<MasterKeyPairInfo>();
 
         public static bool operator ==(UserAccount left, UserAccount right)
         {
