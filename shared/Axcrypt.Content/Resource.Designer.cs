@@ -108887,5 +108887,131 @@ namespace AxCrypt.Content {
                 return ResourceManager.GetString("ShareKeysNotIncludedInPlanMessage", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to There is no error report to show yet. AxCrypt has not recorded any errors for this account on this d....
+        /// </summary>
+        public static string ReportSnapshotEmptyText {
+            get {
+                return ResourceManager.GetString("ReportSnapshotEmptyText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The error report could not be opened..
+        /// </summary>
+        public static string ReportSnapshotOpenFailedText {
+            get {
+                return ResourceManager.GetString("ReportSnapshotOpenFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' was not recovered: no valid password was given..
+        /// </summary>
+        public static string TryBrokenFileNoPasswordText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileNoPasswordText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' could not be recovered ({1}). The encrypted original is untouched..
+        /// </summary>
+        public static string TryBrokenFileFailedText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' could not be recovered because the operation failed. The encrypted original is untouched..
+        /// </summary>
+        public static string TryBrokenFileExceptionText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileExceptionText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' was recovered, but saving the recovered copy '{1}' next to the original failed. The original e....
+        /// </summary>
+        public static string TryBrokenFileSaveFailedText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileSaveFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Recovered everything that could be decrypted from '{0}' and saved it as '{1}' next to the original. ....
+        /// </summary>
+        public static string TryBrokenFileSucceededText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileSucceededText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to File recovered..
+        /// </summary>
+        public static string TryBrokenFileSucceededAlertText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileSucceededAlertText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' verified OK. It opens with the given password and its integrity seal (HMAC) matches the conten....
+        /// </summary>
+        public static string VerifyFileSucceededText {
+            get {
+                return ResourceManager.GetString("VerifyFileSucceededText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to File verified..
+        /// </summary>
+        public static string VerifyFileSucceededAlertText {
+            get {
+                return ResourceManager.GetString("VerifyFileSucceededAlertText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' failed the integrity check. Its content does not match its integrity seal (HMAC), so the file ....
+        /// </summary>
+        public static string VerifyFileHmacFailedText {
+            get {
+                return ResourceManager.GetString("VerifyFileHmacFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' was not verified: no valid password was given..
+        /// </summary>
+        public static string VerifyFileNoPasswordText {
+            get {
+                return ResourceManager.GetString("VerifyFileNoPasswordText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to '{0}' could not be verified ({1})..
+        /// </summary>
+        public static string VerifyFileFailedText {
+            get {
+                return ResourceManager.GetString("VerifyFileFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The verification of '{0}' could not be completed because the operation failed..
+        /// </summary>
+        public static string VerifyFileExceptionText {
+            get {
+                return ResourceManager.GetString("VerifyFileExceptionText", resourceCulture);
+            }
+        }
     }
 }
