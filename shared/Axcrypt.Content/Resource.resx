@@ -37048,4 +37048,46 @@ no prompts. By default UI and all prompts are displayed.
   <data name="ShareKeysNotIncludedInPlanMessage" xml:space="preserve">
     <value>Sharing files with other people is not included in your plan. Please upgrade your plan to share files.</value>
   </data>
+  <data name="ReportSnapshotEmptyText" xml:space="preserve">
+    <value>There is no error report to show yet. AxCrypt has not recorded any errors for this account on this device.</value>
+  </data>
+  <data name="ReportSnapshotOpenFailedText" xml:space="preserve">
+    <value>The error report could not be opened.</value>
+  </data>
+  <data name="TryBrokenFileNoPasswordText" xml:space="preserve">
+    <value>'{0}' was not recovered: no valid password was given.</value>
+  </data>
+  <data name="TryBrokenFileFailedText" xml:space="preserve">
+    <value>'{0}' could not be recovered ({1}). The encrypted original is untouched.</value>
+  </data>
+  <data name="TryBrokenFileExceptionText" xml:space="preserve">
+    <value>'{0}' could not be recovered because the operation failed. The encrypted original is untouched.</value>
+  </data>
+  <data name="TryBrokenFileSaveFailedText" xml:space="preserve">
+    <value>'{0}' was recovered, but saving the recovered copy '{1}' next to the original failed. The original encrypted file is untouched — please try again.</value>
+  </data>
+  <data name="TryBrokenFileSucceededText" xml:space="preserve">
+    <value>Recovered everything that could be decrypted from '{0}' and saved it as '{1}' next to the original. The encrypted original is untouched.</value>
+  </data>
+  <data name="TryBrokenFileSucceededAlertText" xml:space="preserve">
+    <value>File recovered.</value>
+  </data>
+  <data name="VerifyFileSucceededText" xml:space="preserve">
+    <value>'{0}' verified OK. It opens with the given password and its integrity seal (HMAC) matches the content, so the file is intact.</value>
+  </data>
+  <data name="VerifyFileSucceededAlertText" xml:space="preserve">
+    <value>File verified.</value>
+  </data>
+  <data name="VerifyFileHmacFailedText" xml:space="preserve">
+    <value>'{0}' failed the integrity check. Its content does not match its integrity seal (HMAC), so the file has been changed or damaged. {1} may recover part of it.</value>
+  </data>
+  <data name="VerifyFileNoPasswordText" xml:space="preserve">
+    <value>'{0}' was not verified: no valid password was given.</value>
+  </data>
+  <data name="VerifyFileFailedText" xml:space="preserve">
+    <value>'{0}' could not be verified ({1}).</value>
+  </data>
+  <data name="VerifyFileExceptionText" xml:space="preserve">
+    <value>The verification of '{0}' could not be completed because the operation failed.</value>
+  </data>
 </root>
