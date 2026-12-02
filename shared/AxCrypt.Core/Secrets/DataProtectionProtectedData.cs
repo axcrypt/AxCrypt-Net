@@ -5,6 +5,8 @@ using Microsoft.AspNetCore.DataProtection;
 using System;
 using System.Security.Cryptography;
 
+using static AxCrypt.Abstractions.TypeResolve;
+
 namespace AxCrypt.Core.Secrets
 {
     /// <summary>
@@ -47,20 +49,9 @@ namespace AxCrypt.Core.Secrets
         /// <summary>
         /// True if the bytes are a Windows DPAPI blob, which cannot be decrypted off the Windows machine that made it.
         /// </summary>
-        public static bool IsWindowsDpapiBlob(byte[] data)
+        public static bool IsWindowsDpapiBlob(ReadOnlySpan<byte> data)
         {
-            if (data == null || data.Length < _dpapiBlobHeader.Length)
-            {
-                return false;
-            }
-            for (int i = 0; i < _dpapiBlobHeader.Length; ++i)
-            {
-                if (data[i] != _dpapiBlobHeader[i])
-                {
-                    return false;
-                }
-            }
-            return true;
+            return data.StartsWith(_dpapiBlobHeader);
         }
 
         /// <summary>
@@ -72,14 +63,9 @@ namespace AxCrypt.Core.Secrets
             {
                 return false;
             }
-            try
-            {
-                return IsWindowsDpapiBlob(Convert.FromBase64String(base64));
-            }
-            catch (FormatException)
-            {
-                return false;
-            }
+
+            byte[] decoded = new byte[base64.Length * 3 / 4];
+            return Convert.TryFromBase64String(base64, decoded, out int decodedLength) && IsWindowsDpapiBlob(decoded.AsSpan(0, decodedLength));
         }
 
         public byte[] Protect(byte[] userData, byte[] optionalEntropy = null)
@@ -104,12 +90,21 @@ namespace AxCrypt.Core.Secrets
                 return null;
             }
 
+            // Expected until the DPAPI key migration has converted it, and checked for by callers, so not worth reporting.
+            if (IsWindowsDpapiBlob(encryptedData))
+            {
+                return null;
+            }
+
             try
             {
                 return ProtectorFor(optionalEntropy).Unprotect(encryptedData);
             }
-            catch (CryptographicException)
+            catch (CryptographicException cex)
             {
+                // Wrong or missing key ring: worth reporting, since keys would otherwise look lost. Callers treat null as
+                // "not machine-protected".
+                New<IReport>().Exception(cex);
                 return null;
             }
         }
