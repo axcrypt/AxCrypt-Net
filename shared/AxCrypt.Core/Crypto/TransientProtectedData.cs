@@ -89,6 +89,15 @@ public class TransientProtectedData
         return protectedBytes;
     }
 
+    /// <summary>
+    /// Protects a string with a caller-supplied key. Read it back with <see cref="TryUnprotect(byte[], byte[], out string)"/>,
+    /// which decodes the same UTF-8 encoding.
+    /// </summary>
+    public byte[] Protect(string value, byte[] key)
+    {
+        return Protect(Encoding.UTF8.GetBytes(value), key);
+    }
+
     public byte[] Protect(byte[] userData, byte[] key)
     {
         key = key ?? _key;
@@ -129,7 +138,7 @@ public class TransientProtectedData
         }
         try
         {
-            value = Encoding.Unicode.GetString(bytes, 0, bytes.Length);
+            value = Encoding.UTF8.GetString(bytes, 0, bytes.Length);
         }
         catch
         {
