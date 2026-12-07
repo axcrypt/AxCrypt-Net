@@ -162,6 +162,9 @@ namespace AxCrypt.Api.Model
         [JsonProperty("registrationSignature")]
         public string RegistrationSignature { get; set; }
 
+        [JsonProperty("istrialactive")]
+        public bool IsTrialActive { get; set; } = false;
+
         public bool Equals(UserAccount other)
         {
             if ((object)other == null)
