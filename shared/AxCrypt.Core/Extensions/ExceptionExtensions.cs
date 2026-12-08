@@ -63,6 +63,18 @@ namespace AxCrypt.Core.Extensions
         public static async Task HandleApiExceptionAsync(this ApiException aex)
         {
             New<IReport>().Exception(aex);
+
+            if (aex is OfflineApiException oex)
+            {
+                // A timeout keeps the app online; ApiCaller switches offline after repeated timeouts. Any other offline
+                // error goes offline without a message, exactly as when the exception's constructor did it.
+                if (!oex.IsTimeout)
+                {
+                    New<AxCryptOnlineState>().IsOffline = true;
+                }
+                return;
+            }
+
             if (New<AxCryptOnlineState>().IsOffline)
             {
                 return;
