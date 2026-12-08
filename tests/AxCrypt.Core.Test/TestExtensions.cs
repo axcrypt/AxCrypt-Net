@@ -777,5 +777,23 @@ namespace AxCrypt.Core.Test
             Assert.That(existing[4], Is.EqualTo("B"), "Update with reversed elements");
             Assert.That(existing[5], Is.EqualTo("A"), "Update with reversed elements");
         }
+
+        [Test]
+        public static void TestUserAccountMergeWithKeepsTrialAndStoreFlags()
+        {
+            UserAccount remoteAccount = new UserAccount("user@example.com", SubscriptionLevel.Premium, new DateTime(2026, 12, 22, 0, 0, 0, DateTimeKind.Utc), AccountStatus.Verified, Offers.None, Array.Empty<AccountKey>())
+            {
+                IsTrialActive = true,
+                CanTryPlayStorePremiumTrial = true,
+                ActiveSubscriptionFromPlayStore = true,
+            };
+            UserAccount localAccount = new UserAccount("user@example.com", SubscriptionLevel.Free, DateTime.MaxValue, AccountStatus.Verified, Offers.None, Array.Empty<AccountKey>());
+
+            UserAccount mergedAccount = remoteAccount.MergeWith(localAccount);
+
+            Assert.That(mergedAccount.IsTrialActive, Is.True, "The server's trial flag must survive the merge with the local account.");
+            Assert.That(mergedAccount.CanTryPlayStorePremiumTrial, Is.True, "The server's Play trial eligibility must survive the merge.");
+            Assert.That(mergedAccount.ActiveSubscriptionFromPlayStore, Is.True, "The server's Play subscription flag must survive the merge.");
+        }
     }
 }
