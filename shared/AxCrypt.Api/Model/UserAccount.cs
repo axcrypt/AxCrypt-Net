@@ -129,10 +129,10 @@ namespace AxCrypt.Api.Model
         public bool IsMasterKeyEnabled { get; set; }
 
         [JsonProperty("masterKey")]
-        public MasterKeyPairInfo MasterKeyPair { get; set; }
+        public MasterKeyPairInfo? MasterKeyPair { get; set; }
 
         [JsonProperty("groupMasterKeys")]
-        public IEnumerable<MasterKeyPairInfo> GroupMasterKeyPairs { get; set; }
+        public IEnumerable<MasterKeyPairInfo>? GroupMasterKeyPairs { get; set; }
 
         public AccountSource AccountSource { get; set; }
 
@@ -146,13 +146,13 @@ namespace AxCrypt.Api.Model
         public bool IsTwoFactorEnabled { get; set; }
 
         [JsonProperty("twoFactorAuthInfo")]
-        public MultiFactorAuthApiModel TwoFactorAuthInfo { get; set; }
+        public MultiFactorAuthApiModel? TwoFactorAuthInfo { get; set; }
 
         [JsonProperty("isMultiFactorEnabled")]
         public bool IsMultiFactorEnabled { get; set; }
 
         [JsonProperty("multiFactorAuthInfo")]
-        public MultiFactorAuthApiModel MultiFactorAuthInfo { get; set; }
+        public MultiFactorAuthApiModel? MultiFactorAuthInfo { get; set; }
 
         [JsonProperty("signupfrom")]
         public string SignUpFrom { get; set; }
