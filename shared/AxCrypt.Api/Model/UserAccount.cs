@@ -142,6 +142,15 @@ namespace AxCrypt.Api.Model
         [JsonProperty("hadAnyPaidSubscription")]
         public bool HadAnyPaidSubscription { get; set; }
 
+        [JsonProperty("isTwoFactorEnabled")]
+        public bool IsTwoFactorEnabled { get; set; }
+
+        [JsonProperty("twoFactorAuthInfo")]
+        public MultiFactorAuthApiModel TwoFactorAuthInfo { get; set; }
+
+        [JsonProperty("isMultiFactorEnabled")]
+        public bool IsMultiFactorEnabled { get; set; }
+
         [JsonProperty("multiFactorAuthInfo")]
         public MultiFactorAuthApiModel MultiFactorAuthInfo { get; set; }
 
