@@ -26347,6 +26347,9 @@ A recipient is identified by the AxCrypt ID sign in email, but we do not send th
   <data name="KeySharedLocalFileMailSubject" xml:space="preserve">
     <value>{{user_email}} shared access to an encrypted file with you</value>
   </data>
+  <data name="KeySharedLocalFileMailSubject" xml:space="preserve">
+    <value>{{user_email}} shared access to an encrypted file with you</value>
+  </data>
   <data name="KeyShareGuideNoteParagraph" xml:space="preserve">
     <value>Small but important details you should know before sharing files.</value>
   </data>
@@ -33423,6 +33426,27 @@ Subject: AxCrypt Report Snapshot</value>
   </data>
   <data name="ResellerSubscriptionExpiredWarning" xml:space="preserve">
     <value>!!Your subscription has expired since {0}. Please contact &lt;a href="mailto:reseller@axcrypt.net"&gt;support&lt;/a&gt; to have it extended.</value>
+  </data>
+  <data name="ResellerUserInvitationMailBodyText" xml:space="preserve">
+    <value>Invitation details</value>
+  </data>
+  <data name="ResellerUserInvitationMailSubject" xml:space="preserve">
+    <value>You were added to {{reseller_company_name}}'s AxCrypt reseller account.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText1" xml:space="preserve">
+    <value>&lt;strong&gt;{{to_email}}&lt;/strong&gt; added your existing AxCrypt account to &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt;'s reseller account.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText2" xml:space="preserve">
+    <value>No action is needed</value>
+  </data>
+  <data name="ResellerUserInvitationMailText3" xml:space="preserve">
+    <value>Use your existing AxCrypt account to sign in and continue.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText4" xml:space="preserve">
+    <value>If you do not recognize this change, contact your reseller administrator.</value>
+  </data>
+  <data name="ResellerUserInvitationMailTitleText" xml:space="preserve">
+    <value>You were added to a reseller account</value>
   </data>
   <data name="ResellerUserInvitationMailBodyText" xml:space="preserve">
     <value>Invitation details</value>
