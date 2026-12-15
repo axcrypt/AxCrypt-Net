@@ -26291,6 +26291,9 @@ EU VAT Number SE556967618101</value>
   <data name="KeyPairOnDeviceDescription" xml:space="preserve">
     <value>Your key pair stays on this device. You can sync it later by signing in here once you have an online connection.</value>
   </data>
+  <data name="KeySharedCloudFileLinkMailSubject" xml:space="preserve">
+    <value>{{user_email}} shared an encrypted cloud file with you</value>
+  </data>
   <data name="KeyShareDesktopCarouselParagraph" xml:space="preserve">
     <value>You can download the AxCrypt app from &lt;span&gt;&lt;a href='/download/'&gt;our website.&lt;/span&gt;</value>
   </data>
@@ -26340,6 +26343,9 @@ EU VAT Number SE556967618101</value>
     <value>Add recipients to the list of people who you want to share this file with.
 
 A recipient is identified by the AxCrypt ID sign in email, but we do not send the file! Here you add the recipients' key to the file. You still have to share the actual file with the recipient afterwards.</value>
+  </data>
+  <data name="KeySharedLocalFileMailSubject" xml:space="preserve">
+    <value>{{user_email}} shared access to an encrypted file with you</value>
   </data>
   <data name="KeyShareGuideNoteParagraph" xml:space="preserve">
     <value>Small but important details you should know before sharing files.</value>
@@ -32795,6 +32801,27 @@ Please &lt;a href="mailto:premium@axcrypt.net"&gt;contact us&lt;/a&gt; and we wi
   <data name="ResellerPortalTitle" xml:space="preserve">
     <value>ResellerPortal</value>
   </data>
+  <data name="ResellerRegistrationMailBodyText" xml:space="preserve">
+    <value>Application details</value>
+  </data>
+  <data name="ResellerRegistrationMailSubject" xml:space="preserve">
+    <value>Your AxCrypt reseller application is under review...</value>
+  </data>
+  <data name="ResellerRegistrationMailText1" xml:space="preserve">
+    <value>Thank you, &lt;strong&gt;{{user_email}}&lt;/strong&gt;. Your reseller application was submitted successfully.</value>
+  </data>
+  <data name="ResellerRegistrationMailText2" xml:space="preserve">
+    <value>What happens next</value>
+  </data>
+  <data name="ResellerRegistrationMailText3" xml:space="preserve">
+    <value>An AxCrypt representative will review your application and approve it as soon as possible. We will email you when the review is complete.</value>
+  </data>
+  <data name="ResellerRegistrationMailText4" xml:space="preserve">
+    <value>If you did not submit this application, please contact AxCrypt Support.</value>
+  </data>
+  <data name="ResellerRegistrationMailTitleText" xml:space="preserve">
+    <value>We received your application</value>
+  </data>
   <data name="ResellerDashboardText" xml:space="preserve">
     <value>Dashboard</value>
   </data>
@@ -32905,6 +32932,9 @@ Subject: AxCrypt Report Snapshot</value>
   <data name="RequirementsTableDescription" xml:space="preserve">
     <value>AxCrypt is currently available on most major platforms. The table below shows all supported operating systems.</value>
   </data>
+  <data name="ResellerAccountText" xml:space="preserve">
+    <value>RESELLER ACCOUNT</value>
+  </data>
   <data name="ResellerApplicationAnnualRevenueLabel" xml:space="preserve">
     <value>Annual Revenue in EUR or USD</value>
   </data>
@@ -32943,6 +32973,27 @@ Subject: AxCrypt Report Snapshot</value>
   </data>
   <data name="ResellerApplicationVatLabel" xml:space="preserve">
     <value>VAT number and organization number (only for EU)</value>
+  </data>
+  <data name="ResellerApprovalInvitationMailSubject" xml:space="preserve">
+    <value>Your AxCrypt reseller application was approved</value>
+  </data>
+  <data name="ResellerApprovalMailBodyText" xml:space="preserve">
+    <value>Account details</value>
+  </data>
+  <data name="ResellerApprovalMailButtonText" xml:space="preserve">
+    <value>Activate reseller account</value>
+  </data>
+  <data name="ResellerApprovalMailText1" xml:space="preserve">
+    <value>Your reseller account for &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt; has been approved. Activate your account to get started.</value>
+  </data>
+  <data name="ResellerApprovalMailText2" xml:space="preserve">
+    <value>Getting started information is available in the &lt;a href="https://partner.axcrypt.net/reseller/" target="_blank" style="color: #48772c; text-decoration: underline; font-weight: 700"&gt;reseller guide&lt;/a&gt;</value>
+  </data>
+  <data name="ResellerApprovalMailText3" xml:space="preserve">
+    <value>For your security, only activate an account if you requested this reseller account.</value>
+  </data>
+  <data name="ResellerApprovalMailTitleText" xml:space="preserve">
+    <value>Your application was approved</value>
   </data>
   <data name="ResellerBenefitsHeading" xml:space="preserve">
     <value>Benefits of becoming an AxCrypt Reseller</value>
@@ -33322,6 +33373,48 @@ Subject: AxCrypt Report Snapshot</value>
   <data name="ResellerLinkLabel" xml:space="preserve">
     <value>Reseller</value>
   </data>
+  <data name="ResellerMemberInvitationMailBodyText" xml:space="preserve">
+    <value>Invitation details</value>
+  </data>
+  <data name="ResellerMemberInvitationMailButtonText" xml:space="preserve">
+    <value>Activate your account</value>
+  </data>
+  <data name="ResellerMemberInvitationMailSubject" xml:space="preserve">
+    <value>You were added to {{reseller_company_name}}'s AxCrypt reseller account.</value>
+  </data>
+  <data name="ResellerMemberInvitationMailText1" xml:space="preserve">
+    <value>&lt;strong&gt;{{user_email}}&lt;/strong&gt; invited you to join &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt;'s reseller account. Activate your AxCrypt account to get started.</value>
+  </data>
+  <data name="ResellerMemberInvitationMailText2" xml:space="preserve">
+    <value>Learn how to get started in the &lt;a href="https://partner.axcrypt.net/reseller/" target="_blank" style="color: #48772c; text-decoration: underline; font-weight: 700"&gt;reseller guide&lt;/a&gt;</value>
+  </data>
+  <data name="ResellerMemberInvitationMailText3" xml:space="preserve">
+    <value>Only activate this account if you recognize the reseller and the person who sent this invitation.</value>
+  </data>
+  <data name="ResellerMemberInvitationMailTitleText" xml:space="preserve">
+    <value>Activate your account</value>
+  </data>
+  <data name="ResellerMemberRemovedMailBodyText" xml:space="preserve">
+    <value>Access details</value>
+  </data>
+  <data name="ResellerMemberRemovedMailSubject" xml:space="preserve">
+    <value>You were removed from {{reseller_company_name}}'s AxCrypt reseller account</value>
+  </data>
+  <data name="ResellerMemberRemovedMailText1" xml:space="preserve">
+    <value>&lt;strong&gt;{{user_email}}&lt;/strong&gt; removed your access to &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt;'s reseller account.</value>
+  </data>
+  <data name="ResellerMemberRemovedMailText2" xml:space="preserve">
+    <value>Need assistance?</value>
+  </data>
+  <data name="ResellerMemberRemovedMailText3" xml:space="preserve">
+    <value>If you believe this change was made in error, contact your reseller administrator.</value>
+  </data>
+  <data name="ResellerMemberRemovedMailText4" xml:space="preserve">
+    <value>For account questions, use the support links below.</value>
+  </data>
+  <data name="ResellerMemberRemovedMailTitleText" xml:space="preserve">
+    <value>You were removed from a reseller account</value>
+  </data>
   <data name="ResellerRevenueText1" xml:space="preserve">
     <value>Download rich media kit and promotional material</value>
   </data>
@@ -33330,6 +33423,27 @@ Subject: AxCrypt Report Snapshot</value>
   </data>
   <data name="ResellerSubscriptionExpiredWarning" xml:space="preserve">
     <value>!!Your subscription has expired since {0}. Please contact &lt;a href="mailto:reseller@axcrypt.net"&gt;support&lt;/a&gt; to have it extended.</value>
+  </data>
+  <data name="ResellerUserInvitationMailBodyText" xml:space="preserve">
+    <value>Invitation details</value>
+  </data>
+  <data name="ResellerUserInvitationMailSubject" xml:space="preserve">
+    <value>You were added to {{reseller_company_name}}'s AxCrypt reseller account.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText1" xml:space="preserve">
+    <value>&lt;strong&gt;{{to_email}}&lt;/strong&gt; added your existing AxCrypt account to &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt;'s reseller account.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText2" xml:space="preserve">
+    <value>No action is needed</value>
+  </data>
+  <data name="ResellerUserInvitationMailText3" xml:space="preserve">
+    <value>Use your existing AxCrypt account to sign in and continue.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText4" xml:space="preserve">
+    <value>If you do not recognize this change, contact your reseller administrator.</value>
+  </data>
+  <data name="ResellerUserInvitationMailTitleText" xml:space="preserve">
+    <value>You were added to a reseller account</value>
   </data>
   <data name="ResellingLabel" xml:space="preserve">
     <value>Reselling</value>
