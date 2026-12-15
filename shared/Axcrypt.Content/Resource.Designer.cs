@@ -1330,6 +1330,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Too many attempts, so your account is locked for 10 minutes. Wait 10 minutes, then try again with the same verification code..
+        /// </summary>
+        public static string ActivateErrorLockedOut {
+            get {
+                return ResourceManager.GetString("ActivateErrorLockedOut", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Password reset failed. A password reset request has not been made for this AxCrypt ID..
         /// </summary>
         public static string ActivateErrorNoRequest {

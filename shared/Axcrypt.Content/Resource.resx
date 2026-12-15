@@ -534,6 +534,9 @@
   <data name="ActivateErrorEmailOrCode" xml:space="preserve">
     <value>The provided e-mail or verification code is incorrect.</value>
   </data>
+  <data name="ActivateErrorLockedOut" xml:space="preserve">
+    <value>Too many attempts, so your account is locked for 10 minutes. Wait 10 minutes, then try again with the same verification code.</value>
+  </data>
   <data name="ActivateErrorNoRequest" xml:space="preserve">
     <value>Password reset failed. A password reset request has not been made for this AxCrypt ID.</value>
   </data>
