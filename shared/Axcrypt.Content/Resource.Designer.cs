@@ -24,15 +24,6 @@ namespace AxCrypt.Content {
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     public class Resource {
         
-        /// <summary>
-        ///   Looks up a localized string similar to 14-days trial.
-        /// </summary>
-        public static string _14DaysTrialText {
-            get {
-                return ResourceManager.GetString("14DaysTrialText", resourceCulture);
-            }
-        }
-        
         private static global::System.Resources.ResourceManager resourceMan;
         
         private static global::System.Globalization.CultureInfo resourceCulture;
@@ -66,6 +57,15 @@ namespace AxCrypt.Content {
             }
             set {
                 resourceCulture = value;
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 14-days trial.
+        /// </summary>
+        public static string _14DaysTrialText {
+            get {
+                return ResourceManager.GetString("14DaysTrialText", resourceCulture);
             }
         }
         
@@ -1570,6 +1570,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Activate Viewer Account.
+        /// </summary>
+        public static string ActivateViewerAccountButton {
+            get {
+                return ResourceManager.GetString("ActivateViewerAccountButton", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to We sent you an email at {0}.
         /// </summary>
         public static string ActivationCodeSentMessage {
@@ -2417,16 +2426,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to After sign in, your selected plan is loaded into the purchase view for your verified account.
-        ///Credentials are posted through the existing MVC login action. Subscription activation still requires the server-side verified account flow..
-        /// </summary>
-        public static string PlanLoadedAfterSignInText {
-            get {
-                return ResourceManager.GetString("PlanLoadedAfterSignInText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to You agree to our.
         /// </summary>
         public static string AgreeOurText {
@@ -2522,15 +2521,6 @@ namespace AxCrypt.Content {
         public static string AllEncryptionIsLocalMessage {
             get {
                 return ResourceManager.GetString("AllEncryptionIsLocalMessage", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to All encryption is &lt;strong&gt;local&lt;/strong&gt; - we never see your files.
-        /// </summary>
-        public static string LocalEncryptionNoticeText {
-            get {
-                return ResourceManager.GetString("LocalEncryptionNoticeText", resourceCulture);
             }
         }
         
@@ -3102,16 +3092,6 @@ namespace AxCrypt.Content {
         public static string AreYouSureText {
             get {
                 return ResourceManager.GetString("AreYouSureText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Are you sure you want to cancel subscription?
-        ///GooglePayment.
-        /// </summary>
-        public static string CancelGoogleSubscriptionConfirmText {
-            get {
-                return ResourceManager.GetString("CancelGoogleSubscriptionConfirmText", resourceCulture);
             }
         }
         
@@ -5732,6 +5712,24 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to ← Back to Premium.
+        /// </summary>
+        public static string BackToPremiumButton {
+            get {
+                return ResourceManager.GetString("BackToPremiumButton", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Back to sign in.
+        /// </summary>
+        public static string BackToSignInText {
+            get {
+                return ResourceManager.GetString("BackToSignInText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Back to.
         /// </summary>
         public static string BacktoText {
@@ -5759,21 +5757,21 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Batch encrypt multiple files at once.
+        /// </summary>
+        public static string BatchEncryptMultiplePopup {
+            get {
+                return ResourceManager.GetString("BatchEncryptMultiplePopup", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Batch encrypt / decrypt folders
         ///Password Manager.
         /// </summary>
         public static string BatchFolderEncryptionText {
             get {
                 return ResourceManager.GetString("BatchFolderEncryptionText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Batch encrypt multiple files at once.
-        /// </summary>
-        public static string BatchEncryptMultiplePopup {
-            get {
-                return ResourceManager.GetString("BatchEncryptMultiplePopup", resourceCulture);
             }
         }
         
@@ -5958,7 +5956,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Select &lt;strong&gt;“Apply”&lt;/&lt;strong&gt;..
+        ///   Looks up a localized string similar to Select &lt;strong&gt;“Apply”&lt;/strong&gt;..
         /// </summary>
         public static string BetaQuickGuidesParaStep14 {
             get {
@@ -30483,6 +30481,708 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Switch from Complicated Encryption to Faster, Smoother File Protection with AxCrypt.
+        /// </summary>
+        public static string Blog_HTEFL2_Conclusion_Heading {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Conclusion_Heading", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Ditch clunky workflows. Encrypt files with a simple, streamlined process using AxCrypt..
+        /// </summary>
+        public static string Blog_HTEFL2_Conclusion_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Conclusion_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;a href=&apos;https://axcrypt.net/download/&apos;&gt;&lt;strong&gt;Download AxCrypt&lt;/strong&gt;&lt;/a&gt; for Linux. Secure files in seconds with a straightforward workflow..
+        /// </summary>
+        public static string Blog_HTEFL2_Conclusion_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Conclusion_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;a href=&apos;https://account.axcrypt.net/en/Home/Login&apos;&gt;&lt;strong&gt;Create an account, verify, and start your free trial&lt;/strong&gt;&lt;/a&gt;..
+        /// </summary>
+        public static string Blog_HTEFL2_Conclusion_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Conclusion_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Encrypt and share without friction..
+        /// </summary>
+        public static string Blog_HTEFL2_Conclusion_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Conclusion_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to When it matters, choose a plan that gives you the protection and control you need..
+        /// </summary>
+        public static string Blog_HTEFL2_Conclusion_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Conclusion_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Get started today!.
+        /// </summary>
+        public static string Blog_HTEFL2_Conclusion_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Conclusion_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Simply put, Linux file encryption secures data at rest and in transit by implementing native tools for both individual files and full-disk encryption (FDE). It uses the process of converting readable data into unreadable data using cryptographic keys so that only authorised users with the appropriate keys can access it. This way, sensitive data is protected from malicious actors while files are being stored or shared..
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to And that gap is perfectly bridged by AxCrypt with a granular approach to security..
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text10 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text10", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;b&gt;&lt;em&gt;Why is Linux file encryption important?&lt;/em&gt;&lt;/b&gt;.
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to In plain and simple terms, data is always travelling or being formatted. It travels across devices and networks and is exchanged between users, viewers, and channels. When Linux file encryption is not applied and you rely on basic platform protections, your files may be more exposed in the event of a breach..
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to There are plenty of Linux privacy tools in the cybersecurity software market. Tools like GPG, OpenSSL, LUKS, VeraCrypt, and eCryptfs are widely adopted for data protection, but building a strong foundation at the granular level is just as important as system-level data protection..
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Because when you look at Linux file encryption when it is NOT in practice:&lt;/strong&gt;.
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - Files are decrypted and left behind by accident but never automatically re-encrypted when you exit the application or shut down your system..
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - Copies are shared and created, but without security..
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text7 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text7", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - While working under pressure or under a time crunch, security steps are often forgotten..
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text8 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text8", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - While encryption at its core is supposed to minimise risks, when it becomes a manual procedure, protection can become inconsistent or lax..
+        /// </summary>
+        public static string Blog_HTEFL2_H1_Text9 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H1_Text9", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 1. Log in with your registered AxCrypt email ID and password..
+        /// </summary>
+        public static string Blog_HTEFL2_H2_SH1_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H2_SH1_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 2. Click &apos;Secure&apos; to open the file selection window..
+        /// </summary>
+        public static string Blog_HTEFL2_H2_SH1_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H2_SH1_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 3. Select the file to encrypt and click Open..
+        /// </summary>
+        public static string Blog_HTEFL2_H2_SH1_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H2_SH1_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 4. The file appears in the recent files section, encrypted by AxCrypt..
+        /// </summary>
+        public static string Blog_HTEFL2_H2_SH1_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H2_SH1_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to How to Encrypt Files on Linux with AxCrypt.
+        /// </summary>
+        public static string Blog_HTEFL2_H2_SubHeading1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H2_SubHeading1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 3 Simple Ways to Decrypt Your AxCrypt-Encrypted File.
+        /// </summary>
+        public static string Blog_HTEFL2_H2_SubHeading2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H2_SubHeading2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to To encrypt files on your Linux system, install the latest version from the website..
+        /// </summary>
+        public static string Blog_HTEFL2_H2_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H2_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;a href=&apos;https://axcrypt.net/download/&apos;&gt;&lt;strong&gt;Click here to install.&lt;/strong&gt;&lt;/a&gt;.
+        /// </summary>
+        public static string Blog_HTEFL2_H2_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H2_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to GPG is a free, open-source Linux command-line tool for encryption. It follows the OpenPGP standard, allowing users to encrypt, decrypt, and sign files or emails. It supports strong AES-256 encryption and both password-based and public/private key encryption. It is a powerful tool, but its flexibility also introduces complexity..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH1_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH1_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;But here is where it falls short:&lt;/strong&gt;.
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH1_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH1_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - The GPG file encryption Linux tool can be difficult to master. It works via the command line and involves &lt;a href=&apos;https://axcrypt.net/features/#:~:text=Key%20Sharing,their%20own%20password&apos;&gt;&lt;strong&gt;key management&lt;/strong&gt;&lt;/a&gt;, such as generating, importing, signing, and exporting keys. This can be tricky for beginners, with little margin for error when handling sensitive data daily..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH1_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH1_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - The &lt;a href=&apos;https://axcrypt.net/features/#:~:text=Lightweight,in%20a%20session.&apos;&gt;&lt;strong&gt;user interface&lt;/strong&gt;&lt;/a&gt; for GPG file encryption on Linux can feel clunky and confusing to beginners. Although secure, its command-line interface requires users to understand a range of commands..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH1_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH1_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - GPG encryption creates an encrypted output file but generally leaves the original file unencrypted on the drive. If users assume it has been securely &lt;a href=&apos;https://axcrypt.net/features/#:~:text=File%20Wipe,Safe%20removal%20of%20files&apos;&gt;&lt;strong&gt;deleted&lt;/strong&gt;&lt;/a&gt;, this can pose a security risk..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH1_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH1_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - GPG supports modern cryptographic algorithms, but the security of a particular implementation depends on the algorithms and configuration selected. Users must manage these choices carefully..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH1_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH1_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bottom line: GPG is not a broken security measure. However, its manual workflows can be burdensome. Security should be easy to implement and difficult to compromise, and modern data security tools like AxCrypt aim to bridge this usability gap..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH1_Text7 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH1_Text7", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to OpenSSL is a Linux data security tool and a secure, open-source cryptography toolkit that supports SSL and TLS protocols for encrypted communication and data transmission. It is widely used for securing network connections, including HTTPS and VPNs, and can also encrypt files using symmetric algorithms such as AES and ChaCha20. It supports asymmetric cryptography, including RSA and ECC, as well as digital certificate management through X.509..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to While the underlying infrastructure is powerful, OpenSSL&apos;s command-line encryption capabilities may not be the most suitable option for everyday file encryption and long-term file management..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Here is why OpenSSL comes with both respect and caution.&lt;/strong&gt;.
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - OpenSSL has historically experienced serious security vulnerabilities. One of the most widely known was &lt;a href=&apos;https://en.wikipedia.org/wiki/Heartbleed&apos;&gt;&lt;strong&gt;Heartbleed (2014)&lt;/strong&gt;&lt;/a&gt;, which allowed attackers to read portions of server memory and potentially obtain sensitive information, including private keys..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - More recent vulnerabilities, such as CVE-2022-3602, a buffer overflow flaw, have also highlighted the importance of keeping OpenSSL updated and correctly configured..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - The OpenSSL &lt;code&gt;enc&lt;/code&gt; command is primarily a low-level encryption utility. It is useful for specific cryptographic tasks but lacks the file-management and workflow features of dedicated file encryption software..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to - On January 27, 2026, OpenSSL announced security updates addressing multiple vulnerabilities, including CVE-2025-15467, a high-severity stack buffer overflow vulnerability in CMS AuthEnvelopedData parsing..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text7 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text7", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to OpenSSL is not inherently a bad tool. It is a powerful cryptographic toolkit, but its command-line encryption functions require careful handling and are not designed to provide a complete everyday file encryption workflow..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text8 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text8", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to It is an excellent tool for cryptographic operations and testing, but it requires careful configuration and maintenance. This difference between cryptographic capability and everyday usability is an important consideration when choosing a file encryption solution..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SH2_Text9 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SH2_Text9", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to What Is GPG File Encryption in Linux?.
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SubHeading1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SubHeading1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to What Is OpenSSL Encryption in Linux?.
+        /// </summary>
+        public static string Blog_HTEFL2_H3_SubHeading2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_SubHeading2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Linux data security tools, such as GPG and OpenSSL, play a crucial role in securing sensitive files. However, while they are designed to be technically robust, they rely heavily on manual encryption workflows. This can introduce operational risks, especially as social engineering attacks and data loss or breaches caused by human error remain concerns..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Let&apos;s break it down and see where Linux data security can fall short..
+        /// </summary>
+        public static string Blog_HTEFL2_H3_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H3_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;table style=&apos;width:100%; border-collapse:collapse; border:1px solid black;&apos;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th style=&apos;border:1px solid black; padding:8px;&apos;&gt;Capability&lt;/th&gt;&lt;th style=&apos;border:1px solid black; padding:8px;&apos;&gt;GPG (GNU Privacy Guard)&lt;/th&gt;&lt;th style=&apos;border:1px solid black; padding:8px;&apos;&gt;OpenSSL&lt;/th&gt;&lt;th style=&apos;border:1px solid black; padding:8px;&apos;&gt;ZIP / TAR Encryption&lt;/th&gt;&lt;th style=&apos;border:1px solid black; padding:8px;&apos;&gt;AxCrypt&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&apos;border:1px solid black; padding:8px;&apos;&gt;Primary Design [rest of string was truncated]&quot;;.
+        /// </summary>
+        public static string Blog_HTEFL2_H4_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H4_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AxCrypt offers practical Linux file encryption for distributions that individuals, developers, and teams use daily. Ubuntu, Debian, and Linux Mint users can install it via the official .deb package, while Red Hat Enterprise Linux 8 and later are supported with a dedicated RPM package..
+        /// </summary>
+        public static string Blog_HTEFL2_H5_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H5_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This eliminates the need for Wine, Mono, or workaround setups that previously made .axx files difficult to handle. Instead of managing complex key pairs or fragile commands common with GPG and OpenSSL, AxCrypt uses AES-256 encryption with a zero-knowledge model, simple key sharing, and an integrated password manager. This reduces manual steps and helps lower the risk of human error in daily workflows..
+        /// </summary>
+        public static string Blog_HTEFL2_H5_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H5_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Existing .axx files created on Windows or macOS remain compatible, allowing encrypted data to move across supported devices without conversion. Download the correct package for your distribution to add file encryption to your Linux environment without disrupting your workflow..
+        /// </summary>
+        public static string Blog_HTEFL2_H5_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H5_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Linux is a powerful operating system, but power without a plan and a strategy can amplify risks..
+        /// </summary>
+        public static string Blog_HTEFL2_H6_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H6_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to GPG and OpenSSL provide powerful cryptographic capabilities, but their use for everyday file protection can require more precision, time, and expertise. A mistake while handling keys, an incorrect command, or a broken workflow can expose sensitive data..
+        /// </summary>
+        public static string Blog_HTEFL2_H6_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H6_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This is an operational risk rather than simply a tool-based problem..
+        /// </summary>
+        public static string Blog_HTEFL2_H6_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H6_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Now that you have learnt how to encrypt files on Linux, it is time to consider how encryption can become part of your everyday workflows..
+        /// </summary>
+        public static string Blog_HTEFL2_H6_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H6_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AxCrypt offers AES-256 encryption with a user-friendly workflow, file protection, key management, and secure sharing. It reduces command-line friction and simplifies file encryption for individuals and teams..
+        /// </summary>
+        public static string Blog_HTEFL2_H6_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H6_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to For users looking to protect data in real-world environments, AxCrypt provides an alternative to manually managed encryption workflows..
+        /// </summary>
+        public static string Blog_HTEFL2_H6_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_H6_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to What Is Linux File Encryption?.
+        /// </summary>
+        public static string Blog_HTEFL2_Heading1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Heading1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to How to Encrypt Files on Linux Using AxCrypt.
+        /// </summary>
+        public static string Blog_HTEFL2_Heading2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Heading2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Native Linux Data Security Tools (and Why You Need Stronger Protection by 2026).
+        /// </summary>
+        public static string Blog_HTEFL2_Heading3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Heading3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Native Tools vs. Encryption Software.
+        /// </summary>
+        public static string Blog_HTEFL2_Heading4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Heading4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Native Support for Ubuntu, Red Hat, and Linux Mint.
+        /// </summary>
+        public static string Blog_HTEFL2_Heading5 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Heading5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Why You Must Use AxCrypt for Linux File Encryption.
+        /// </summary>
+        public static string Blog_HTEFL2_Heading6 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Heading6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Method 1:&lt;/strong&gt;.
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 2. Choose &apos;Stop Securing and Remove from the list.&apos;.
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text10 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text10", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 1. Click &apos;Stop Secure&apos;..
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 2. Select the encrypted file you want to decrypt in the file selection window..
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 3. Your file is decrypted..
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Method 2:&lt;/strong&gt;.
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 1. In the application, under recent files, select the file you want to decrypt and click &apos;Stop Securing&apos;..
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 2. Your file is decrypted..
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text7 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text7", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Method 3:&lt;/strong&gt;.
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text8 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text8", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 1. In the application, under recent files, select the file you want to decrypt and right-click it..
+        /// </summary>
+        public static string Blog_HTEFL2_SH2_H2_Text9 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_SH2_H2_Text9", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Learn how to encrypt files on Linux in 2026 using AxCrypt, GPG, and OpenSSL. Explore the differences between native encryption tools and modern file encryption software, and discover how AxCrypt simplifies file protection, key management, and secure sharing..
+        /// </summary>
+        public static string Blog_HTEFL2_Summary {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Summary", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Linux built-in encryption tools have long been in demand for strong data protection, whether at rest or in transit. But what about data in use?.
+        /// </summary>
+        public static string Blog_HTEFL2_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This is where traditional data security and measures tend to fall short..
+        /// </summary>
+        public static string Blog_HTEFL2_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Because, truth be told, you may have the best encryption tools on the market, or even the built-in Linux encryption tools, but it doesn&apos;t end with just locking your files. It&apos;s about what happens after you have opened, edited, shared, and moved the files around in your workflows..
+        /// </summary>
+        public static string Blog_HTEFL2_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This junction—&apos;in use&apos;—is where tools like GPG and OpenSSL file encryption fall short..
+        /// </summary>
+        public static string Blog_HTEFL2_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;The problem lies exactly here:&lt;/strong&gt; a manual process that is completely dependent on user discipline, where a single misstep can expose sensitive data. This is where even the best Linux file protection tools, including OpenSSL and GPG, which do an excellent job of protecting data and information, can fall short..
+        /// </summary>
+        public static string Blog_HTEFL2_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to How to Encrypt Files on Linux in 2026: AxCrypt vs. Native Tools.
+        /// </summary>
+        public static string Blog_HTEFL2_Title {
+            get {
+                return ResourceManager.GetString("Blog_HTEFL2_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Download AxCrypt Free for 14 Days.
         /// </summary>
         public static string Blog_HTEFOWAWA_Conclusion_Heading {
@@ -36203,6 +36903,483 @@ namespace AxCrypt.Content {
         public static string Blog_PECA_Title {
             get {
                 return ResourceManager.GetString("Blog_PECA_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to It Is Time That You Adopted Layered Security Practices..
+        /// </summary>
+        public static string Blog_PMVET_Conclusion_Heading {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Conclusion_Heading", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to From sensitive contracts, financial models, client data, internal reports, intellectual property, proprietary information, source code and more, your files don&apos;t just need access controls, but they need cryptographic protection on a granular level..
+        /// </summary>
+        public static string Blog_PMVET_Conclusion_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Conclusion_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We add that missing layer..
+        /// </summary>
+        public static string Blog_PMVET_Conclusion_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Conclusion_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to With powerful AES-256 encryption, seamless cloud integration, and secure key sharing built for real-world workflows, AxCrypt makes file-level security practical, easy and not complicated..
+        /// </summary>
+        public static string Blog_PMVET_Conclusion_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Conclusion_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If you are serious about reducing your data risks and building a layered security approach, don&apos;t just stop at authentication..
+        /// </summary>
+        public static string Blog_PMVET_Conclusion_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Conclusion_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;a href=&apos;https://axcrypt.net/download/&apos;&gt;Download the AxCrypt app here.&lt;/a&gt;.
+        /// </summary>
+        public static string Blog_PMVET_Conclusion_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Conclusion_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Or,.
+        /// </summary>
+        public static string Blog_PMVET_Conclusion_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Conclusion_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Start your &lt;a href=&apos;https://account.axcrypt.net/&apos;&gt;14-day free trial&lt;/a&gt; and encrypt files that actually matter!.
+        /// </summary>
+        public static string Blog_PMVET_Conclusion_Text7 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Conclusion_Text7", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Most times, the solutions we get might be the best, but they might not serve the problem that you are trying to solve..
+        /// </summary>
+        public static string Blog_PMVET_H1_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H1_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Before choosing a data security tool, it always helps to ask one simple question:.
+        /// </summary>
+        public static string Blog_PMVET_H1_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H1_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Are you trying to protect your login details and credentials and other necessary keys that would help you access your data?.
+        /// </summary>
+        public static string Blog_PMVET_H1_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H1_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Or, are you trying to protect sensitive files and folders and limit access or grant access to authorised users only?.
+        /// </summary>
+        public static string Blog_PMVET_H1_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H1_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password managers and encryption tools operate in different ways, and when you use them correctly, you enhance your data security practices..
+        /// </summary>
+        public static string Blog_PMVET_H1_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H1_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to It&apos;s pretty simple if you look at it this way. You opt for a password manager to carry all your credentials and passwords, and maybe even notes and card details, safely and securely. And when the time comes when you want to share it with somebody, you can securely share it through an app like AxCrypt..
+        /// </summary>
+        public static string Blog_PMVET_H1_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H1_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 1. Download and sign up if you don&apos;t have an account. If you do, log in with your AxCrypt ID and password..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH1_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH1_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 2. Once you have signed in, navigate to the left on the homescreen and click on Password Manager..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH1_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH1_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 3. Click on the small plus sign on the upper right side of the screen. You will receive three options, namely Password, Card and Notes..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH1_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH1_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 4. Click on the desired option. For example, Password. You can now enter the details and hit save. You can do the same for the other options, too..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH1_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH1_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 1. Click on the password you want to share..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH2_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH2_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 2. Scroll down and enter the email ID that you want to share your password with. You can also choose the duration of time you want the password to be shared..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH2_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH2_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 3. Click on add and then click on apply..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH2_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH2_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 4. An email will be sent to the person you shared the password with..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH2_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH2_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 5. If they are not a registered user, they will have to sign up and verify themselves before accessing the shared password. If they are an AxCrypt user, then all they have to do is log in, go to the Password Manager and navigate to the shared passwords. Once they click on the password, it will be visible to them..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH2_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH2_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;b&gt;Note:&lt;/b&gt; The person you shared your password with can delete it from their side, but it won&apos;t be removed from your account. When they delete it, they lose their access, but you still keep the password saved..
+        /// </summary>
+        public static string Blog_PMVET_H2_SH2_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SH2_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;b&gt;How to Use the Password Manager Feature?&lt;/b&gt;.
+        /// </summary>
+        public static string Blog_PMVET_H2_SubHeading1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SubHeading1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;b&gt;How to Share Passwords Securely Using the AxCrypt Password Manager Feature?&lt;/b&gt;.
+        /// </summary>
+        public static string Blog_PMVET_H2_SubHeading2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_SubHeading2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to To begin with, a password manager is built for one main job: managing credentials safely and securely. Password managers are what you would use to generate stronger passwords and avoid using the same password everywhere..
+        /// </summary>
+        public static string Blog_PMVET_H2_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password managers protect access to accounts, but they do not encrypt your files or stop someone from breaking into your device..
+        /// </summary>
+        public static string Blog_PMVET_H2_Text10 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text10", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to In a time and age where AI can assist brute-force attacks and password-spraying attacks, having a strong password is never the only solution..
+        /// </summary>
+        public static string Blog_PMVET_H2_Text11 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text11", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to File-level encryption provides an additional layer of protection for your actual data..
+        /// </summary>
+        public static string Blog_PMVET_H2_Text12 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text12", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to As for the AxCrypt Password Manager, you can generate passwords that are strong and unique, and you can also store important passwords with this feature..
+        /// </summary>
+        public static string Blog_PMVET_H2_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to What&apos;s more, you can also share these passwords securely through the app, which protects your information with AES-256 encryption. Another feature of the AxCrypt Password Manager is that you can also store important notes and card details and share them too..
+        /// </summary>
+        public static string Blog_PMVET_H2_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password managers address human problems such as reusing passwords, forgetting passwords, or taking shortcuts..
+        /// </summary>
+        public static string Blog_PMVET_H2_Text7 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text7", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to These features strengthen your account security by helping remove those bad habits, which is powerful..
+        /// </summary>
+        public static string Blog_PMVET_H2_Text8 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text8", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to But here&apos;s the kicker!.
+        /// </summary>
+        public static string Blog_PMVET_H2_Text9 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H2_Text9", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to To summarise, encryption tools such as AxCrypt work on a granular level. This means that, beyond protecting access credentials, file encryption protects your files using AES-256 encryption..
+        /// </summary>
+        public static string Blog_PMVET_H3_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H3_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If someone wants to get access to your device, cloud storage, or the USB drive that carries all your sensitive information, encryption helps ensure that the files remain unreadable without the required decryption key..
+        /// </summary>
+        public static string Blog_PMVET_H3_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H3_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to With AxCrypt, someone may be able to access an encrypted file on a compromised device or storage location, but they cannot read the protected contents without the necessary key or credentials..
+        /// </summary>
+        public static string Blog_PMVET_H3_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H3_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Want to know more about how to encrypt and decrypt your files with AxCrypt?.
+        /// </summary>
+        public static string Blog_PMVET_H3_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H3_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;a href=&apos;https://axcrypt.net/helpcenter/&apos; title=&apos;AxCrypt Help Center&apos;&gt;You can read and watch all about it in our guides.&lt;/a&gt;.
+        /// </summary>
+        public static string Blog_PMVET_H3_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H3_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password managers and file encryption solve two very different security problems, but when both come together, they can form a layered security approach..
+        /// </summary>
+        public static string Blog_PMVET_H4_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H4_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to While password managers protect authentication by helping ensure that your credentials are strong and unique and reducing exposure to password reuse and credential-based attacks, file encryption protects the actual data even if your storage is compromised, your device is compromised, or your cloud permissions fail..
+        /// </summary>
+        public static string Blog_PMVET_H4_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H4_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to One secures access controls, and the other secures data confidentiality..
+        /// </summary>
+        public static string Blog_PMVET_H4_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H4_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to In plain and simple practical terms, relying only on one can leave a gap in your security approach. When you apply both, you gain the benefits of layered protection that can reduce the potential impact of a security incident and strengthen your overall security posture..
+        /// </summary>
+        public static string Blog_PMVET_H4_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_H4_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to First Things First, What Problem Are You Trying to Solve?.
+        /// </summary>
+        public static string Blog_PMVET_Heading1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Heading1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to How to Use a Password Manager and What Password Managers Actually Do?.
+        /// </summary>
+        public static string Blog_PMVET_Heading2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Heading2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Why Is Encryption Required?.
+        /// </summary>
+        public static string Blog_PMVET_Heading3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Heading3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password managers and encryption tools protect different aspects of your digital security. Learn how password managers protect credentials while file-level encryption protects sensitive files, and why using both creates a stronger layered security approach..
+        /// </summary>
+        public static string Blog_PMVET_Summary {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Summary", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to While we all want the same thing: to keep our digital life private, safe, and secure, and out of the wrong hands. But somewhere between data breaches, phishing scams, and scary notifications that claim your passwords have been exposed, things get extremely confusing and stressful..
+        /// </summary>
+        public static string Blog_PMVET_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The question is: which one is better, password managers or encryption tools?.
+        /// </summary>
+        public static string Blog_PMVET_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The short answer is both; the long answer is that they are both good, but for different purposes..
+        /// </summary>
+        public static string Blog_PMVET_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to In this short blog, we are diving into understanding the difference between the two, what actually protects your files, and what complements the protection of your files..
+        /// </summary>
+        public static string Blog_PMVET_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password Managers vs Encryption Tools: What Actually Protects Your Files?.
+        /// </summary>
+        public static string Blog_PMVET_Title {
+            get {
+                return ResourceManager.GetString("Blog_PMVET_Title", resourceCulture);
             }
         }
         
@@ -51899,6 +53076,384 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Download AxCrypt&apos;s Zero-Knowledge Encryption Software.
+        /// </summary>
+        public static string Blog_ZKESYC_Conclusion_Heading {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Conclusion_Heading", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AxCrypt is an award-winning zero-knowledge file encryption software available for Windows, Mac, iOS, and Android devices. It has been PCMag&apos;s top choice for &lt;a href=&apos;https://www.pcmag.com/picks/the-best-encryption-software&apos;&gt;&lt;strong&gt;Best Encryption Software&lt;/strong&gt;&lt;/a&gt; for nine consecutive years, since 2016..
+        /// </summary>
+        public static string Blog_ZKESYC_Conclusion_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Conclusion_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AxCrypt utilises the AES-256 algorithm to secure your data and comes with several features, including a password manager, automatic cloud encryption syncing, secure file sharing, and a master key for administrative control..
+        /// </summary>
+        public static string Blog_ZKESYC_Conclusion_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Conclusion_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Take your file security to the next level! Try AxCrypt for free today with a &lt;strong&gt;14-day free trial.&lt;/strong&gt; Click below to download..
+        /// </summary>
+        public static string Blog_ZKESYC_Conclusion_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Conclusion_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;a href=&apos;https://account.axcrypt.net/&apos;&gt;&lt;strong&gt;DOWNLOAD NOW!&lt;/strong&gt;&lt;/a&gt;.
+        /// </summary>
+        public static string Blog_ZKESYC_Conclusion_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Conclusion_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to #Zero-Knowledge #Encryption #FileEncryption #Data #Windows #Android #iOS.
+        /// </summary>
+        public static string Blog_ZKESYC_Conclusion_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Conclusion_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Before we understand what zero-knowledge encryption is, let&apos;s quickly understand what data or file encryption means. File encryption is a process where the contents of a file are transformed into an unreadable and undecipherable format using complex mathematical algorithms and cryptographic keys..
+        /// </summary>
+        public static string Blog_ZKESYC_H1_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H1_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to During the file encryption process, the algorithm rearranges, shifts, mixes, and transforms the contents of files into a random formation of strings. The cryptographic keys determine the exact order or steps of these arrangements, which can be used to reverse the encryption process and convert the contents of files back to their original forms..
+        /// </summary>
+        public static string Blog_ZKESYC_H1_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H1_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zero-knowledge encryption is an encryption approach that ensures data is encrypted before it reaches a service provider, such as a cloud storage provider. Zero-knowledge encryption ensures that only the end user has access to the cryptographic keys, and the service provider cannot decrypt the data, even if they have access to it. This is important for protecting sensitive data, such as financial information or medical records..
+        /// </summary>
+        public static string Blog_ZKESYC_H1_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H1_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zero-knowledge encryption matters for your data because it provides a high level of security that is not available with other encryption methods. With zero-knowledge encryption, only someone with the necessary decryption credentials can decrypt your data, even if they have access to the encrypted file..
+        /// </summary>
+        public static string Blog_ZKESYC_H2_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H2_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The decryption key is not shared with the service provider hosting your encrypted data. This means that even if a hacker gains access to your encrypted data, they cannot decrypt it without the necessary keys..
+        /// </summary>
+        public static string Blog_ZKESYC_H2_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H2_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zero-knowledge encryption is an excellent choice for securing sensitive data, such as financial information, medical records, and intellectual property. It is also a good choice for data that you want to keep private, such as personal photos or videos..
+        /// </summary>
+        public static string Blog_ZKESYC_H2_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H2_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Cyber threats are constantly evolving. They are becoming more sophisticated and costly, and with growing threats in the digital landscape, security cannot rely solely on reactive measures..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to When we say we are powerful, we mean it. In addition to strong encryption, we simplify the complexities of data protection. We bring you effortless encryption, strong protection, and the benefits of a zero-knowledge approach, so that unauthorised users cannot read your data..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text10 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text10", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to With just one password, we make encryption simple while providing strong protection, along with intuitive features and automated file protection..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text11 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text11", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AxCrypt is a security solution designed to mitigate human errors, eliminate friction, and protect your data in the background..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text12 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text12", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This is what zero-knowledge encryption and security can look like in practice..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text13 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text13", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to And that&apos;s how AxCrypt was built for this reality..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to At AxCrypt, we don&apos;t offer security as an added feature; it is the foundation of everything we do. For years, we have focused on strong security and zero-knowledge encryption, ensuring that only you have the right to access your files..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Not us, not third parties, not backdoors, not attackers or hackers—just you..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to As long as you control your passwords, you control your data..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to With this approach, you can rest assured that even in the event of a breach, your data remains unreadable and unusable without the correct decryption keys. That&apos;s not just a sign of strong security. That is a mark of smarter security..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Over the years, AxCrypt&apos;s reliability has stood the test of time and trust. For over two decades, millions of users from around the world have entrusted AxCrypt with protecting their sensitive information..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text7 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text7", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We secure your files with AES-256-bit encryption, an industry-standard encryption algorithm widely used to protect sensitive information..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text8 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text8", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to In an age where cyberthreats can look harmless but cause significant damage, and where attacks can appear familiar and convincing, security cannot rely on weak passwords like &apos;qwerty123&apos;. AxCrypt focuses on delivering consistent, dependable protection when you need it most..
+        /// </summary>
+        public static string Blog_ZKESYC_H3_Text9 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H3_Text9", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Using AxCrypt&apos;s encryption software, you can encrypt sensitive data on your computer or smartphone with just a few clicks. AxCrypt offers a lightweight, user-friendly interface designed to make file encryption straightforward..
+        /// </summary>
+        public static string Blog_ZKESYC_H4_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H4_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zero-knowledge encryption is a powerful data security technique for protecting sensitive information. It can help ensure that data remains protected even when it resides with third-party service providers, such as cloud storage services, or within corporate networks..
+        /// </summary>
+        public static string Blog_ZKESYC_H5_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H5_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zero-knowledge encryption acts as an important layer of defence for sensitive files. Organisations such as &lt;a href=&apos;https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-111.pdf&apos;&gt;&lt;strong&gt;NIST&lt;/strong&gt;&lt;/a&gt;, &lt;a href=&apos;https://www.ibm.com/cloud/architecture/architecture/practices/data-security/&apos;&gt;&lt;strong&gt;IBM&lt;/strong&gt;&lt;/a&gt;, and &lt;a href=&apos;https://learn.microsoft.com/en-us/archive/msdn-magazine/2003/november/aes-keeping-your-data-secure-with-advance-encryption-standard&apos;&gt;&lt;strong&gt;Microsoft&lt;/strong&gt;&lt;/a&gt;  [rest of string was truncated]&quot;;.
+        /// </summary>
+        public static string Blog_ZKESYC_H5_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H5_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Selecting robust zero-knowledge encryption software helps protect sensitive files effectively. Whether you are securing personal files, financial documents, or sensitive business data, encryption helps ensure that unauthorised access does not automatically mean access to readable information..
+        /// </summary>
+        public static string Blog_ZKESYC_H5_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_H5_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to What Is Zero-Knowledge Encryption?.
+        /// </summary>
+        public static string Blog_ZKESYC_Heading1 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Heading1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Why Zero-Knowledge Encryption Matters for Your Data.
+        /// </summary>
+        public static string Blog_ZKESYC_Heading2 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Heading2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AxCrypt: Zero-Knowledge Security for a High-Risk Digital World.
+        /// </summary>
+        public static string Blog_ZKESYC_Heading3 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Heading3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to How to Use Zero-Knowledge Encryption for Your Files.
+        /// </summary>
+        public static string Blog_ZKESYC_Heading4 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Heading4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Discover how zero-knowledge encryption protects sensitive files by ensuring that only you control the decryption keys. Learn why zero-knowledge security matters, how AxCrypt uses AES-256 encryption to protect your data, and how to secure your personal and business files..
+        /// </summary>
+        public static string Blog_ZKESYC_Summary {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Summary", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 2025 was a pivotal year for advancements in the technology and IT sector. With the rapid advancements in Artificial Intelligence and Machine Learning, launching a cyberattack has become easier than ever..
+        /// </summary>
+        public static string Blog_ZKESYC_Text1 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Text1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Cyber threats and attacks have only worsened in 2025. The average cost of a data breach worldwide is an alarming $4.44 million, and when we look at the US, it only gets worse. The number stands at $10.22 million, which is the highest globally..
+        /// </summary>
+        public static string Blog_ZKESYC_Text2 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Text2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nearly 88% of breaches are caused by human errors. Spotting these errors is difficult. It takes an average of 181 days to identify errors, gaps, or vulnerabilities, and 241 more days to prevent full impact..
+        /// </summary>
+        public static string Blog_ZKESYC_Text3 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Text3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to By then, networks are compromised, data is infiltrated, breaches occur, and recovery becomes a nightmare..
+        /// </summary>
+        public static string Blog_ZKESYC_Text4 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Text4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nearly 16% of breaches were seen to start with a phishing attack, and these breaches roughly cost $17,700 per minute in terms of damages. With 1,876 attacks per quarter and cyber fatigue impacting nearly half of organisations, proactive security strategies are essential..
+        /// </summary>
+        public static string Blog_ZKESYC_Text5 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Text5", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to However, the good news is that sensitive data can be proactively shielded from cyberattacks using powerful data encryption techniques. Encrypting data with zero-knowledge encryption ensures that even if data is leaked during a breach, it cannot be deciphered or used without the proper decryption keys..
+        /// </summary>
+        public static string Blog_ZKESYC_Text6 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Text6", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to In this blog post, let&apos;s discuss what data encryption with zero-knowledge encryption is, why it&apos;s important for data security, how to use it, and its effective use cases..
+        /// </summary>
+        public static string Blog_ZKESYC_Text7 {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Text7", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zero-Knowledge Encryption: Security You Control.
+        /// </summary>
+        public static string Blog_ZKESYC_Title {
+            get {
+                return ResourceManager.GetString("Blog_ZKESYC_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to &lt;strong&gt;Why is Zero Trust needed? &lt;/strong&gt;.
         /// </summary>
         public static string Blog_ZTCS_Conclusion_Text1 {
@@ -52917,11 +54472,29 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Looks like you&apos;re part of a business. AxCrypt Business adds team management, secure sharing, and admin control in one place..
+        /// </summary>
+        public static string BusinessMemberUpgradeText {
+            get {
+                return ResourceManager.GetString("BusinessMemberUpgradeText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Phone number.
         /// </summary>
         public static string BusinessPhoneNumberPlaceholder {
             get {
                 return ResourceManager.GetString("BusinessPhoneNumberPlaceholder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to For organizations and small teams that manage access together.
+        /// </summary>
+        public static string BusinessPlanAudienceText {
+            get {
+                return ResourceManager.GetString("BusinessPlanAudienceText", resourceCulture);
             }
         }
         
@@ -53835,15 +55408,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Do you really wish to remove the member from the Group?.
-        /// </summary>
-        public static string RemoveGroupMemberConfirmation {
-            get {
-                return ResourceManager.GetString("RemoveGroupMemberConfirmation", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Do you really wish to remove the member from the subscription?.
         /// </summary>
         public static string BusinessSubscriptionRemoveMemberConfirmation {
@@ -54366,6 +55930,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Buying for a company?.
+        /// </summary>
+        public static string BuyingForACompanyMessage {
+            get {
+                return ResourceManager.GetString("BuyingForACompanyMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to There is an active subscription on this account. Password Manager subscriptions can&apos;t be purchased twice with the same AxCrypt account..
         /// </summary>
         public static string BuyMorePasswordManagerSubscriptionWarning {
@@ -54461,6 +56034,16 @@ namespace AxCrypt.Content {
         public static string Canceled {
             get {
                 return ResourceManager.GetString("Canceled", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Are you sure you want to cancel subscription?
+        ///GooglePayment.
+        /// </summary>
+        public static string CancelGoogleSubscriptionConfirmText {
+            get {
+                return ResourceManager.GetString("CancelGoogleSubscriptionConfirmText", resourceCulture);
             }
         }
         
@@ -55108,6 +56691,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to your card is charged only after the trial ends.
+        /// </summary>
+        public static string ChargedAfterTrialText {
+            get {
+                return ResourceManager.GetString("ChargedAfterTrialText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Check for New Photos.
         /// </summary>
         public static string CheckForNewPhotosText {
@@ -55207,24 +56799,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Choose a plan to unlock encryption features and start using the app..
-        /// </summary>
-        public static string ChoosePlanToUnlockAppText {
-            get {
-                return ResourceManager.GetString("ChoosePlanToUnlockAppText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose a verification method and enter your 6-digit code..
-        /// </summary>
-        public static string ChooseVerificationMethodText {
-            get {
-                return ResourceManager.GetString("ChooseVerificationMethodText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Choose Business.
         /// </summary>
         public static string ChooseBusinessText {
@@ -55279,6 +56853,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Choose a plan to unlock encryption features and start using the app..
+        /// </summary>
+        public static string ChoosePlanToUnlockAppText {
+            get {
+                return ResourceManager.GetString("ChoosePlanToUnlockAppText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Choose Premium.
         /// </summary>
         public static string ChoosePremiumText {
@@ -55306,6 +56889,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to To get started with your account, choose whether you are signing up for.
+        /// </summary>
+        public static string ChooseSignupTypeText {
+            get {
+                return ResourceManager.GetString("ChooseSignupTypeText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Choose a source to add files.
         /// </summary>
         public static string ChooseSourceToAddFilesText {
@@ -55329,6 +56921,24 @@ namespace AxCrypt.Content {
         public static string ChooseUpTo {
             get {
                 return ResourceManager.GetString("ChooseUpTo", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Choose up to {0} users.
+        /// </summary>
+        public static string ChooseUpTo_ {
+            get {
+                return ResourceManager.GetString("ChooseUpTo ", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Choose a verification method and enter your 6-digit code..
+        /// </summary>
+        public static string ChooseVerificationMethodText {
+            get {
+                return ResourceManager.GetString("ChooseVerificationMethodText", resourceCulture);
             }
         }
         
@@ -56855,6 +58465,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to If you have any issues or need assistance, please feel free to contact us at &lt;b&gt;&lt;a href=&quot;mailto:support@axcrypt.net&quot;&gt;support@axcrypt.net&lt;/a&gt;&lt;/b&gt;.
+        /// </summary>
+        public static string ContactSupportForHelpText {
+            get {
+                return ResourceManager.GetString("ContactSupportForHelpText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Contact support.
         /// </summary>
         public static string ContactSupportText {
@@ -56869,6 +58488,15 @@ namespace AxCrypt.Content {
         public static string ContactUsHeading {
             get {
                 return ResourceManager.GetString("ContactUsHeading", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Continue free.
+        /// </summary>
+        public static string ContinueFreeButton {
+            get {
+                return ResourceManager.GetString("ContinueFreeButton", resourceCulture);
             }
         }
         
@@ -56909,20 +58537,20 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Continue with Premium.
-        /// </summary>
-        public static string ContinueWithPremiumButton {
-            get {
-                return ResourceManager.GetString("ContinueWithPremiumButton", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Continue with the plan that matches your AxCrypt app account. Checkout starts only after your account is verified..
         /// </summary>
         public static string ContinueWithMatchingPlanText {
             get {
                 return ResourceManager.GetString("ContinueWithMatchingPlanText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Continue with Premium.
+        /// </summary>
+        public static string ContinueWithPremiumButton {
+            get {
+                return ResourceManager.GetString("ContinueWithPremiumButton", resourceCulture);
             }
         }
         
@@ -57359,6 +58987,15 @@ namespace AxCrypt.Content {
         public static string CreateOneText {
             get {
                 return ResourceManager.GetString("CreateOneText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use your email to create a verified AxCrypt ID, or sign in with an existing account before checkout..
+        /// </summary>
+        public static string CreateOrSignInBeforeCheckoutText {
+            get {
+                return ResourceManager.GetString("CreateOrSignInBeforeCheckoutText", resourceCulture);
             }
         }
         
@@ -58281,6 +59918,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to We are still keeping your data secure while you retry your payment..
+        /// </summary>
+        public static string DataSecureDuringRetryText {
+            get {
+                return ResourceManager.GetString("DataSecureDuringRetryText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Date from.
         /// </summary>
         public static string DateFromText {
@@ -58637,6 +60283,24 @@ namespace AxCrypt.Content {
         public static string DecryptToolStripMenuItemText {
             get {
                 return ResourceManager.GetString("DecryptToolStripMenuItemText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Decrypt unlimited files.
+        /// </summary>
+        public static string DecryptUnlimitedFilesMessage {
+            get {
+                return ResourceManager.GetString("DecryptUnlimitedFilesMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Dedicated Account Manager.
+        /// </summary>
+        public static string DedicatedAccountManagerText {
+            get {
+                return ResourceManager.GetString("DedicatedAccountManagerText", resourceCulture);
             }
         }
         
@@ -59071,15 +60735,6 @@ namespace AxCrypt.Content {
         public static string DidNotReceiveCodeLabel {
             get {
                 return ResourceManager.GetString("DidNotReceiveCodeLabel", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Didn&apos;t receive the email? Check your spam folder, or resend below..
-        /// </summary>
-        public static string EmailNotReceivedText {
-            get {
-                return ResourceManager.GetString("EmailNotReceivedText", resourceCulture);
             }
         }
         
@@ -60848,6 +62503,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Didn&apos;t receive the email? Check your spam folder, or resend below..
+        /// </summary>
+        public static string EmailNotReceivedText {
+            get {
+                return ResourceManager.GetString("EmailNotReceivedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Email or username cannot exceed 256 characters..
         /// </summary>
         public static string EmailOrUsernameMaximumLengthText {
@@ -60952,15 +62616,6 @@ namespace AxCrypt.Content {
         public static string EncryptandDecryptLinkLable {
             get {
                 return ResourceManager.GetString("EncryptandDecryptLinkLable", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Encrypt and decrypt text content with your key.
-        /// </summary>
-        public static string EncryptTextWithKeyText {
-            get {
-                return ResourceManager.GetString("EncryptTextWithKeyText", resourceCulture);
             }
         }
         
@@ -61919,6 +63574,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Encrypt and decrypt text content with your key.
+        /// </summary>
+        public static string EncryptTextWithKeyText {
+            get {
+                return ResourceManager.GetString("EncryptTextWithKeyText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Click to select files to secure..
         /// </summary>
         public static string EncryptToolStripButtonToolTipText {
@@ -61973,96 +63637,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Decrypt unlimited files
-        /// </summary>
-        public static string DecryptUnlimitedFilesMessage {
-            get {
-                return ResourceManager.GetString("DecryptUnlimitedFilesMessage", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Dedicated Account Manager.
-        /// </summary>
-        public static string DedicatedAccountManagerText {
-            get {
-                return ResourceManager.GetString("DedicatedAccountManagerText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This file will be encrypted using the file password you set, rather than your account password. If you forget this password, you may permanently lose access to the file. To change your file password settings, go to Encryption Options → Add File Password..
-        /// </summary>
-        public static string FilePasswordEncryptWarningText {
-            get {
-                return ResourceManager.GetString("FilePasswordEncryptWarningText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter a strong password.
-        /// </summary>
-        public static string FilePasswordPlaceholderText {
-            get {
-                return ResourceManager.GetString("FilePasswordPlaceholderText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to {0} of {1} properties enabled.
-        /// </summary>
-        public static string FilePropertiesEnabledCountText {
-            get {
-                return ResourceManager.GetString("FilePropertiesEnabledCountText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Hide Password.
-        /// </summary>
-        public static string HidePasswordOptionPrompt {
-            get {
-                return ResourceManager.GetString("HidePasswordOptionPrompt", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Password options.
-        /// </summary>
-        public static string PasswordOptionsText {
-            get {
-                return ResourceManager.GetString("PasswordOptionsText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Good.
-        /// </summary>
-        public static string PasswordStrengthAverageName {
-            get {
-                return ResourceManager.GetString("PasswordStrengthAverageName", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Unlimited decryption
-        /// </summary>
-        public static string SecurityStatusUnlimitedDecryption {
-            get {
-                return ResourceManager.GetString("SecurityStatusUnlimitedDecryption", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Viewer plan opens and decrypts unlimited files. Upgrade to encrypt new files.
-        /// </summary>
-        public static string SecurityStatusFreePlanDecryptOnly {
-            get {
-                return ResourceManager.GetString("SecurityStatusFreePlanDecryptOnly", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Encrypt up to 2 files / month.
         /// </summary>
         public static string EncryptUpToTwoFilesPerMonthMessage {
@@ -62104,6 +63678,15 @@ namespace AxCrypt.Content {
         public static string EnglishLanguageToolStripMenuItemText {
             get {
                 return ResourceManager.GetString("EnglishLanguageToolStripMenuItemText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Enter your AxCrypt email and we&apos;ll send you a secure reset link..
+        /// </summary>
+        public static string EnterEmailForResetLinkText {
+            get {
+                return ResourceManager.GetString("EnterEmailForResetLinkText", resourceCulture);
             }
         }
         
@@ -62216,15 +63799,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Enter your AxCrypt email and we&apos;ll send you a secure reset link..
-        /// </summary>
-        public static string EnterEmailForResetLinkText {
-            get {
-                return ResourceManager.GetString("EnterEmailForResetLinkText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to User enumeration was successful. You might have to refresh the page to get the updated statistics..
         /// </summary>
         public static string EnumerateUsersSuccess {
@@ -62329,15 +63903,6 @@ namespace AxCrypt.Content {
         public static string EverythingInPremiumText {
             get {
                 return ResourceManager.GetString("EverythingInPremiumText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Everything you need for serious file security.
-        /// </summary>
-        public static string SeriousFileSecurityText {
-            get {
-                return ResourceManager.GetString("SeriousFileSecurityText", resourceCulture);
             }
         }
         
@@ -68048,11 +69613,29 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to This file will be encrypted using the file password you set, rather than your account password. If you forget this password, you may permanently lose access to the file. To change your file password settings, go to Encryption Options → Add File Password..
+        /// </summary>
+        public static string FilePasswordEncryptWarningText {
+            get {
+                return ResourceManager.GetString("FilePasswordEncryptWarningText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Enter your file password here.
         /// </summary>
         public static string FilePasswordHereText {
             get {
                 return ResourceManager.GetString("FilePasswordHereText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Enter a strong password.
+        /// </summary>
+        public static string FilePasswordPlaceholderText {
+            get {
+                return ResourceManager.GetString("FilePasswordPlaceholderText", resourceCulture);
             }
         }
         
@@ -68098,6 +69681,15 @@ namespace AxCrypt.Content {
         public static string FilePropertiesDescription {
             get {
                 return ResourceManager.GetString("FilePropertiesDescription", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} of {1} properties enabled.
+        /// </summary>
+        public static string FilePropertiesEnabledCountText {
+            get {
+                return ResourceManager.GetString("FilePropertiesEnabledCountText", resourceCulture);
             }
         }
         
@@ -68768,15 +70360,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to For individuals who want full file protection on every device.
-        /// </summary>
-        public static string PremiumPlanAudienceText {
-            get {
-                return ResourceManager.GetString("PremiumPlanAudienceText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Format.
         /// </summary>
         public static string FormatColumnHeaderText {
@@ -68809,15 +70392,6 @@ namespace AxCrypt.Content {
         public static string ForOrganizationsAndSmallTeamsText {
             get {
                 return ResourceManager.GetString("ForOrganizationsAndSmallTeamsText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to For organizations and small teams that manage access together.
-        /// </summary>
-        public static string BusinessPlanAudienceText {
-            get {
-                return ResourceManager.GetString("BusinessPlanAudienceText", resourceCulture);
             }
         }
         
@@ -71496,6 +73070,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Imagine a company with several departments like Finance, HR, and IT. AxCrypt&apos;s Group Feature allows you to create distinct groups for each department..
+        /// </summary>
+        public static string GroupFeatureExampleText {
+            get {
+                return ResourceManager.GetString("GroupFeatureExampleText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Add users or Groups with whom you want to share this secret. If you don`t know about our &lt;strong&gt;Group Feature&lt;/strong&gt; yet, learn more and create your first one by the link.
         /// </summary>
         public static string GroupFeatureInfoText {
@@ -74036,6 +75619,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Hide Password.
+        /// </summary>
+        public static string HidePasswordOptionPrompt {
+            get {
+                return ResourceManager.GetString("HidePasswordOptionPrompt", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Recent Files list is disabled. Go to Options to enable..
         /// </summary>
         public static string HideRecentFilesListTabToolTipText {
@@ -74894,15 +76486,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to If you have any issues or need assistance, please feel free to contact us at &lt;b&gt;&lt;a href=&quot;mailto:support@axcrypt.net&quot;&gt;support@axcrypt.net&lt;/a&gt;&lt;/b&gt;.
-        /// </summary>
-        public static string ContactSupportForHelpText {
-            get {
-                return ResourceManager.GetString("ContactSupportForHelpText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to &apos;{0}&apos; could not be opened in an application due to technical restrictions. This may be because of the type of file, it&apos;s location or other properties.
         ///
         ///If you want to view or update the file contents, please decrypt it separately, and then open it directly..
@@ -74928,15 +76511,6 @@ namespace AxCrypt.Content {
         public static string IHaveCompletedPaymentButton {
             get {
                 return ResourceManager.GetString("IHaveCompletedPaymentButton", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Imagine a company with several departments like Finance, HR, and IT. AxCrypt&apos;s Group Feature allows you to create distinct groups for each department..
-        /// </summary>
-        public static string GroupFeatureExampleText {
-            get {
-                return ResourceManager.GetString("GroupFeatureExampleText", resourceCulture);
             }
         }
         
@@ -76590,15 +78164,6 @@ namespace AxCrypt.Content {
         public static string IUnderstandPrompt {
             get {
                 return ResourceManager.GetString("IUnderstandPrompt", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to &lt;b&gt;I understand&lt;/b&gt; that resetting my password means I&apos;ll permanently lose access to files encrypted with my current password..
-        /// </summary>
-        public static string PasswordResetFileLossConsentText {
-            get {
-                return ResourceManager.GetString("PasswordResetFileLossConsentText", resourceCulture);
             }
         }
         
@@ -78926,6 +80491,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to All encryption is &lt;strong&gt;local&lt;/strong&gt; - we never see your files.
+        /// </summary>
+        public static string LocalEncryptionNoticeText {
+            get {
+                return ResourceManager.GetString("LocalEncryptionNoticeText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Local.
         /// </summary>
         public static string LocalIndicatorText {
@@ -79075,15 +80649,6 @@ namespace AxCrypt.Content {
         public static string LookingForDifferentWaySToPayText {
             get {
                 return ResourceManager.GetString("LookingForDifferentWaySToPayText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Looks like you&apos;re part of a business. AxCrypt Business adds team management, secure sharing, and admin control in one place..
-        /// </summary>
-        public static string BusinessMemberUpgradeText {
-            get {
-                return ResourceManager.GetString("BusinessMemberUpgradeText", resourceCulture);
             }
         }
         
@@ -79340,6 +80905,24 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Manage your card and billing details in the secure customer portal..
+        /// </summary>
+        public static string ManageBillingInPortalText {
+            get {
+                return ResourceManager.GetString("ManageBillingInPortalText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Store and manage your encrypted passwords and secrets.
+        /// </summary>
+        public static string ManageEncryptedPasswordsText {
+            get {
+                return ResourceManager.GetString("ManageEncryptedPasswordsText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Manage Group Access.
         /// </summary>
         public static string ManageGroupAccessHeading {
@@ -79408,15 +80991,6 @@ namespace AxCrypt.Content {
         public static string ManageVault {
             get {
                 return ResourceManager.GetString("ManageVault", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Manage your card and billing details in the secure customer portal..
-        /// </summary>
-        public static string ManageBillingInPortalText {
-            get {
-                return ResourceManager.GetString("ManageBillingInPortalText", resourceCulture);
             }
         }
         
@@ -79898,6 +81472,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Master key is a feature which enables Master Key Owner and Group Administrators to recover files of the group members..
+        /// </summary>
+        public static string MasterKeyDescriptionText {
+            get {
+                return ResourceManager.GetString("MasterKeyDescriptionText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to If Master key is disabled, business administrators will not be able to open files encrypted by their business members..
         /// </summary>
         public static string MasterKeyDisableHelpText {
@@ -80092,15 +81675,6 @@ namespace AxCrypt.Content {
         public static string MasterKeyInfoPopupText {
             get {
                 return ResourceManager.GetString("MasterKeyInfoPopupText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Master key is a feature which enables Master Key Owner and Group Administrators to recover files of the group members..
-        /// </summary>
-        public static string MasterKeyDescriptionText {
-            get {
-                return ResourceManager.GetString("MasterKeyDescriptionText", resourceCulture);
             }
         }
         
@@ -80532,7 +82106,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to This operation is &lt;strong&gt;&amp; permanent and irreversible&lt;/strong&gt;. Files are overwritten with random data before deletion..
+        ///   Looks up a localized string similar to This operation is &lt;strong&gt;permanent and irreversible&lt;/strong&gt;. Files are overwritten with random data before deletion..
         /// </summary>
         public static string McInfMenuWipeBanner {
             get {
@@ -81585,6 +83159,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Learn how to encrypt files on Linux using AxCrypt, GPG, and OpenSSL. Compare native tools and explore secure, simple file encryption..
+        /// </summary>
+        public static string Meta_Description_Blog_HTEFL2 {
+            get {
+                return ResourceManager.GetString("Meta-Description-Blog-HTEFL2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Learn how to set up AxCrypt for automatic file encryption on Windows. Secure your sensitive data effortlessly with AES-256 encryption and seamless cloud integration..
         /// </summary>
         public static string Meta_Description_Blog_HTEFOWAWA {
@@ -81779,6 +83362,15 @@ namespace AxCrypt.Content {
         public static string Meta_Description_Blog_PECA {
             get {
                 return ResourceManager.GetString("Meta-Description-Blog-PECA", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Discover the differences between password managers and encryption tools. Learn how both protect your credentials and sensitive files..
+        /// </summary>
+        public static string Meta_Description_Blog_PMVET {
+            get {
+                return ResourceManager.GetString("Meta-Description-Blog-PMVET", resourceCulture);
             }
         }
         
@@ -82215,6 +83807,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Learn how zero-knowledge encryption protects your files, keeps decryption keys private, and helps secure sensitive personal and business data..
+        /// </summary>
+        public static string Meta_Description_Blog_ZKESYC {
+            get {
+                return ResourceManager.GetString("Meta-Description-Blog-ZKESYC", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Learn about Zero Trust cyber security and how this model ensures comprehensive protection against internal and external threats..
         /// </summary>
         public static string Meta_Description_Blog_ZTCS {
@@ -82287,7 +83888,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Find answers to frequently asked questions about AxCrypt, file encryption, account management, security, sharing, and supported platforms..
+        ///   Looks up a localized string similar to Explore AxCrypt&apos;s FAQ section for guidance on using encryption tools, managing subscriptions, and accessing account settings. Secure your data with confidence..
         /// </summary>
         public static string Meta_Description_FAQ {
             get {
@@ -82548,7 +84149,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Learn how AxCrypt file encryption can help protect sensitive healthcare information and support organizations with HIPAA security requirements..
+        ///   Looks up a localized string similar to Achieve HIPAA compliance with AxCrypt&apos;s robust file encryption. Protect sensitive healthcare data with our secure, easy-to-use encryption solutions..
         /// </summary>
         public static string Meta_Description_hipaa {
             get {
@@ -82647,7 +84248,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Learn how secure file encryption can support NIS2 cybersecurity and data protection requirements for organizations handling sensitive information..
+        ///   Looks up a localized string similar to Ensure NIS2 compliance with AxCrypt&apos;s AES-256 encryption, zero-knowledge architecture, secure file sharing, and encrypted backups for operational continuity..
         /// </summary>
         public static string Meta_Description_nis2 {
             get {
@@ -83313,7 +84914,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Cyber Warfare &amp; Data Security: Protect Files During Global Instability | AxCrypt.
+        ///   Looks up a localized string similar to Cyber Warfare &amp; Data Security: Protect Files During Global Instability.
         /// </summary>
         public static string Meta_Title_Blog_CWDSPYFDGI {
             get {
@@ -83502,7 +85103,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Everything You Need to Know About Cloud Security &amp; Encryption in 2026 | AxCrypt.
+        ///   Looks up a localized string similar to Everything You Need to Know About Cloud Security &amp; Encryption in 2026.
         /// </summary>
         public static string Meta_Title_Blog_EYNTKACSE {
             get {
@@ -83547,7 +85148,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to FIFA World Cup 2026 Cyber Threats: How File-Level Encryption Protects Sensitive Data | AxCrypt.
+        ///   Looks up a localized string similar to FIFA World Cup 2026 Cyber Threats: How File-Level Encryption Protects Sensitive Data.
         /// </summary>
         public static string Meta_Title_Blog_FWC2CTWFLEPSD {
             get {
@@ -83691,7 +85292,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to How to Encrypt Files on Linux, Mac &amp; Windows | AxCrypt.
+        ///   Looks up a localized string similar to How to Encrypt Files on Linux, Mac &amp; Windows.
         /// </summary>
         public static string Meta_Title_Blog_HTEAFOLMAW {
             get {
@@ -83723,6 +85324,15 @@ namespace AxCrypt.Content {
         public static string Meta_Title_Blog_HTEFIGDSBSI2 {
             get {
                 return ResourceManager.GetString("Meta-Title-Blog-HTEFIGDSBSI2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to How to Encrypt Files on Linux in 2026.
+        /// </summary>
+        public static string Meta_Title_Blog_HTEFL2 {
+            get {
+                return ResourceManager.GetString("Meta-Title-Blog-HTEFL2", resourceCulture);
             }
         }
         
@@ -83790,7 +85400,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Secure Remote Work with AES-256 Encryption | AxCrypt.
+        ///   Looks up a localized string similar to Secure Remote Work with AES-256 Encryption.
         /// </summary>
         public static string Meta_Title_Blog_HTSRWWE {
             get {
@@ -83925,6 +85535,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Password Managers vs Encryption Tools.
+        /// </summary>
+        public static string Meta_Title_Blog_PMVET {
+            get {
+                return ResourceManager.GetString("Meta-Title-Blog-PMVET", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to How to Reset Your AxCrypt Password Securely.
         /// </summary>
         public static string Meta_Title_Blog_PRAA {
@@ -83952,7 +85571,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to File Encryption for GDPR, HIPAA &amp; NIS2 Compliance | AxCrypt.
+        ///   Looks up a localized string similar to File Encryption for GDPR, HIPAA &amp; NIS2 Compliance.
         /// </summary>
         public static string Meta_Title_Blog_SCFEYFLDGHN {
             get {
@@ -84123,7 +85742,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Why 48% of Businesses Store Unencrypted Files on Cloud | AxCrypt.
+        ///   Looks up a localized string similar to Why 48% of Businesses Store Unencrypted Files on Cloud.
         /// </summary>
         public static string Meta_Title_Blog_W4BSSUFOTCAHAFI {
             get {
@@ -84267,7 +85886,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Best Encryption Tool for Cloud Storage | AxCrypt.
+        ///   Looks up a localized string similar to Best Encryption Tool for Cloud Storage.
         /// </summary>
         public static string Meta_Title_Blog_WITBETFCS {
             get {
@@ -84353,6 +85972,15 @@ namespace AxCrypt.Content {
         public static string Meta_Title_Blog_ZKEEIST {
             get {
                 return ResourceManager.GetString("Meta-Title-Blog-ZKEEIST", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zero-Knowledge Encryption: How It Works.
+        /// </summary>
+        public static string Meta_Title_Blog_ZKESYC {
+            get {
+                return ResourceManager.GetString("Meta-Title-Blog-ZKESYC", resourceCulture);
             }
         }
         
@@ -85886,15 +87514,6 @@ namespace AxCrypt.Content {
         public static string MigrateOlderEncryptionTitle {
             get {
                 return ResourceManager.GetString("MigrateOlderEncryptionTitle", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Military-grade encryption, unlimited files, secure sharing and vault - everything you need to protect what matters..
-        /// </summary>
-        public static string PremiumFeaturesSummaryText {
-            get {
-                return ResourceManager.GetString("PremiumFeaturesSummaryText", resourceCulture);
             }
         }
         
@@ -87715,6 +89334,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Only need to open shared files?.
+        /// </summary>
+        public static string OnlyNeedToOpenSharedFilesMessage {
+            get {
+                return ResourceManager.GetString("OnlyNeedToOpenSharedFilesMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to ON.
         /// </summary>
         public static string ONText {
@@ -88957,6 +90585,25 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Use a passphrase you can remember. Avoid reusing passwords from other services..
+        /// </summary>
+        public static string PassphraseAdviceText {
+            get {
+                return ResourceManager.GetString("PassphraseAdviceText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use a passphrase — 4 random words are easy to remember
+        ///Mix in a number and symbol:Tree$Cloud9.
+        /// </summary>
+        public static string PassphraseExampleText {
+            get {
+                return ResourceManager.GetString("PassphraseExampleText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Password.
         /// </summary>
         public static string PassphrasePrompt {
@@ -89436,6 +91083,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Password options.
+        /// </summary>
+        public static string PasswordOptionsText {
+            get {
+                return ResourceManager.GetString("PasswordOptionsText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to The password is not good enough to be acceptable..
         /// </summary>
         public static string PasswordPolicyViolation {
@@ -89524,6 +91180,15 @@ namespace AxCrypt.Content {
         public static string PasswordResetFailedWhenPendingEmailChange {
             get {
                 return ResourceManager.GetString("PasswordResetFailedWhenPendingEmailChange", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;b&gt;I understand&lt;/b&gt; that resetting my password means I&apos;ll permanently lose access to files encrypted with my current password..
+        /// </summary>
+        public static string PasswordResetFileLossConsentText {
+            get {
+                return ResourceManager.GetString("PasswordResetFileLossConsentText", resourceCulture);
             }
         }
         
@@ -89738,6 +91403,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Good.
+        /// </summary>
+        public static string PasswordStrengthAverageName {
+            get {
+                return ResourceManager.GetString("PasswordStrengthAverageName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Weak.
         /// </summary>
         public static string PasswordStrengthBadName {
@@ -89873,6 +91547,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Your payment failed due to the following reason(s)..
+        /// </summary>
+        public static string PaymentFailedReasonsText {
+            get {
+                return ResourceManager.GetString("PaymentFailedReasonsText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Payment failed! Because xxxxx xxxx.
         /// </summary>
         public static string PaymentFailureNotifyEventText {
@@ -89968,6 +91651,15 @@ namespace AxCrypt.Content {
         public static string PaymentText {
             get {
                 return ResourceManager.GetString("PaymentText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We&apos;re sorry to inform you that your recent payment for your AxCrypt subscription was unsuccessful..
+        /// </summary>
+        public static string PaymentUnsuccessfulText {
+            get {
+                return ResourceManager.GetString("PaymentUnsuccessfulText", resourceCulture);
             }
         }
         
@@ -90152,7 +91844,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The original(s) couldn't be deleted. They may have been declined in the system prompt or be on storage AxCrypt can't change. Your encrypted copies are safe in the vault..
+        ///   Looks up a localized string similar to The original(s) couldn&apos;t be deleted. They may have been declined in the system prompt or be on storage AxCrypt can&apos;t change. Your encrypted copies are safe in the vault..
         /// </summary>
         public static string PhotoVaultCleanupNoneRemovedText {
             get {
@@ -90161,7 +91853,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to {0} original(s) removed. {1} couldn't be deleted — your encrypted copies are safe in the vault..
+        ///   Looks up a localized string similar to {0} original(s) removed. {1} couldn&apos;t be deleted — your encrypted copies are safe in the vault..
         /// </summary>
         public static string PhotoVaultCleanupPartlyRemovedText {
             get {
@@ -90170,7 +91862,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to {0} file(s) are encrypted and secured in your vault, but the original(s) are still on your device. Delete them from your gallery or file manager — this notice clears once they're gone..
+        ///   Looks up a localized string similar to {0} file(s) are encrypted and secured in your vault, but the original(s) are still on your device. Delete them from your gallery or file manager — this notice clears once they&apos;re gone..
         /// </summary>
         public static string PhotoVaultCleanupPendingNoticeText {
             get {
@@ -90215,7 +91907,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Photo encrypted and secured in your vault, but the original couldn't be deleted yet. Delete it from your device to finish..
+        ///   Looks up a localized string similar to Photo encrypted and secured in your vault, but the original couldn&apos;t be deleted yet. Delete it from your device to finish..
         /// </summary>
         public static string PhotoVaultOriginalNotRemovedText {
             get {
@@ -90224,7 +91916,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to {0} photo(s) encrypted and secured in your vault, but their originals couldn't be deleted yet. Delete them from your device to finish..
+        ///   Looks up a localized string similar to {0} photo(s) encrypted and secured in your vault, but their originals couldn&apos;t be deleted yet. Delete them from your device to finish..
         /// </summary>
         public static string PhotoVaultOriginalsNotRemovedText {
             get {
@@ -90260,21 +91952,21 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Pick files from your iOS or Android storage.
+        /// </summary>
+        public static string PickFilesFromDeviceDescription {
+            get {
+                return ResourceManager.GetString("PickFilesFromDeviceDescription", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Pick any document, contract, or photo. One click and it&apos;s locked, only you can open it.
         ///Encrypt file →.
         /// </summary>
         public static string PickFileToEncryptText {
             get {
                 return ResourceManager.GetString("PickFileToEncryptText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Pick files from your iOS or Android storage.
-        /// </summary>
-        public static string PickFilesFromDeviceDescription {
-            get {
-                return ResourceManager.GetString("PickFilesFromDeviceDescription", resourceCulture);
             }
         }
         
@@ -90324,6 +92016,16 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to After sign in, your selected plan is loaded into the purchase view for your verified account.
+        ///Credentials are posted through the existing MVC login action. Subscription activation still requires the server-side verified account flow..
+        /// </summary>
+        public static string PlanLoadedAfterSignInText {
+            get {
+                return ResourceManager.GetString("PlanLoadedAfterSignInText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Plan.
         /// </summary>
         public static string PlanText {
@@ -90356,15 +92058,6 @@ namespace AxCrypt.Content {
         public static string PleaseRateUsText {
             get {
                 return ResourceManager.GetString("PleaseRateUsText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Please re-enable two-factor authentication to secure your account..
-        /// </summary>
-        public static string ReEnableTwoFactorText {
-            get {
-                return ResourceManager.GetString("ReEnableTwoFactorText", resourceCulture);
             }
         }
         
@@ -90671,15 +92364,6 @@ namespace AxCrypt.Content {
         public static string PremiumAccountLabel {
             get {
                 return ResourceManager.GetString("PremiumAccountLabel", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Premium and Business include a @trialDays-day trial. Free is still available if you prefer to start without paid features..
-        /// </summary>
-        public static string TrialAndFreePlanInfoText {
-            get {
-                return ResourceManager.GetString("TrialAndFreePlanInfoText", resourceCulture);
             }
         }
         
@@ -91116,6 +92800,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Military-grade encryption, unlimited files, secure sharing and vault - everything you need to protect what matters..
+        /// </summary>
+        public static string PremiumFeaturesSummaryText {
+            get {
+                return ResourceManager.GetString("PremiumFeaturesSummaryText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Premium feature.
         /// </summary>
         public static string PremiumFeatureTitle {
@@ -91265,6 +92958,15 @@ namespace AxCrypt.Content {
         public static string PremiumOrBusinessPlanRequiredDescription {
             get {
                 return ResourceManager.GetString("PremiumOrBusinessPlanRequiredDescription", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to For individuals who want full file protection on every device.
+        /// </summary>
+        public static string PremiumPlanAudienceText {
+            get {
+                return ResourceManager.GetString("PremiumPlanAudienceText", resourceCulture);
             }
         }
         
@@ -93229,6 +94931,15 @@ namespace AxCrypt.Content {
         public static string PrivacyPolicyLinkLabel {
             get {
                 return ResourceManager.GetString("PrivacyPolicyLinkLabel", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use this page to detail your site&apos;s privacy policy..
+        /// </summary>
+        public static string PrivacyPolicyPlaceholderText {
+            get {
+                return ResourceManager.GetString("PrivacyPolicyPlaceholderText", resourceCulture);
             }
         }
         
@@ -96001,6 +97712,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Please re-enable two-factor authentication to secure your account..
+        /// </summary>
+        public static string ReEnableTwoFactorText {
+            get {
+                return ResourceManager.GetString("ReEnableTwoFactorText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to to refresh your account status..
         /// </summary>
         public static string RefreshAccountStatusMessage {
@@ -96469,6 +98189,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Do you really wish to remove the member from the Group?.
+        /// </summary>
+        public static string RemoveGroupMemberConfirmation {
+            get {
+                return ResourceManager.GetString("RemoveGroupMemberConfirmation", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Remove location data before sharing.
         /// </summary>
         public static string RemoveLocationDataBeforeSharingText {
@@ -96681,6 +98410,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to There is no error report to show yet. AxCrypt has not recorded any errors for this account on this device..
+        /// </summary>
+        public static string ReportSnapshotEmptyText {
+            get {
+                return ResourceManager.GetString("ReportSnapshotEmptyText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to This is a snapshop report of detected errors in AxCrypt. Please copy all of this text and e-mail to:
         ///
         ///To: support@axcrypt.net
@@ -96689,6 +98427,15 @@ namespace AxCrypt.Content {
         public static string ReportSnapshotIntro {
             get {
                 return ResourceManager.GetString("ReportSnapshotIntro", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The error report could not be opened..
+        /// </summary>
+        public static string ReportSnapshotOpenFailedText {
+            get {
+                return ResourceManager.GetString("ReportSnapshotOpenFailedText", resourceCulture);
             }
         }
         
@@ -98241,6 +99988,24 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to This password-reset link has expired or already been used. Request a new one..
+        /// </summary>
+        public static string ResetLinkExpiredText {
+            get {
+                return ResourceManager.GetString("ResetLinkExpiredText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We sent a reset link to &lt;b&gt;@Model.UserEmail&lt;/b&gt;. Click the link in that email to set a new password..
+        /// </summary>
+        public static string ResetLinkSentText {
+            get {
+                return ResourceManager.GetString("ResetLinkSentText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to This is a video tutorial on how to reset password in AxCrypt.
         /// </summary>
         public static string ResetPasswordVideoTutorialText {
@@ -98372,6 +100137,15 @@ namespace AxCrypt.Content {
         public static string RestoreToOriginalToolTipText {
             get {
                 return ResourceManager.GetString("RestoreToOriginalToolTipText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We urge you to re-attempt the payment ASAP to &lt;b&gt;protect your sensitive data and continue enjoying the paid features&lt;/b&gt;..
+        /// </summary>
+        public static string RetryPaymentSoonText {
+            get {
+                return ResourceManager.GetString("RetryPaymentSoonText", resourceCulture);
             }
         }
         
@@ -100914,6 +102688,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Viewer plan opens and decrypts unlimited files. Upgrade to encrypt new files..
+        /// </summary>
+        public static string SecurityStatusFreePlanDecryptOnly {
+            get {
+                return ResourceManager.GetString("SecurityStatusFreePlanDecryptOnly", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Group key sharing.
         /// </summary>
         public static string SecurityStatusGroupkeySharing {
@@ -100986,6 +102769,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Unlimited decryption.
+        /// </summary>
+        public static string SecurityStatusUnlimitedDecryption {
+            get {
+                return ResourceManager.GetString("SecurityStatusUnlimitedDecryption", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to No daily caps — plus share keys with trusted recipients..
         /// </summary>
         public static string SecurityStatusUnlimitedDescription {
@@ -101018,6 +102810,15 @@ namespace AxCrypt.Content {
         public static string SeeAllText {
             get {
                 return ResourceManager.GetString("SeeAllText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to See Business →.
+        /// </summary>
+        public static string SeeBusinessButton {
+            get {
+                return ResourceManager.GetString("SeeBusinessButton", resourceCulture);
             }
         }
         
@@ -101139,15 +102940,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to selection is saved &amp; sign in and we&apos;ll take you straight to secure checkout..
-        /// </summary>
-        public static string SelectionSavedSignInText {
-            get {
-                return ResourceManager.GetString("SelectionSavedSignInText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Selection not supported.
         /// </summary>
         public static string SelectionNotSupportedText {
@@ -101162,6 +102954,15 @@ namespace AxCrypt.Content {
         public static string SelectionRequirementText {
             get {
                 return ResourceManager.GetString("SelectionRequirementText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to selection is saved &amp; sign in and we&apos;ll take you straight to secure checkout..
+        /// </summary>
+        public static string SelectionSavedSignInText {
+            get {
+                return ResourceManager.GetString("SelectionSavedSignInText", resourceCulture);
             }
         }
         
@@ -101198,6 +102999,15 @@ namespace AxCrypt.Content {
         public static string SelectOrAddItemDescription {
             get {
                 return ResourceManager.GetString("SelectOrAddItemDescription", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You need to select a plan to continue using AxCrypt.
+        /// </summary>
+        public static string SelectPlanToContinueText {
+            get {
+                return ResourceManager.GetString("SelectPlanToContinueText", resourceCulture);
             }
         }
         
@@ -101256,20 +103066,20 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Compose a new email with encrypted text.
-        /// </summary>
-        public static string SendEncryptedTextViaEmailTooltipText {
-            get {
-                return ResourceManager.GetString("SendEncryptedTextViaEmailTooltipText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Send end-to-end encrypted messages securely.
         /// </summary>
         public static string SendEncryptedMessagesText {
             get {
                 return ResourceManager.GetString("SendEncryptedMessagesText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Compose a new email with encrypted text.
+        /// </summary>
+        public static string SendEncryptedTextViaEmailTooltipText {
+            get {
+                return ResourceManager.GetString("SendEncryptedTextViaEmailTooltipText", resourceCulture);
             }
         }
         
@@ -101405,6 +103215,15 @@ namespace AxCrypt.Content {
         public static string SeparateFromAccountPasswordText {
             get {
                 return ResourceManager.GetString("SeparateFromAccountPasswordText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Everything you need for serious file security.
+        /// </summary>
+        public static string SeriousFileSecurityText {
+            get {
+                return ResourceManager.GetString("SeriousFileSecurityText", resourceCulture);
             }
         }
         
@@ -102002,6 +103821,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Sharing files with other people is not included in your plan. Please upgrade your plan to share files..
+        /// </summary>
+        public static string ShareKeysNotIncludedInPlanMessage {
+            get {
+                return ResourceManager.GetString("ShareKeysNotIncludedInPlanMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Share Keys.
         /// </summary>
         public static string ShareKeysToolStripMenuItemText {
@@ -102065,7 +103893,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to You're offline — connect to the internet to add people..
+        ///   Looks up a localized string similar to You&apos;re offline — connect to the internet to add people..
         /// </summary>
         public static string ShareOfflineCannotAddPeopleText {
             get {
@@ -102110,7 +103938,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to That person doesn't have an AxCrypt account yet..
+        ///   Looks up a localized string similar to That person doesn&apos;t have an AxCrypt account yet..
         /// </summary>
         public static string ShareRecipientNoAccountText {
             get {
@@ -103075,15 +104903,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Store and manage your encrypted passwords and secrets.
-        /// </summary>
-        public static string ManageEncryptedPasswordsText {
-            get {
-                return ResourceManager.GetString("ManageEncryptedPasswordsText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Strip make, model, and lens EXIF data.
         /// </summary>
         public static string StripCameraExifDataDescription {
@@ -103958,6 +105777,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Surname: .
+        /// </summary>
+        public static string SurnameLabel_ {
+            get {
+                return ResourceManager.GetString("SurnameLabel ", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Svenska (Swedish).
         /// </summary>
         public static string SwedishLanguageToolStripMenuItemText {
@@ -103990,6 +105818,15 @@ namespace AxCrypt.Content {
         public static string SwitchToDarkActionText {
             get {
                 return ResourceManager.GetString("SwitchToDarkActionText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to WARNING! For better viewing experience please switch it to desktop..
+        /// </summary>
+        public static string SwitchToDesktopWarningText {
+            get {
+                return ResourceManager.GetString("SwitchToDesktopWarningText", resourceCulture);
             }
         }
         
@@ -105749,15 +107586,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to This password-reset link has expired or already been used. Request a new one..
-        /// </summary>
-        public static string ResetLinkExpiredText {
-            get {
-                return ResourceManager.GetString("ResetLinkExpiredText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Tips.
         /// </summary>
         public static string TipsTitle {
@@ -105826,15 +107654,6 @@ namespace AxCrypt.Content {
         public static string ToChangeYourCurrentSubscriptionPlanText {
             get {
                 return ResourceManager.GetString("ToChangeYourCurrentSubscriptionPlanText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to To get started with your account, choose whether you are signing up for.
-        /// </summary>
-        public static string ChooseSignupTypeText {
-            get {
-                return ResourceManager.GetString("ChooseSignupTypeText", resourceCulture);
             }
         }
         
@@ -105916,6 +107735,15 @@ namespace AxCrypt.Content {
         public static string TrayBalloonTooltip {
             get {
                 return ResourceManager.GetString("TrayBalloonTooltip", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Premium and Business include a @trialDays-day trial. Free is still available if you prefer to start without paid features..
+        /// </summary>
+        public static string TrialAndFreePlanInfoText {
+            get {
+                return ResourceManager.GetString("TrialAndFreePlanInfoText", resourceCulture);
             }
         }
         
@@ -106039,6 +107867,60 @@ namespace AxCrypt.Content {
         public static string TryBrokenFileDescription {
             get {
                 return ResourceManager.GetString("TryBrokenFileDescription", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &apos;{0}&apos; could not be recovered because the operation failed. The encrypted original is untouched..
+        /// </summary>
+        public static string TryBrokenFileExceptionText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileExceptionText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &apos;{0}&apos; could not be recovered ({1}). The encrypted original is untouched..
+        /// </summary>
+        public static string TryBrokenFileFailedText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &apos;{0}&apos; was not recovered: no valid password was given..
+        /// </summary>
+        public static string TryBrokenFileNoPasswordText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileNoPasswordText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &apos;{0}&apos; was recovered, but saving the recovered copy &apos;{1}&apos; next to the original failed. The original encrypted file is untouched — please try again..
+        /// </summary>
+        public static string TryBrokenFileSaveFailedText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileSaveFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to File recovered..
+        /// </summary>
+        public static string TryBrokenFileSucceededAlertText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileSucceededAlertText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Recovered everything that could be decrypted from &apos;{0}&apos; and saved it as &apos;{1}&apos; next to the original. The encrypted original is untouched..
+        /// </summary>
+        public static string TryBrokenFileSucceededText {
+            get {
+                return ResourceManager.GetString("TryBrokenFileSucceededText", resourceCulture);
             }
         }
         
@@ -107798,25 +109680,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Use a passphrase — 4 random words are easy to remember
-        ///Mix in a number and symbol:Tree$Cloud9.
-        /// </summary>
-        public static string PassphraseExampleText {
-            get {
-                return ResourceManager.GetString("PassphraseExampleText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use a passphrase you can remember. Avoid reusing passwords from other services..
-        /// </summary>
-        public static string PassphraseAdviceText {
-            get {
-                return ResourceManager.GetString("PassphraseAdviceText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Use a recovery code.
         /// </summary>
         public static string UseARecoveryCodeText {
@@ -107975,24 +109838,6 @@ namespace AxCrypt.Content {
         public static string UsersWithAccessText {
             get {
                 return ResourceManager.GetString("UsersWithAccessText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use this page to detail your site&apos;s privacy policy..
-        /// </summary>
-        public static string PrivacyPolicyPlaceholderText {
-            get {
-                return ResourceManager.GetString("PrivacyPolicyPlaceholderText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use your email to create a verified AxCrypt ID, or sign in with an existing account before checkout..
-        /// </summary>
-        public static string CreateOrSignInBeforeCheckoutText {
-            get {
-                return ResourceManager.GetString("CreateOrSignInBeforeCheckoutText", resourceCulture);
             }
         }
         
@@ -109240,6 +111085,60 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to The verification of &apos;{0}&apos; could not be completed because the operation failed..
+        /// </summary>
+        public static string VerifyFileExceptionText {
+            get {
+                return ResourceManager.GetString("VerifyFileExceptionText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &apos;{0}&apos; could not be verified ({1})..
+        /// </summary>
+        public static string VerifyFileFailedText {
+            get {
+                return ResourceManager.GetString("VerifyFileFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &apos;{0}&apos; failed the integrity check. Its content does not match its integrity seal (HMAC), so the file has been changed or damaged. {1} may recover part of it..
+        /// </summary>
+        public static string VerifyFileHmacFailedText {
+            get {
+                return ResourceManager.GetString("VerifyFileHmacFailedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &apos;{0}&apos; was not verified: no valid password was given..
+        /// </summary>
+        public static string VerifyFileNoPasswordText {
+            get {
+                return ResourceManager.GetString("VerifyFileNoPasswordText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to File verified..
+        /// </summary>
+        public static string VerifyFileSucceededAlertText {
+            get {
+                return ResourceManager.GetString("VerifyFileSucceededAlertText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &apos;{0}&apos; verified OK. It opens with the given password and its integrity seal (HMAC) matches the content, so the file is intact..
+        /// </summary>
+        public static string VerifyFileSucceededText {
+            get {
+                return ResourceManager.GetString("VerifyFileSucceededText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Check and Verify File.
         /// </summary>
         public static string VerifyFileToolStripMenuItem {
@@ -109357,6 +111256,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Viewer sign-up · open encrypted files · no card needed.
+        /// </summary>
+        public static string ViewerSignUpNoCardNeededMessage {
+            get {
+                return ResourceManager.GetString("ViewerSignUpNoCardNeededMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Viewer - only for decryption.
         /// </summary>
         public static string ViewerTitle {
@@ -109438,15 +111346,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to WARNING! For better viewing experience please switch it to desktop..
-        /// </summary>
-        public static string SwitchToDesktopWarningText {
-            get {
-                return ResourceManager.GetString("SwitchToDesktopWarningText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Warning!.
         /// </summary>
         public static string WarningTitle {
@@ -109524,15 +111423,6 @@ namespace AxCrypt.Content {
         public static string WeakPasswordLabel {
             get {
                 return ResourceManager.GetString("WeakPasswordLabel", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to We are still keeping your data secure while you retry your payment..
-        /// </summary>
-        public static string DataSecureDuringRetryText {
-            get {
-                return ResourceManager.GetString("DataSecureDuringRetryText", resourceCulture);
             }
         }
         
@@ -109644,33 +111534,6 @@ namespace AxCrypt.Content {
         public static string WeOfferLabel {
             get {
                 return ResourceManager.GetString("WeOfferLabel", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to We&apos;re sorry to inform you that your recent payment for your AxCrypt subscription was unsuccessful..
-        /// </summary>
-        public static string PaymentUnsuccessfulText {
-            get {
-                return ResourceManager.GetString("PaymentUnsuccessfulText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to We sent a reset link to &lt;b&gt;@Model.UserEmail&lt;/b&gt;. Click the link in that email to set a new password..
-        /// </summary>
-        public static string ResetLinkSentText {
-            get {
-                return ResourceManager.GetString("ResetLinkSentText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to We urge you to re-attempt the payment ASAP to &lt;b&gt;protect your sensitive data and continue enjoying the paid features&lt;/b&gt;..
-        /// </summary>
-        public static string RetryPaymentSoonText {
-            get {
-                return ResourceManager.GetString("RetryPaymentSoonText", resourceCulture);
             }
         }
         
@@ -110708,15 +112571,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to You need to select a plan to continue using AxCrypt.
-        /// </summary>
-        public static string SelectPlanToContinueText {
-            get {
-                return ResourceManager.GetString("SelectPlanToContinueText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Your account setup isn’t finished yet..
         /// </summary>
         public static string YourAccountSetupIsnTFinishedYetText {
@@ -110731,15 +112585,6 @@ namespace AxCrypt.Content {
         public static string YourBusinessAccountLabel {
             get {
                 return ResourceManager.GetString("YourBusinessAccountLabel", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to your card is charged only after the trial ends.
-        /// </summary>
-        public static string ChargedAfterTrialText {
-            get {
-                return ResourceManager.GetString("ChargedAfterTrialText", resourceCulture);
             }
         }
         
@@ -110816,15 +112661,6 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Your payment failed due to the following reason(s)..
-        /// </summary>
-        public static string PaymentFailedReasonsText {
-            get {
-                return ResourceManager.GetString("PaymentFailedReasonsText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Your Recent Payment Was Unsuccessful!.
         /// </summary>
         public static string YourRecentPaymentWasUnsuccessfulText {
@@ -110857,15 +112693,6 @@ namespace AxCrypt.Content {
         public static string YourVaultText {
             get {
                 return ResourceManager.GetString("YourVaultText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Zero-knowledge by design &amp; we never see your password..
-        /// </summary>
-        public static string ZeroKnowledgePasswordText {
-            get {
-                return ResourceManager.GetString("ZeroKnowledgePasswordText", resourceCulture);
             }
         }
         
@@ -110906,209 +112733,11 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Activate Viewer Account.
+        ///   Looks up a localized string similar to Zero-knowledge by design &amp; we never see your password..
         /// </summary>
-        public static string ActivateViewerAccountButton {
+        public static string ZeroKnowledgePasswordText {
             get {
-                return ResourceManager.GetString("ActivateViewerAccountButton", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to ← Back to Premium.
-        /// </summary>
-        public static string BackToPremiumButton {
-            get {
-                return ResourceManager.GetString("BackToPremiumButton", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Back to sign in.
-        /// </summary>
-        public static string BackToSignInText {
-            get {
-                return ResourceManager.GetString("BackToSignInText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Buying for a company?.
-        /// </summary>
-        public static string BuyingForACompanyMessage {
-            get {
-                return ResourceManager.GetString("BuyingForACompanyMessage", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Continue free.
-        /// </summary>
-        public static string ContinueFreeButton {
-            get {
-                return ResourceManager.GetString("ContinueFreeButton", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Only need to open shared files?.
-        /// </summary>
-        public static string OnlyNeedToOpenSharedFilesMessage {
-            get {
-                return ResourceManager.GetString("OnlyNeedToOpenSharedFilesMessage", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to See Business →.
-        /// </summary>
-        public static string SeeBusinessButton {
-            get {
-                return ResourceManager.GetString("SeeBusinessButton", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Viewer sign-up · open encrypted files · no card needed.
-        /// </summary>
-        public static string ViewerSignUpNoCardNeededMessage {
-            get {
-                return ResourceManager.GetString("ViewerSignUpNoCardNeededMessage", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sharing files with other people is not included in your plan. Please upgrade your plan to share files..
-        /// </summary>
-        public static string ShareKeysNotIncludedInPlanMessage {
-            get {
-                return ResourceManager.GetString("ShareKeysNotIncludedInPlanMessage", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to There is no error report to show yet. AxCrypt has not recorded any errors for this account on this d....
-        /// </summary>
-        public static string ReportSnapshotEmptyText {
-            get {
-                return ResourceManager.GetString("ReportSnapshotEmptyText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The error report could not be opened..
-        /// </summary>
-        public static string ReportSnapshotOpenFailedText {
-            get {
-                return ResourceManager.GetString("ReportSnapshotOpenFailedText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to '{0}' was not recovered: no valid password was given..
-        /// </summary>
-        public static string TryBrokenFileNoPasswordText {
-            get {
-                return ResourceManager.GetString("TryBrokenFileNoPasswordText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to '{0}' could not be recovered ({1}). The encrypted original is untouched..
-        /// </summary>
-        public static string TryBrokenFileFailedText {
-            get {
-                return ResourceManager.GetString("TryBrokenFileFailedText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to '{0}' could not be recovered because the operation failed. The encrypted original is untouched..
-        /// </summary>
-        public static string TryBrokenFileExceptionText {
-            get {
-                return ResourceManager.GetString("TryBrokenFileExceptionText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to '{0}' was recovered, but saving the recovered copy '{1}' next to the original failed. The original e....
-        /// </summary>
-        public static string TryBrokenFileSaveFailedText {
-            get {
-                return ResourceManager.GetString("TryBrokenFileSaveFailedText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recovered everything that could be decrypted from '{0}' and saved it as '{1}' next to the original. ....
-        /// </summary>
-        public static string TryBrokenFileSucceededText {
-            get {
-                return ResourceManager.GetString("TryBrokenFileSucceededText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to File recovered..
-        /// </summary>
-        public static string TryBrokenFileSucceededAlertText {
-            get {
-                return ResourceManager.GetString("TryBrokenFileSucceededAlertText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to '{0}' verified OK. It opens with the given password and its integrity seal (HMAC) matches the conten....
-        /// </summary>
-        public static string VerifyFileSucceededText {
-            get {
-                return ResourceManager.GetString("VerifyFileSucceededText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to File verified..
-        /// </summary>
-        public static string VerifyFileSucceededAlertText {
-            get {
-                return ResourceManager.GetString("VerifyFileSucceededAlertText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to '{0}' failed the integrity check. Its content does not match its integrity seal (HMAC), so the file ....
-        /// </summary>
-        public static string VerifyFileHmacFailedText {
-            get {
-                return ResourceManager.GetString("VerifyFileHmacFailedText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to '{0}' was not verified: no valid password was given..
-        /// </summary>
-        public static string VerifyFileNoPasswordText {
-            get {
-                return ResourceManager.GetString("VerifyFileNoPasswordText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to '{0}' could not be verified ({1})..
-        /// </summary>
-        public static string VerifyFileFailedText {
-            get {
-                return ResourceManager.GetString("VerifyFileFailedText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The verification of '{0}' could not be completed because the operation failed..
-        /// </summary>
-        public static string VerifyFileExceptionText {
-            get {
-                return ResourceManager.GetString("VerifyFileExceptionText", resourceCulture);
+                return ResourceManager.GetString("ZeroKnowledgePasswordText", resourceCulture);
             }
         }
     }
