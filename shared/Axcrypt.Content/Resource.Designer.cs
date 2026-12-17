@@ -60424,6 +60424,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Can&apos;t delete {0}. This user is in these groups: {1}. Remove them from the groups first, then try again..
+        /// </summary>
+        public static string DeleteMemberInGroupsErrorText {
+            get {
+                return ResourceManager.GetString("DeleteMemberInGroupsErrorText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Failed to delete notification(s)!.
         /// </summary>
         public static string DeleteNotificationFailure {
@@ -78454,7 +78463,7 @@ namespace AxCrypt.Content {
                 return ResourceManager.GetString("KeySharedCloudFileLinkMailSubject", resourceCulture);
             }
         }
-
+        
         /// <summary>
         ///   Looks up a localized string similar to You can download the AxCrypt app from &lt;span&gt;&lt;a href=&apos;/download/&apos;&gt;our website.&lt;/span&gt;.
         /// </summary>
@@ -78609,7 +78618,7 @@ namespace AxCrypt.Content {
                 return ResourceManager.GetString("KeySharedLocalFileMailSubject", resourceCulture);
             }
         }
-
+        
         /// <summary>
         ///   Looks up a localized string similar to Small but important details you should know before sharing files..
         /// </summary>
