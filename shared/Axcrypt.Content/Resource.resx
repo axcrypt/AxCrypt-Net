@@ -20352,6 +20352,9 @@ We're sad to see you go and hope you enjoyed your time with AxCrypt!</value>
   <data name="DeleteItemText" xml:space="preserve">
     <value>Delete item</value>
   </data>
+  <data name="DeleteMemberInGroupsErrorText" xml:space="preserve">
+    <value>Can't delete {0}. This user is in these groups: {1}. Remove them from the groups first, then try again.</value>
+  </data>
   <data name="DeleteNotificationFailure" xml:space="preserve">
     <value>Failed to delete notification(s)!</value>
   </data>
@@ -26343,6 +26346,9 @@ EU VAT Number SE556967618101</value>
     <value>Add recipients to the list of people who you want to share this file with.
 
 A recipient is identified by the AxCrypt ID sign in email, but we do not send the file! Here you add the recipients' key to the file. You still have to share the actual file with the recipient afterwards.</value>
+  </data>
+  <data name="KeySharedLocalFileMailSubject" xml:space="preserve">
+    <value>{{user_email}} shared access to an encrypted file with you</value>
   </data>
   <data name="KeySharedLocalFileMailSubject" xml:space="preserve">
     <value>{{user_email}} shared access to an encrypted file with you</value>
@@ -33423,6 +33429,27 @@ Subject: AxCrypt Report Snapshot</value>
   </data>
   <data name="ResellerSubscriptionExpiredWarning" xml:space="preserve">
     <value>!!Your subscription has expired since {0}. Please contact &lt;a href="mailto:reseller@axcrypt.net"&gt;support&lt;/a&gt; to have it extended.</value>
+  </data>
+  <data name="ResellerUserInvitationMailBodyText" xml:space="preserve">
+    <value>Invitation details</value>
+  </data>
+  <data name="ResellerUserInvitationMailSubject" xml:space="preserve">
+    <value>You were added to {{reseller_company_name}}'s AxCrypt reseller account.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText1" xml:space="preserve">
+    <value>&lt;strong&gt;{{to_email}}&lt;/strong&gt; added your existing AxCrypt account to &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt;'s reseller account.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText2" xml:space="preserve">
+    <value>No action is needed</value>
+  </data>
+  <data name="ResellerUserInvitationMailText3" xml:space="preserve">
+    <value>Use your existing AxCrypt account to sign in and continue.</value>
+  </data>
+  <data name="ResellerUserInvitationMailText4" xml:space="preserve">
+    <value>If you do not recognize this change, contact your reseller administrator.</value>
+  </data>
+  <data name="ResellerUserInvitationMailTitleText" xml:space="preserve">
+    <value>You were added to a reseller account</value>
   </data>
   <data name="ResellerUserInvitationMailBodyText" xml:space="preserve">
     <value>Invitation details</value>
