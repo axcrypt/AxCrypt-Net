@@ -25,23 +25,50 @@ namespace AxCrypt.Api
                 throw new ArgumentNullException(nameof(request));
             }
 
+            RestResponse response;
             try
             {
-                RestResponse response = await RestCaller.SendAsync(identity, request).Free();
-                return response;
+                response = await RestCaller.SendAsync(identity, request).Free();
+            }
+            catch (OfflineApiException oex) when (oex.IsTimeout)
+            {
+                // Server slow, network fine: stays online unless the server keeps timing out.
+                TrackOnlineState(state => state.RegisterApiTimeout());
+                throw;
             }
             catch (OperationCanceledException ex)
             {
-                throw new OfflineApiException(ApiCallMessage(request, ex), ex);
+                TrackOnlineState(state => state.RegisterApiTimeout());
+                throw OfflineApiException.Timeout(ApiCallMessage(request, ex), ex);
             }
             catch (TimeoutException ex)
             {
-                throw new OfflineApiException(ApiCallMessage(request, ex), ex);
+                TrackOnlineState(state => state.RegisterApiTimeout());
+                throw OfflineApiException.Timeout(ApiCallMessage(request, ex), ex);
             }
             catch (Exception ex) when (!(ex is OfflineApiException))
             {
                 throw new ApiException(ApiCallMessage(request, ex), ex);
             }
+
+            TrackOnlineState(state => state.RegisterApiResponse());
+            return response;
+        }
+
+        // ApiCaller is also used where no AxCryptOnlineState is registered (unit tests, server-side code). There is no
+        // online state to track then, and the API call itself must not fail because of it.
+        private static void TrackOnlineState(Action<AxCryptOnlineState> track)
+        {
+            AxCryptOnlineState onlineState;
+            try
+            {
+                onlineState = New<AxCryptOnlineState>();
+            }
+            catch (ArgumentException)
+            {
+                return;
+            }
+            track(onlineState);
         }
 
         public static void EnsureStatusOk(RestResponse restResponse)
@@ -57,6 +84,8 @@ namespace AxCrypt.Api
             }
             if (restResponse.StatusCode == HttpStatusCode.ServiceUnavailable)
             {
+                // The server is down: go offline, as the exception's constructor used to do.
+                TrackOnlineState(state => state.IsOnline = false);
                 throw new OfflineApiException("Service unavailable.");
             }
             if (restResponse.StatusCode == HttpStatusCode.BadRequest)
