@@ -1330,6 +1330,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Too many attempts, so your account is locked for 10 minutes. Wait 10 minutes, then try again with the same verification code..
+        /// </summary>
+        public static string ActivateErrorLockedOut {
+            get {
+                return ResourceManager.GetString("ActivateErrorLockedOut", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Password reset failed. A password reset request has not been made for this AxCrypt ID..
         /// </summary>
         public static string ActivateErrorNoRequest {
@@ -78438,6 +78447,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to {{user_email}} shared an encrypted cloud file with you.
+        /// </summary>
+        public static string KeySharedCloudFileLinkMailSubject {
+            get {
+                return ResourceManager.GetString("KeySharedCloudFileLinkMailSubject", resourceCulture);
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to You can download the AxCrypt app from &lt;span&gt;&lt;a href=&apos;/download/&apos;&gt;our website.&lt;/span&gt;.
         /// </summary>
         public static string KeyShareDesktopCarouselParagraph {
@@ -78583,6 +78601,15 @@ namespace AxCrypt.Content {
             }
         }
         
+        /// <summary>
+        ///   Looks up a localized string similar to {{user_email}} shared access to an encrypted file with you.
+        /// </summary>
+        public static string KeySharedLocalFileMailSubject {
+            get {
+                return ResourceManager.GetString("KeySharedLocalFileMailSubject", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized string similar to Small but important details you should know before sharing files..
         /// </summary>
@@ -98548,6 +98575,15 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to RESELLER ACCOUNT.
+        /// </summary>
+        public static string ResellerAccountText {
+            get {
+                return ResourceManager.GetString("ResellerAccountText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Annual Revenue in EUR or USD.
         /// </summary>
         public static string ResellerApplicationAnnualRevenueLabel {
@@ -98661,6 +98697,69 @@ namespace AxCrypt.Content {
         public static string ResellerApplicationVatLabel {
             get {
                 return ResourceManager.GetString("ResellerApplicationVatLabel", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your AxCrypt reseller application was approved.
+        /// </summary>
+        public static string ResellerApprovalInvitationMailSubject {
+            get {
+                return ResourceManager.GetString("ResellerApprovalInvitationMailSubject", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Account details.
+        /// </summary>
+        public static string ResellerApprovalMailBodyText {
+            get {
+                return ResourceManager.GetString("ResellerApprovalMailBodyText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Activate reseller account.
+        /// </summary>
+        public static string ResellerApprovalMailButtonText {
+            get {
+                return ResourceManager.GetString("ResellerApprovalMailButtonText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your reseller account for &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt; has been approved. Activate your account to get started..
+        /// </summary>
+        public static string ResellerApprovalMailText1 {
+            get {
+                return ResourceManager.GetString("ResellerApprovalMailText1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Getting started information is available in the &lt;a href=&quot;https://partner.axcrypt.net/reseller/&quot; target=&quot;_blank&quot; style=&quot;color: #48772c; text-decoration: underline; font-weight: 700&quot;&gt;reseller guide&lt;/a&gt;.
+        /// </summary>
+        public static string ResellerApprovalMailText2 {
+            get {
+                return ResourceManager.GetString("ResellerApprovalMailText2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to For your security, only activate an account if you requested this reseller account..
+        /// </summary>
+        public static string ResellerApprovalMailText3 {
+            get {
+                return ResourceManager.GetString("ResellerApprovalMailText3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your application was approved.
+        /// </summary>
+        public static string ResellerApprovalMailTitleText {
+            get {
+                return ResourceManager.GetString("ResellerApprovalMailTitleText", resourceCulture);
             }
         }
         
@@ -99817,11 +99916,200 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Invitation details.
+        /// </summary>
+        public static string ResellerMemberInvitationMailBodyText {
+            get {
+                return ResourceManager.GetString("ResellerMemberInvitationMailBodyText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Activate your account.
+        /// </summary>
+        public static string ResellerMemberInvitationMailButtonText {
+            get {
+                return ResourceManager.GetString("ResellerMemberInvitationMailButtonText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You were added to {{reseller_company_name}}&apos;s AxCrypt reseller account..
+        /// </summary>
+        public static string ResellerMemberInvitationMailSubject {
+            get {
+                return ResourceManager.GetString("ResellerMemberInvitationMailSubject", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;{{user_email}}&lt;/strong&gt; invited you to join &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt;&apos;s reseller account. Activate your AxCrypt account to get started..
+        /// </summary>
+        public static string ResellerMemberInvitationMailText1 {
+            get {
+                return ResourceManager.GetString("ResellerMemberInvitationMailText1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Learn how to get started in the &lt;a href=&quot;https://partner.axcrypt.net/reseller/&quot; target=&quot;_blank&quot; style=&quot;color: #48772c; text-decoration: underline; font-weight: 700&quot;&gt;reseller guide&lt;/a&gt;.
+        /// </summary>
+        public static string ResellerMemberInvitationMailText2 {
+            get {
+                return ResourceManager.GetString("ResellerMemberInvitationMailText2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Only activate this account if you recognize the reseller and the person who sent this invitation..
+        /// </summary>
+        public static string ResellerMemberInvitationMailText3 {
+            get {
+                return ResourceManager.GetString("ResellerMemberInvitationMailText3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Activate your account.
+        /// </summary>
+        public static string ResellerMemberInvitationMailTitleText {
+            get {
+                return ResourceManager.GetString("ResellerMemberInvitationMailTitleText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Access details.
+        /// </summary>
+        public static string ResellerMemberRemovedMailBodyText {
+            get {
+                return ResourceManager.GetString("ResellerMemberRemovedMailBodyText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You were removed from {{reseller_company_name}}&apos;s AxCrypt reseller account.
+        /// </summary>
+        public static string ResellerMemberRemovedMailSubject {
+            get {
+                return ResourceManager.GetString("ResellerMemberRemovedMailSubject", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;{{user_email}}&lt;/strong&gt; removed your access to &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt;&apos;s reseller account..
+        /// </summary>
+        public static string ResellerMemberRemovedMailText1 {
+            get {
+                return ResourceManager.GetString("ResellerMemberRemovedMailText1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Need assistance?.
+        /// </summary>
+        public static string ResellerMemberRemovedMailText2 {
+            get {
+                return ResourceManager.GetString("ResellerMemberRemovedMailText2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If you believe this change was made in error, contact your reseller administrator..
+        /// </summary>
+        public static string ResellerMemberRemovedMailText3 {
+            get {
+                return ResourceManager.GetString("ResellerMemberRemovedMailText3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to For account questions, use the support links below..
+        /// </summary>
+        public static string ResellerMemberRemovedMailText4 {
+            get {
+                return ResourceManager.GetString("ResellerMemberRemovedMailText4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You were removed from a reseller account.
+        /// </summary>
+        public static string ResellerMemberRemovedMailTitleText {
+            get {
+                return ResourceManager.GetString("ResellerMemberRemovedMailTitleText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to ResellerPortal.
         /// </summary>
         public static string ResellerPortalTitle {
             get {
                 return ResourceManager.GetString("ResellerPortalTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Application details.
+        /// </summary>
+        public static string ResellerRegistrationMailBodyText {
+            get {
+                return ResourceManager.GetString("ResellerRegistrationMailBodyText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your AxCrypt reseller application is under review....
+        /// </summary>
+        public static string ResellerRegistrationMailSubject {
+            get {
+                return ResourceManager.GetString("ResellerRegistrationMailSubject", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Thank you, &lt;strong&gt;{{user_email}}&lt;/strong&gt;. Your reseller application was submitted successfully..
+        /// </summary>
+        public static string ResellerRegistrationMailText1 {
+            get {
+                return ResourceManager.GetString("ResellerRegistrationMailText1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to What happens next.
+        /// </summary>
+        public static string ResellerRegistrationMailText2 {
+            get {
+                return ResourceManager.GetString("ResellerRegistrationMailText2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to An AxCrypt representative will review your application and approve it as soon as possible. We will email you when the review is complete..
+        /// </summary>
+        public static string ResellerRegistrationMailText3 {
+            get {
+                return ResourceManager.GetString("ResellerRegistrationMailText3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If you did not submit this application, please contact AxCrypt Support..
+        /// </summary>
+        public static string ResellerRegistrationMailText4 {
+            get {
+                return ResourceManager.GetString("ResellerRegistrationMailText4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We received your application.
+        /// </summary>
+        public static string ResellerRegistrationMailTitleText {
+            get {
+                return ResourceManager.GetString("ResellerRegistrationMailTitleText", resourceCulture);
             }
         }
         
@@ -99858,6 +100146,69 @@ namespace AxCrypt.Content {
         public static string ResellerSubscriptionExpiredWarning {
             get {
                 return ResourceManager.GetString("ResellerSubscriptionExpiredWarning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Invitation details.
+        /// </summary>
+        public static string ResellerUserInvitationMailBodyText {
+            get {
+                return ResourceManager.GetString("ResellerUserInvitationMailBodyText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You were added to {{reseller_company_name}}&apos;s AxCrypt reseller account..
+        /// </summary>
+        public static string ResellerUserInvitationMailSubject {
+            get {
+                return ResourceManager.GetString("ResellerUserInvitationMailSubject", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;{{to_email}}&lt;/strong&gt; added your existing AxCrypt account to &lt;strong&gt;{{reseller_company_name}}&lt;/strong&gt;&apos;s reseller account..
+        /// </summary>
+        public static string ResellerUserInvitationMailText1 {
+            get {
+                return ResourceManager.GetString("ResellerUserInvitationMailText1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No action is needed.
+        /// </summary>
+        public static string ResellerUserInvitationMailText2 {
+            get {
+                return ResourceManager.GetString("ResellerUserInvitationMailText2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use your existing AxCrypt account to sign in and continue..
+        /// </summary>
+        public static string ResellerUserInvitationMailText3 {
+            get {
+                return ResourceManager.GetString("ResellerUserInvitationMailText3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If you do not recognize this change, contact your reseller administrator..
+        /// </summary>
+        public static string ResellerUserInvitationMailText4 {
+            get {
+                return ResourceManager.GetString("ResellerUserInvitationMailText4", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You were added to a reseller account.
+        /// </summary>
+        public static string ResellerUserInvitationMailTitleText {
+            get {
+                return ResourceManager.GetString("ResellerUserInvitationMailTitleText", resourceCulture);
             }
         }
         
