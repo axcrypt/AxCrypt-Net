@@ -9,7 +9,7 @@ namespace AxCrypt.Api.Model.Migration
         {
         }
 
-        public NewsLetterApiModel(int id, string uniqueName, string subject, string tag,
+        public NewsLetterApiModel(string id, string uniqueName, string subject, string tag,
             string twoLetterisolanguagename, DateTime firstUtc, DateTime lastUtc, string userFilter,
             string newsletterLanguage, string subscriptionLevels, int emailLimit, string emailFilter,
             int accountsolderthanindaysfilter, bool isReseller, DateTime createddate, DateTime sentdate, bool excludeTrialOrPaidUsers)
@@ -34,9 +34,9 @@ namespace AxCrypt.Api.Model.Migration
         }
 
         [JsonProperty("id")]
-        public int Id { get; set; }
+        public string Id { get; set; }
 
-        [JsonProperty("uniquename")]
+        [JsonProperty("uniqueName")]
         public string UniqueName { get; set; }
 
         [JsonProperty("subject")]
@@ -45,43 +45,43 @@ namespace AxCrypt.Api.Model.Migration
         [JsonProperty("tag")]
         public string Tag { get; set; }
 
-        [JsonProperty("TwoletterisolanguageName")]
+        [JsonProperty("twoLetterISOLanguageName")]
         public string TwoLetterISOLanguageName { get; set; }
 
-        [JsonProperty("firstutc")]
+        [JsonProperty("firstDate")]
         public DateTime FirstUtc { get; set; }
 
-        [JsonProperty("lastutc")]
+        [JsonProperty("lastDate")]
         public DateTime LastUtc { get; set; }
 
-        [JsonProperty("userfilter")]
+        [JsonProperty("userFilter")]
         public string UserFilter { get; set; }
 
-        [JsonProperty("newsletterlanguage")]
+        [JsonProperty("languageFilter")]
         public string NewsletterLanguage { get; set; }
 
-        [JsonProperty("subscriptionlevels")]
+        [JsonProperty("subscriptionLevel")]
         public string SubscriptionLevels { get; set; }
 
-        [JsonProperty("emaillimit")]
+        [JsonProperty("emailSendLimit")]
         public int EmailLimit { get; set; }
 
-        [JsonProperty("emailfilter")]
+        [JsonProperty("emailFilter")]
         public string EmailFilter { get; set; }
 
-        [JsonProperty("accountsolderthanindaysfilter")]
+        [JsonProperty("accountsOlderThanFilter")]
         public int AccountsOlderThanInDaysFilter { get; set; }
 
-        [JsonProperty("isreseller")]
+        [JsonProperty("isReseller")]
         public bool IsReseller { get; set; }
 
-        [JsonProperty("createddate")]
+        [JsonProperty("createdDate")]
         public DateTime CreatedDate { get; set; }
 
-        [JsonProperty("sentdate")]
+        [JsonProperty("sentDate")]
         public DateTime SentDate { get; set; }
 
-        [JsonProperty("excludetrialorpaidUsers")]
+        [JsonProperty("excludePaidTrialUsers")]
         public bool ExcludeTrialOrPaidUsers { get; set; }
     }
 }
