@@ -37952,4 +37952,184 @@ no prompts. By default UI and all prompts are displayed.
   <data name="VerifyFileExceptionText" xml:space="preserve">
     <value>The verification of '{0}' could not be completed because the operation failed.</value>
   </data>
+  <data name="PlanUpgradeBusinessBackTitle" xml:space="preserve">
+    <value>Get Business back</value>
+  </data>
+  <data name="PlanUpgradeBusinessCreditLabel" xml:space="preserve">
+    <value>Business credit</value>
+  </data>
+  <data name="PlanUpgradeBusinessEndedText" xml:space="preserve">
+    <value>Your Business plan ended · Same company, users and settings</value>
+  </data>
+  <data name="PlanUpgradeBusinessFeaturesText" xml:space="preserve">
+    <value>Master key, groups, shared files and access control</value>
+  </data>
+  <data name="PlanUpgradeBusinessPitchText" xml:space="preserve">
+    <value>Master key, groups, shared files and access control for your whole team.</value>
+  </data>
+  <data name="PlanUpgradeBusinessRestrictionText" xml:space="preserve">
+    <value>Can't be combined with the Business trial.</value>
+  </data>
+  <data name="PlanUpgradeBusinessTitle" xml:space="preserve">
+    <value>Bring AxCrypt to your team</value>
+  </data>
+  <data name="PlanUpgradeBusinessTrialNote" xml:space="preserve">
+    <value>Your trial ends when you start Business. You won't be charged for Premium.</value>
+  </data>
+  <data name="PlanUpgradeBusinessYearlyFailedMessage" xml:space="preserve">
+    <value>We couldn't switch your Business plan to yearly. Only the administrator who pays for the plan can do this.</value>
+  </data>
+  <data name="PlanUpgradeBusinessYearlyRestrictionText" xml:space="preserve">
+    <value>Yearly billing and card payment only. Same number of users; add users later from Business admin.</value>
+  </data>
+  <data name="PlanUpgradeBusinessYearlySubtitle" xml:space="preserve">
+    <value>Switch to yearly billing with credit for the unused days of this month.</value>
+  </data>
+  <data name="PlanUpgradeBusinessYearlyTrialNote" xml:space="preserve">
+    <value>Your trial ends when you pay for the yearly Business plan, which starts today. You won't be charged monthly.</value>
+  </data>
+  <data name="PlanUpgradeCurrentPlanTitle" xml:space="preserve">
+    <value>Your current plan</value>
+  </data>
+  <data name="PlanUpgradeDaysFreeText" xml:space="preserve">
+    <value>{0} days free</value>
+  </data>
+  <data name="PlanUpgradeEndedDateText" xml:space="preserve">
+    <value>Ended {0}</value>
+  </data>
+  <data name="PlanUpgradeEndsDateText" xml:space="preserve">
+    <value>ends {0}</value>
+  </data>
+  <data name="PlanUpgradeFirstPaymentText" xml:space="preserve">
+    <value>Any leftover stays on your account for future invoices.</value>
+  </data>
+  <data name="PlanUpgradeFirstPaymentTitle" xml:space="preserve">
+    <value>Applied to your first payment</value>
+  </data>
+  <data name="PlanUpgradeGetPremiumTitle" xml:space="preserve">
+    <value>Get Premium</value>
+  </data>
+  <data name="PlanUpgradeHowCreditWorksText" xml:space="preserve">
+    <value>How your credit works</value>
+  </data>
+  <data name="PlanUpgradeInvoiceCreditText" xml:space="preserve">
+    <value>Credit for unused time on your previous plan</value>
+  </data>
+  <data name="PlanUpgradeInvoiceCreditTitle" xml:space="preserve">
+    <value>Proration credit</value>
+  </data>
+  <data name="PlanUpgradeLeftoverCreditText" xml:space="preserve">
+    <value>{0} of your credit is kept on your account for your next invoices.</value>
+  </data>
+  <data name="PlanUpgradeMonthlyBusinessExistsMessage" xml:space="preserve">
+    <value>You already have a monthly Business plan. You can switch it to yearly.</value>
+  </data>
+  <data name="PlanUpgradeMonthlyPlanEndsTitle" xml:space="preserve">
+    <value>Monthly plan ends</value>
+  </data>
+  <data name="PlanUpgradeMonthlyPlanName" xml:space="preserve">
+    <value>{0} · monthly</value>
+  </data>
+  <data name="PlanUpgradeOnceBusinessPaidText" xml:space="preserve">
+    <value>Once Business is paid.</value>
+  </data>
+  <data name="PlanUpgradeOnceYearlyPaidText" xml:space="preserve">
+    <value>Once the yearly plan is paid.</value>
+  </data>
+  <data name="PlanUpgradeOneUserText" xml:space="preserve">
+    <value>1 user</value>
+  </data>
+  <data name="PlanUpgradePaidStartedTodayText" xml:space="preserve">
+    <value>Paid {0} · started today</value>
+  </data>
+  <data name="PlanUpgradePaidUsedDaysText" xml:space="preserve">
+    <value>Paid {0} · used {1} days</value>
+  </data>
+  <data name="PlanUpgradePaidUsedOneDayText" xml:space="preserve">
+    <value>Paid {0} · used 1 day</value>
+  </data>
+  <data name="PlanUpgradePremiumBackTitle" xml:space="preserve">
+    <value>Get Premium back</value>
+  </data>
+  <data name="PlanUpgradePremiumCreditLabel" xml:space="preserve">
+    <value>Premium credit</value>
+  </data>
+  <data name="PlanUpgradePremiumEndedText" xml:space="preserve">
+    <value>Your Premium plan ended</value>
+  </data>
+  <data name="PlanUpgradePremiumEndsTitle" xml:space="preserve">
+    <value>Premium ends</value>
+  </data>
+  <data name="PlanUpgradePremiumFeaturesText" xml:space="preserve">
+    <value>Unlimited encryption, secure folders, mobile apps</value>
+  </data>
+  <data name="PlanUpgradePremiumYearlyCancelledMessage" xml:space="preserve">
+    <value>The upgrade to yearly Premium was cancelled. You are still on your monthly plan.</value>
+  </data>
+  <data name="PlanUpgradePremiumYearlyFailedMessage" xml:space="preserve">
+    <value>We couldn't start the upgrade to yearly Premium. Please try again or contact support.</value>
+  </data>
+  <data name="PlanUpgradePremiumYearlyProcessingMessage" xml:space="preserve">
+    <value>Thank you! Your upgrade to yearly Premium is being processed. It can take a minute before your new plan shows here.</value>
+  </data>
+  <data name="PlanUpgradePremiumYearlyTrialNote" xml:space="preserve">
+    <value>Your trial ends when you pay for the yearly plan, which starts today. You won't be charged monthly.</value>
+  </data>
+  <data name="PlanUpgradeResumeText" xml:space="preserve">
+    <value>Resume Subscription</value>
+  </data>
+  <data name="PlanUpgradeSameBusinessText" xml:space="preserve">
+    <value>Same Business features and users, billed once a year</value>
+  </data>
+  <data name="PlanUpgradeSameFeaturesText" xml:space="preserve">
+    <value>Same {0} features, billed once a year</value>
+  </data>
+  <data name="PlanUpgradeSwitchToYearlyTitle" xml:space="preserve">
+    <value>Switch to yearly</value>
+  </data>
+  <data name="PlanUpgradeTrialEndsText" xml:space="preserve">
+    <value>Trial ends {0}</value>
+  </data>
+  <data name="PlanUpgradeTrialText" xml:space="preserve">
+    <value>Trial</value>
+  </data>
+  <data name="PlanUpgradeUnusedBusinessMonthText" xml:space="preserve">
+    <value>The unused part of your monthly Business plan, excluding VAT.</value>
+  </data>
+  <data name="PlanUpgradeUnusedDayCountText" xml:space="preserve">
+    <value>{0} unused days</value>
+  </data>
+  <data name="PlanUpgradeUnusedDaysText" xml:space="preserve">
+    <value>unused days</value>
+  </data>
+  <data name="PlanUpgradeUnusedDaysTitle" xml:space="preserve">
+    <value>Unused days become credit</value>
+  </data>
+  <data name="PlanUpgradeUnusedPremiumMonthText" xml:space="preserve">
+    <value>The unused part of your monthly plan, excluding VAT.</value>
+  </data>
+  <data name="PlanUpgradeUnusedPremiumText" xml:space="preserve">
+    <value>The unused part of your Premium plan, excluding VAT.</value>
+  </data>
+  <data name="PlanUpgradeUserCountText" xml:space="preserve">
+    <value>{0} users</value>
+  </data>
+  <data name="PlanUpgradeYearlyPlanName" xml:space="preserve">
+    <value>{0} · yearly</value>
+  </data>
+  <data name="PlanUpgradeYearlyPriceText" xml:space="preserve">
+    <value>Your yearly plan starts today.</value>
+  </data>
+  <data name="PlanUpgradeYearlyPriceTitle" xml:space="preserve">
+    <value>Applied to the yearly price</value>
+  </data>
+  <data name="PlanUpgradeYearlyRestrictionText" xml:space="preserve">
+    <value>Yearly billing and card payment only.</value>
+  </data>
+  <data name="PlanUpgradeYearlyTabText" xml:space="preserve">
+    <value>{0} yearly</value>
+  </data>
+  <data name="PlanUpgradeYourCreditText" xml:space="preserve">
+    <value>Your {0} credit</value>
+  </data>
 </root>
