@@ -92071,6 +92071,546 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Get Business back.
+        /// </summary>
+        public static string PlanUpgradeBusinessBackTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessBackTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Business credit.
+        /// </summary>
+        public static string PlanUpgradeBusinessCreditLabel {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessCreditLabel", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your Business plan ended · Same company, users and settings.
+        /// </summary>
+        public static string PlanUpgradeBusinessEndedText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessEndedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Master key, groups, shared files and access control.
+        /// </summary>
+        public static string PlanUpgradeBusinessFeaturesText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessFeaturesText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Master key, groups, shared files and access control for your whole team..
+        /// </summary>
+        public static string PlanUpgradeBusinessPitchText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessPitchText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Can&apos;t be combined with the Business trial..
+        /// </summary>
+        public static string PlanUpgradeBusinessRestrictionText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessRestrictionText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bring AxCrypt to your team.
+        /// </summary>
+        public static string PlanUpgradeBusinessTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your trial ends when you start Business. You won&apos;t be charged for Premium..
+        /// </summary>
+        public static string PlanUpgradeBusinessTrialNote {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessTrialNote", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We couldn&apos;t switch your Business plan to yearly. Only the administrator who pays for the plan can do this..
+        /// </summary>
+        public static string PlanUpgradeBusinessYearlyFailedMessage {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessYearlyFailedMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Yearly billing and card payment only. Same number of users; add users later from Business admin..
+        /// </summary>
+        public static string PlanUpgradeBusinessYearlyRestrictionText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessYearlyRestrictionText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Switch to yearly billing with credit for the unused days of this month..
+        /// </summary>
+        public static string PlanUpgradeBusinessYearlySubtitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessYearlySubtitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your trial ends when you pay for the yearly Business plan, which starts today. You won&apos;t be charged monthly..
+        /// </summary>
+        public static string PlanUpgradeBusinessYearlyTrialNote {
+            get {
+                return ResourceManager.GetString("PlanUpgradeBusinessYearlyTrialNote", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your current plan.
+        /// </summary>
+        public static string PlanUpgradeCurrentPlanTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeCurrentPlanTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} days free.
+        /// </summary>
+        public static string PlanUpgradeDaysFreeText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeDaysFreeText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Ended {0}.
+        /// </summary>
+        public static string PlanUpgradeEndedDateText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeEndedDateText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to ends {0}.
+        /// </summary>
+        public static string PlanUpgradeEndsDateText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeEndsDateText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Any leftover stays on your account for future invoices..
+        /// </summary>
+        public static string PlanUpgradeFirstPaymentText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeFirstPaymentText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Applied to your first payment.
+        /// </summary>
+        public static string PlanUpgradeFirstPaymentTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeFirstPaymentTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Get Premium.
+        /// </summary>
+        public static string PlanUpgradeGetPremiumTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeGetPremiumTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to How your credit works.
+        /// </summary>
+        public static string PlanUpgradeHowCreditWorksText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeHowCreditWorksText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Credit for unused time on your previous plan.
+        /// </summary>
+        public static string PlanUpgradeInvoiceCreditText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeInvoiceCreditText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Proration credit.
+        /// </summary>
+        public static string PlanUpgradeInvoiceCreditTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeInvoiceCreditTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} of your credit is kept on your account for your next invoices..
+        /// </summary>
+        public static string PlanUpgradeLeftoverCreditText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeLeftoverCreditText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You already have a monthly Business plan. You can switch it to yearly..
+        /// </summary>
+        public static string PlanUpgradeMonthlyBusinessExistsMessage {
+            get {
+                return ResourceManager.GetString("PlanUpgradeMonthlyBusinessExistsMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Monthly plan ends.
+        /// </summary>
+        public static string PlanUpgradeMonthlyPlanEndsTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeMonthlyPlanEndsTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} · monthly.
+        /// </summary>
+        public static string PlanUpgradeMonthlyPlanName {
+            get {
+                return ResourceManager.GetString("PlanUpgradeMonthlyPlanName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Once Business is paid..
+        /// </summary>
+        public static string PlanUpgradeOnceBusinessPaidText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeOnceBusinessPaidText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Once the yearly plan is paid..
+        /// </summary>
+        public static string PlanUpgradeOnceYearlyPaidText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeOnceYearlyPaidText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 1 user.
+        /// </summary>
+        public static string PlanUpgradeOneUserText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeOneUserText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Paid {0} · started today.
+        /// </summary>
+        public static string PlanUpgradePaidStartedTodayText {
+            get {
+                return ResourceManager.GetString("PlanUpgradePaidStartedTodayText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Paid {0} · used {1} days.
+        /// </summary>
+        public static string PlanUpgradePaidUsedDaysText {
+            get {
+                return ResourceManager.GetString("PlanUpgradePaidUsedDaysText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Paid {0} · used 1 day.
+        /// </summary>
+        public static string PlanUpgradePaidUsedOneDayText {
+            get {
+                return ResourceManager.GetString("PlanUpgradePaidUsedOneDayText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Get Premium back.
+        /// </summary>
+        public static string PlanUpgradePremiumBackTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumBackTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Premium credit.
+        /// </summary>
+        public static string PlanUpgradePremiumCreditLabel {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumCreditLabel", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your Premium plan ended.
+        /// </summary>
+        public static string PlanUpgradePremiumEndedText {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumEndedText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Premium ends.
+        /// </summary>
+        public static string PlanUpgradePremiumEndsTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumEndsTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Unlimited encryption, secure folders, mobile apps.
+        /// </summary>
+        public static string PlanUpgradePremiumFeaturesText {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumFeaturesText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The upgrade to yearly Premium was cancelled. You are still on your monthly plan..
+        /// </summary>
+        public static string PlanUpgradePremiumYearlyCancelledMessage {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumYearlyCancelledMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We couldn&apos;t start the upgrade to yearly Premium. Please try again or contact support..
+        /// </summary>
+        public static string PlanUpgradePremiumYearlyFailedMessage {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumYearlyFailedMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Thank you! Your upgrade to yearly Premium is being processed. It can take a minute before your new plan shows here..
+        /// </summary>
+        public static string PlanUpgradePremiumYearlyProcessingMessage {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumYearlyProcessingMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your trial ends when you pay for the yearly plan, which starts today. You won&apos;t be charged monthly..
+        /// </summary>
+        public static string PlanUpgradePremiumYearlyTrialNote {
+            get {
+                return ResourceManager.GetString("PlanUpgradePremiumYearlyTrialNote", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Resume Subscription.
+        /// </summary>
+        public static string PlanUpgradeResumeText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeResumeText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Same Business features and users, billed once a year.
+        /// </summary>
+        public static string PlanUpgradeSameBusinessText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeSameBusinessText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Same {0} features, billed once a year.
+        /// </summary>
+        public static string PlanUpgradeSameFeaturesText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeSameFeaturesText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Switch to yearly.
+        /// </summary>
+        public static string PlanUpgradeSwitchToYearlyTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeSwitchToYearlyTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Trial ends {0}.
+        /// </summary>
+        public static string PlanUpgradeTrialEndsText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeTrialEndsText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Trial.
+        /// </summary>
+        public static string PlanUpgradeTrialText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeTrialText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The unused part of your monthly Business plan, excluding VAT..
+        /// </summary>
+        public static string PlanUpgradeUnusedBusinessMonthText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeUnusedBusinessMonthText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} unused days.
+        /// </summary>
+        public static string PlanUpgradeUnusedDayCountText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeUnusedDayCountText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to unused days.
+        /// </summary>
+        public static string PlanUpgradeUnusedDaysText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeUnusedDaysText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Unused days become credit.
+        /// </summary>
+        public static string PlanUpgradeUnusedDaysTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeUnusedDaysTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The unused part of your monthly plan, excluding VAT..
+        /// </summary>
+        public static string PlanUpgradeUnusedPremiumMonthText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeUnusedPremiumMonthText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The unused part of your Premium plan, excluding VAT..
+        /// </summary>
+        public static string PlanUpgradeUnusedPremiumText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeUnusedPremiumText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} users.
+        /// </summary>
+        public static string PlanUpgradeUserCountText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeUserCountText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} · yearly.
+        /// </summary>
+        public static string PlanUpgradeYearlyPlanName {
+            get {
+                return ResourceManager.GetString("PlanUpgradeYearlyPlanName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your yearly plan starts today..
+        /// </summary>
+        public static string PlanUpgradeYearlyPriceText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeYearlyPriceText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Applied to the yearly price.
+        /// </summary>
+        public static string PlanUpgradeYearlyPriceTitle {
+            get {
+                return ResourceManager.GetString("PlanUpgradeYearlyPriceTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Yearly billing and card payment only..
+        /// </summary>
+        public static string PlanUpgradeYearlyRestrictionText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeYearlyRestrictionText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} yearly.
+        /// </summary>
+        public static string PlanUpgradeYearlyTabText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeYearlyTabText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your {0} credit.
+        /// </summary>
+        public static string PlanUpgradeYourCreditText {
+            get {
+                return ResourceManager.GetString("PlanUpgradeYourCreditText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Platform not supported, please contact AxCrypt support!.
         /// </summary>
         public static string PlatformNotSupportedText {
