@@ -56763,6 +56763,33 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to You can try again, or use another payment method.
+        /// </summary>
+        public static string CheckoutFailedMailRetryText {
+            get {
+                return ResourceManager.GetString("CheckoutFailedMailRetryText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your AxCrypt purchase was not completed.
+        /// </summary>
+        public static string CheckoutFailedMailSubject {
+            get {
+                return ResourceManager.GetString("CheckoutFailedMailSubject", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to We could not process your payment, so your purchase was not completed.
+        /// </summary>
+        public static string CheckoutFailedMailText {
+            get {
+                return ResourceManager.GetString("CheckoutFailedMailText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Check payment status.
         /// </summary>
         public static string CheckPaymentStatusButton {

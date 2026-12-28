@@ -38132,4 +38132,13 @@ no prompts. By default UI and all prompts are displayed.
   <data name="PlanUpgradeYourCreditText" xml:space="preserve">
     <value>Your {0} credit</value>
   </data>
+  <data name="CheckoutFailedMailRetryText" xml:space="preserve">
+    <value>You can try again, or use another payment method.</value>
+  </data>
+  <data name="CheckoutFailedMailSubject" xml:space="preserve">
+    <value>Your AxCrypt purchase was not completed</value>
+  </data>
+  <data name="CheckoutFailedMailText" xml:space="preserve">
+    <value>We could not process your payment, so your purchase was not completed.</value>
+  </data>
 </root>
