@@ -367,8 +367,8 @@ namespace AxCrypt.Core.UI
                 return MakeEncryptableFileName(sourceFileInfo);
             }
 
-            string destinationFileName = Resolve.Portable.Path().Combine(_eventArgs.SaveFileDataContainer.FullName, AxCryptFile.MakeAxCryptFileName(sourceFileInfo.Name));
-            return New<IDataStore>(destinationFileName);
+            string destinationFileName = Resolve.Portable.Path().Combine(_eventArgs.SaveFileDataContainer.FullName, sourceFileInfo.Name);
+            return New<IDataStore>(destinationFileName).CreateEncryptedName();
         }
 
         private static IDataStore MakeEncryptableFileName(IDataStore sourceFileInfo)
