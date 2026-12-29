@@ -372,13 +372,14 @@ namespace AxCrypt.Core.UI
         /// instead of <see cref="TemporaryFilePath"/>, so plaintext never reaches
         /// physical storage.
         ///
-        /// Defaults to true, preserving the behaviour that shipped before this
-        /// setting existed. Only platforms registering IInMemoryFileSystem can
-        /// honour it — elsewhere <see cref="TemporaryFilePath"/> is always used.
+        /// Defaults to false: the drive needs WinFsp, which is not installed with
+        /// AxCrypt, so it is something the user turns on. Only platforms registering
+        /// IInMemoryFileSystem can honour it — elsewhere
+        /// <see cref="TemporaryFilePath"/> is always used.
         /// </summary>
         public bool UseVirtualDriveForTemporaryFiles
         {
-            get { return Load(nameof(UseVirtualDriveForTemporaryFiles), true); }
+            get { return Load(nameof(UseVirtualDriveForTemporaryFiles), false); }
             set { Store(nameof(UseVirtualDriveForTemporaryFiles), value); }
         }
 
