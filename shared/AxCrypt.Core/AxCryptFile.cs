@@ -374,6 +374,7 @@ namespace AxCrypt.Core
         /// </summary>
         private static void UpdateFileProperties(IDataStore sourceStore, FileLock destinationStore)
         {
+            destinationStore.DataStore.CopyPinnedStateFrom(sourceStore);
             if (!New<UserSettings>().EncryptFilePropertiesDateModified)
             {
                 destinationStore.DataStore.LastWriteTimeUtc = sourceStore.LastWriteTimeUtc;
@@ -1218,6 +1219,8 @@ namespace AxCrypt.Core
                     HandleException(ex, destinationFileLock.DataStore);
                 }
                 
+                destinationFileLock.DataStore.CopyPinnedStateFrom(lockedBackup.DataStore);
+
                 try
                 {
                     Wipe(lockedBackup, progress);
