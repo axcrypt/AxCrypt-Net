@@ -12,5 +12,6 @@ namespace AxCrypt.Core.TextEncryption
         OneDay,
         OneWeek,
         OneMonth,
+        Forever,
     }
 }
