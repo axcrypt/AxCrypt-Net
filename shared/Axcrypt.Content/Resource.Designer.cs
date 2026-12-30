@@ -107163,6 +107163,15 @@ namespace AxCrypt.Content {
         }
 
         /// <summary>
+        ///   Looks up a localized string similar to The virtual drive could not start, so it has been turned off. Decrypted files are now saved in the temporary folder on your disk instead of in memory. To use the virtual drive again, install the latest WinFsp from https://winfsp.dev/rel/ and turn it on in the settings, or contact support@axcrypt.net..
+        /// </summary>
+        public static string VirtualDriveTurnedOffMessage {
+            get {
+                return ResourceManager.GetString("VirtualDriveTurnedOffMessage", resourceCulture);
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to By signing up to AxCrypt you agree to our &lt;a&gt;Terms &amp;amp; Conditions &lt;/a&gt;.
         /// </summary>
         public static string TermsAndConditionsLink {

@@ -37105,4 +37105,7 @@ creëer een compleet lokale kopie van de bundel in de directory. Installeren is 
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Zero-knowledge beveiliging</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>De virtuele schijf kon niet worden gestart en is daarom uitgeschakeld. Ontsleutelde bestanden worden nu opgeslagen in de tijdelijke map op uw schijf in plaats van in het geheugen. Installeer de nieuwste versie van WinFsp via https://winfsp.dev/rel/ en schakel de virtuele schijf in bij de instellingen om deze weer te gebruiken, of neem contact op met support@axcrypt.net.</value>
+  </data>
 </root>

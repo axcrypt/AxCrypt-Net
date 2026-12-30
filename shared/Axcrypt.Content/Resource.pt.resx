@@ -36941,4 +36941,7 @@ Para mais informações, clique em OK para abrir uma página web para o nosso we
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Segurança de conhecimento zero</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>Não foi possível iniciar a unidade virtual, por isso ela foi desativada. Os arquivos descriptografados agora são salvos na pasta temporária do seu disco, e não na memória. Para usar a unidade virtual novamente, instale a versão mais recente do WinFsp em https://winfsp.dev/rel/ e ative-a nas configurações, ou entre em contato com support@axcrypt.net.</value>
+  </data>
 </root>

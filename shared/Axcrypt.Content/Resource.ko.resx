@@ -37065,4 +37065,7 @@ AxCrypt사용은 매우 쉽습니다. 매인 윈도우 창으로 시작하거나
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>제로 지식 보안</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>가상 드라이브를 시작할 수 없어 꺼졌습니다. 이제 복호화된 파일은 메모리가 아닌 디스크의 임시 폴더에 저장됩니다. 가상 드라이브를 다시 사용하려면 https://winfsp.dev/rel/ 에서 최신 WinFsp를 설치한 후 설정에서 켜거나 support@axcrypt.net 으로 문의하세요.</value>
+  </data>
 </root>

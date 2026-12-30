@@ -1,4 +1,5 @@
-﻿using AxCrypt.Core.Runtime;
+﻿using AxCrypt.Abstractions;
+using AxCrypt.Core.Runtime;
 using Fsp;
 using Fsp.Interop;
 using Microsoft.Win32;
@@ -10,6 +11,7 @@ using System.Runtime.InteropServices;
 using System.Security.AccessControl;
 using System.Security.Principal;
 using System.Text;
+using static AxCrypt.Abstractions.TypeResolve;
 using static System.Net.WebRequestMethods;
 
 namespace AxCrypt.SecureDrive
@@ -61,7 +63,7 @@ namespace AxCrypt.SecureDrive
         } = string.Empty;
 
         /// <summary>
-        /// True when WinFsp is installed on this machine.
+        /// True when WinFsp is installed on this machine and can be used by this app.
         ///
         /// WinFsp registers under the 32-bit registry view even on x64, so the
         /// obvious Registry.LocalMachine.OpenSubKey(@"SOFTWARE\WinFsp") reads the
@@ -97,12 +99,46 @@ namespace AxCrypt.SecureDrive
 
                     // Fully qualified: this file has "using static System.Net.WebRequestMethods",
                     // which brings its own File into scope.
-                    return System.IO.File.Exists(Path.Combine(installDir, "bin", native));
+                    if (!System.IO.File.Exists(Path.Combine(installDir, "bin", native)))
+                    {
+                        return false;
+                    }
+
+                    // The file being there is not enough: an older WinFsp, for example one installed
+                    // by another program, is refused by winfsp.net. Asking for the version loads the
+                    // library and runs that check, and throws when it cannot be used.
+                    return FileSystemHost.Version() != null;
                 }
-                catch
+                catch (Exception ex)
                 {
+                    ReportOnce(ex);
                     return false;
                 }
+            }
+        }
+
+        private string _reported = string.Empty;
+
+        /// <summary>
+        /// Write down why WinFsp cannot be used, for example "incorrect dll version (need 2.1, have 2.0)", so
+        /// support can see it in the report snapshot. The settings page asks as well, so each reason is written
+        /// once. A report that cannot be written must not turn "not usable" into an error.
+        /// </summary>
+        private void ReportOnce(Exception ex)
+        {
+            string reason = ex.GetBaseException().Message;
+            if (reason == _reported)
+            {
+                return;
+            }
+            _reported = reason;
+
+            try
+            {
+                New<IReport>().Exception(ex);
+            }
+            catch
+            {
             }
         }
 
@@ -130,8 +166,7 @@ namespace AxCrypt.SecureDrive
             }
 
             string driveLetter = $"{FindFreeDriveLetter()}:";
-            this.Storage = driveLetter;
-            _host = new FileSystemHost(this)
+            FileSystemHost host = new FileSystemHost(this)
             {
                 FileSystemName = "AxCrypt",
                 SectorSize = 512,
@@ -147,12 +182,28 @@ namespace AxCrypt.SecureDrive
 
             // Mount() internally calls FspFileSystemStartDispatcher —
             // no separate dispatcher thread needed.
-            int status = _host.Mount(driveLetter);
-            if (status != 0)
-                throw new InvalidOperationException(
-                    $"WinFsp mount failed: NTSTATUS 0x{status:X8}");
+            string mountPoint;
+            try
+            {
+                int status = host.Mount(driveLetter);
+                if (status != 0)
+                    throw new InvalidOperationException(
+                        $"WinFsp mount failed: NTSTATUS 0x{status:X8}");
 
-            MountPoint = _host.MountPoint();
+                mountPoint = host.MountPoint();
+            }
+            catch
+            {
+                host.Dispose();
+                throw;
+            }
+
+            // Published only now that the drive exists. Storage decides where decrypted files are
+            // written, so a letter left behind by a failed mount would send them to a drive that is
+            // not there and no encrypted file could be opened.
+            _host = host;
+            Storage = driveLetter;
+            MountPoint = mountPoint;
         }
 
         public void Unmount()
