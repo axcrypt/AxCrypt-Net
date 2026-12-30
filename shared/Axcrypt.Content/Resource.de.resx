@@ -20681,7 +20681,7 @@ Wir bedauern Sie gehen zu sehen und hoffen, dass Sie Ihre Zeit mit AxCrypt genos
     <value>Ordner hier ablegen, um sie zu sichern</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>Fällig heute</value>
+    <value>Heute fällig</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Niederländisch</value>
@@ -23397,7 +23397,7 @@ Wir bedauern Sie gehen zu sehen und hoffen, dass Sie Ihre Zeit mit AxCrypt genos
     <value>14-tägige kostenlose Testphase · Keine Kreditkarte erforderlich · Kündigen Sie jederzeit</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>14-tägige kostenlose Testversion bei kostenpflichtigen Plänen und keine Belastung Ihrer Karte heute.</value>
+    <value>14-tägige kostenlose Testversion bei kostenpflichtigen Plänen.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14-tägige kostenlose Testphase – keine Kreditkarte erforderlich</value>
@@ -29342,13 +29342,13 @@ einen beliebigen Multifaktor-Typ (Authenticator-App, E-Mail und SMS).</value>
     <value>In dieser Kategorie gibt es noch keine Ankündigungen.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Keine Kosten während der Testphase</value>
+    <value>Kartenprüfung über 0,50, wird erstattet</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Zurzeit sind keine Cloud-Anbieter verfügbar.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Keine Kreditkarte erforderlich · Für immer kostenlos</value>
+    <value>Keine Kreditkarte erforderlich</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Sie sind abgemeldet. Klicken Sie zum anmelden.</value>
@@ -34640,7 +34640,7 @@ Um zur Startseite zu gehen, klicken Sie &lt;a href=&quot;{1}&quot;&gt;hier&lt;/a
     <value>Sparen Sie {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Du greifst auf den kostenlosen Tarif zurück. Du wirst niemals von deinen bestehenden Dateien ausgeschlossen sein. Unter Windows werden Dateien bei AES-128 statt bei AES-256 neu verschlüsselt. Auf macOS und mobil kannst du Dateien entschlüsseln und ansehen, aber keine neuen verschlüsseln, bis du sie erneuerst.</value>
+    <value>Du wechselst zum Viewer-Tarif. Du wirst niemals von deinen bestehenden Dateien ausgeschlossen: Du kannst sie weiterhin öffnen und entschlüsseln. Um neue Dateien zu verschlüsseln, verlängere dein Abonnement.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>Was passiert, wenn mein Abonnement abläuft?</value>

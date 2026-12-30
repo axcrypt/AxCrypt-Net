@@ -20893,7 +20893,7 @@ Nous sommes désolés de vous voir partir, mais espérons néanmoins qu&apos;AxC
     <value>Déposez des dossiers ici pour les sécuriser. </value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>La date de limite</value>
+    <value>À payer aujourd’hui</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Nederlands (Néerlandais)</value>
@@ -23609,7 +23609,7 @@ vous devez &lt;span&gt;questions, ideas or praises&lt;/span&gt;nous en partager.
     <value>Essai gratuit de 14 jours · Aucune carte de crédit requise · Annuler à tout moment</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>Essai gratuit de 14 jours sur des plans payants et aucune carte n’est facturée aujourd’hui.</value>
+    <value>Essai gratuit de 14 jours sur les forfaits payants.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14 jour de essai - pas besoin de carte de crédit. </value>
@@ -29558,13 +29558,13 @@ Ce logiciel est livré d&apos;après la licence.
     <value>Pas d&apos;annonces encore, dans cette catégorie</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Aucun frais pendant l&apos;essai</value>
+    <value>Vérification de carte de 0,50, remboursée</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Aucun fournisseur du Cloud est maintenant disponible</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Pas besoin de carte de crédit - gratuit pour toujours</value>
+    <value>Pas besoin de carte de crédit</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Vous êtes déconnecté. Cliquez ici pour vous connecter.</value>
@@ -34903,7 +34903,7 @@ Pour aller à la page d&apos;accueil, cliquer &lt;a href=&quot;{1}&quot;&gt;ici&
     <value>Économisez {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Vous revenez au forfait gratuit. Vous ne serez jamais bloqué hors de vos fichiers existants. Sous Windows, les fichiers seront re-chiffrés à AES-128 au lieu d’AES-256. Sur macOS et mobile, vous pouvez déchiffrer et visualiser des fichiers mais ne pouvez pas chiffrer de nouveaux avant de renouveler.</value>
+    <value>Vous passez au forfait Viewer. Vous ne perdrez jamais l’accès à vos fichiers existants : vous pouvez toujours les ouvrir et les déchiffrer. Pour chiffrer de nouveaux fichiers, renouvelez votre abonnement.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>Que se passe-t-il lorsque mon abonnement arrive à l&apos;expiration ?</value>

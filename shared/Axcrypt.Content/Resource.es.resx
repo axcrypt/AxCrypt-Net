@@ -20687,7 +20687,7 @@ Nos entristece que te vayas. ¡Esperamos que hayas disfrutado de AxCrypt!</value
     <value>Arrastre carpetas aquí para protegerlas</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>Vence hoy</value>
+    <value>A pagar hoy</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Nederlands (holandés)</value>
@@ -23403,7 +23403,7 @@ Nos entristece que te vayas. ¡Esperamos que hayas disfrutado de AxCrypt!</value
     <value>Prueba gratuita de 14 días · No se requiere tarjeta de crédito · Cancela en cualquier momento</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>Prueba gratuita de 14 días en planes de pago y sin cargo a su tarjeta hoy.</value>
+    <value>Prueba gratuita de 14 días en planes de pago.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>Prueba gratuita de 14 días — no se requiere tarjeta de crédito</value>
@@ -29354,13 +29354,13 @@ cualquier tipo multifactor (app de autenticación, correo electrónico y SMS).</
     <value>Aún no hay anuncios en esta categoría.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Sin costo durante el período de prueba</value>
+    <value>Verificación de tarjeta de 0,50, se reembolsa</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Ahora mismo no hay proveedores de la nube disponibles.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>No se requiere tarjeta de crédito · Gratis para siempre</value>
+    <value>No se requiere tarjeta de crédito</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Sesión finalizada. Haz clic para Iniciar sesión.</value>
@@ -34641,7 +34641,7 @@ Para ir a la página de inicio, haz clic &lt;a href=&quot;{1}&quot;&gt;aquí&lt;
     <value>Ahorra {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Regresará al plan gratuito. Nunca se bloqueará el acceso a sus archivos existentes. En Windows, los archivos se volverán a cifrar con AES-128 en lugar de AES-256. En macOS y dispositivos móviles, podrá descifrar y ver archivos, pero no cifrar nuevos hasta que renueve.</value>
+    <value>Pasará al plan Visualizador. Nunca se bloqueará el acceso a sus archivos existentes: podrá seguir abriéndolos y descifrándolos. Para cifrar archivos nuevos, renueve su suscripción.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>¿Qué ocurre cuando mi suscripción expira?</value>

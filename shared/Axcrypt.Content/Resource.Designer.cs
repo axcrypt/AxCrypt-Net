@@ -70540,7 +70540,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to 14-day free trial on paid plans &amp; no card charged today..
+        ///   Looks up a localized string similar to 14-day free trial on paid plans.
         /// </summary>
         public static string FourteenDayFreeTrialNoCardChargedTodayMessage {
             get {
@@ -88662,7 +88662,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to No charge during trial.
+        ///   Looks up a localized string similar to 0.50 card check, refunded
         /// </summary>
         public static string NoChargeDuringTrialMessage {
             get {
@@ -88680,7 +88680,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to No credit card required · Free forever.
+        ///   Looks up a localized string similar to No credit card required
         /// </summary>
         public static string NoCreditCardRequiredFreeForeverMessage {
             get {
@@ -106307,7 +106307,7 @@ namespace AxCrypt.Content {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to You fall back to the Free plan. You will never be locked out of your existing files. On Windows, files will re-encrypt at AES-128 instead of AES-256. On macOS and mobile, you can decrypt and view files but cannot encrypt new ones until you renew..
+        ///   Looks up a localized string similar to You move to the Viewer plan. You will never be locked out of your existing files: you can still open and decrypt them. To encrypt new files, renew your subscription.
         /// </summary>
         public static string SubscriptionExpirationDescription {
             get {

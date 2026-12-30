@@ -23504,7 +23504,7 @@ We vinden het jammer dat u ons verlaat en hopen dat u genoten heeft van uw tijd 
     <value>14 dagen gratis uitproberen · Geen creditcard vereist · Op elk moment opzegbaar</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>14 dagen gratis proefperiode op betaalde abonnementen en vandaag geen kosten voor uw kaart.</value>
+    <value>14 dagen gratis proefperiode op betaalde abonnementen.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14 dagen gratis uitproberen — geen creditcard vereist.</value>
@@ -29470,13 +29470,13 @@ De licentie voor dit programma is conform de overeenkomst.
     <value>Nog geen aankondigingen in deze categorie.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Geen kosten tijdens de proefperiode</value>
+    <value>Kaartcontrole van 0,50, wordt terugbetaald</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Geen cloudproviders beschikbaar op dit moment.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Geen creditcard vereist · Voor altijd gratis</value>
+    <value>Geen creditcard vereist</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>U bent afgemeld. Klik om aan te melden.</value>
@@ -34775,7 +34775,7 @@ Ga naar de startpagina en klik &lt;a href=&quot;{1}&quot;&gt;hier&lt;/a&gt; .</v
     <value>Bespaar {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>U gaat terug naar het gratis abonnement. U wordt nooit de toegang tot uw bestaande bestanden ontzegd. Op Windows worden bestanden opnieuw versleuteld met AES-128 in plaats van AES-256. Op macOS en mobiele apparaten kunt u bestanden ontsleutelen en bekijken, maar u kunt geen nieuwe bestanden versleutelen totdat u uw abonnement verlengt.</value>
+    <value>U gaat over naar het Viewer-abonnement. U verliest nooit de toegang tot uw bestaande bestanden: u kunt ze nog steeds openen en ontsleutelen. Verleng uw abonnement om nieuwe bestanden te versleutelen.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>Wat gebeurt er als mijn abonnement verloopt?</value>

@@ -20682,7 +20682,7 @@ Estamos tristes de que você já esteja indo embora. Esperamos que tenha gostado
     <value>Deixe pastas aqui para garantir a segurança</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>Com vencimento hoje.</value>
+    <value>A pagar hoje</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Nederlands (neerlandês)</value>
@@ -23397,7 +23397,7 @@ Estamos tristes de que você já esteja indo embora. Esperamos que tenha gostado
     <value>Teste gratuito de 14 dias · Não é necessário cartão de crédito · Cancele a qualquer momento</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>Teste gratuito de 14 dias em planos pagos e não cobro cartão hoje.</value>
+    <value>Teste gratuito de 14 dias em planos pagos.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>Teste gratuito de 14 dias — não é necessário cartão de crédito</value>
@@ -29343,13 +29343,13 @@ um qualquer tipo multifatorial (aplicativo autenticador, e-mail e SMS).</value>
     <value>Ainda não houve anúncios nessa categoria.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Sem acusação durante o julgamento</value>
+    <value>Verificação do cartão de 0,50, reembolsada</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Não há provedores de nuvem disponíveis no momento.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Não é necessário cartão de crédito · Livre para sempre</value>
+    <value>Não é necessário cartão de crédito</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Você saiu. Clique para Entrar.</value>
@@ -34623,7 +34623,7 @@ Para ir à página de início, clique &lt;a href=&quot;{1}&quot;&gt;aqui&lt;/a&g
     <value>Poupe {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Você volta para o plano Gratuito. Você nunca será bloqueado fora dos seus arquivos existentes. No Windows, os arquivos serão recriptografados em AES-128 em vez de AES-256. No macOS e no celular, você pode descriptografar e visualizar arquivos, mas não pode criptografar novos até renovar.</value>
+    <value>Você passa para o plano Viewer. Você nunca perderá o acesso aos seus arquivos existentes: ainda poderá abri-los e descriptografá-los. Para criptografar novos arquivos, renove sua assinatura.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>O que acontece quando minha assinatura expirar?</value>

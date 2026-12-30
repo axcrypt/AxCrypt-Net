@@ -20684,7 +20684,7 @@ Przykro nam, że rozstajesz się z nami i mamy nadzieję, że byłeś zadowolony
     <value>Umieść foldery tutaj, aby zabezpieczyć</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>Ze względu na dziś</value>
+    <value>Do zapłaty dzisiaj</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Holenderski</value>
@@ -23399,7 +23399,7 @@ Przykro nam, że rozstajesz się z nami i mamy nadzieję, że byłeś zadowolony
     <value>14-dniowy darmowy okres próbny · Nie wymagana karta kredytowa · Anuluj w dowolnym momencie</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>14-dniowy darmowy okres próbny płatnych planów i bez obciążeń kartą już dziś.</value>
+    <value>14-dniowy bezpłatny okres próbny płatnych planów.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14-dniowy darmowy okres próbny — bez potrzeby karty kredytowej</value>
@@ -29345,13 +29345,13 @@ dowolny typ wieloskładnikowy (aplikacja uwierzytelniająca, e-mail i SMS).</val
     <value>Na razie brak ogłoszeń w tej kategorii.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Brak zarzutów podczas procesu</value>
+    <value>Weryfikacja karty na 0,50, kwota jest zwracana</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Obecnie nie ma dostępnych dostawców chmury.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Nie potrzeba karty kredytowej · Wolny na zawsze</value>
+    <value>Karta kredytowa nie jest wymagana</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Wylogowałeś się. Kliknij aby się zalogować.</value>
@@ -34619,7 +34619,7 @@ Aby przejść do strony początkowej, kliknij &lt;a href=&quot;{1}&quot;&gt;tuta
     <value>Zaoszczędź {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Wracasz do planu Free. Nigdy nie zostaniesz zablokowany w obecnych plikach. Na Windows pliki będą szyfrowane ponownie na AES-128 zamiast AES-256. Na macOS i mobilnych możesz odszyfrować i przeglądać pliki, ale nie możesz szyfrować nowych, dopóki nie odnowisz ich ponownie.</value>
+    <value>Przejdziesz na plan Viewer. Nigdy nie stracisz dostępu do swoich plików: nadal możesz je otwierać i odszyfrowywać. Aby szyfrować nowe pliki, odnów subskrypcję.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>Co się stanie, gdy moja subskrypcja wygaśnie?</value>

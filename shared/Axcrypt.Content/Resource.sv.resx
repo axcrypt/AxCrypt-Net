@@ -21306,7 +21306,7 @@ Vi är ledsna att du lämnar oss, men vi hoppas du uppskattat AxCrypt.</value>
     <value>Släpp mappar här för att säkra</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>Förfaller idag</value>
+    <value>Att betala idag</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Nederlands (Nederländska)</value>
@@ -24028,7 +24028,7 @@ Vi är ledsna att du lämnar oss, men vi hoppas du uppskattat AxCrypt.</value>
     <value>14 dagars gratis provperiod · Inget kreditkort krävs · Avbryt när som helst</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>14 dagars gratis provperiod på betalningspaket och inga avgifter på din karta idag.</value>
+    <value>14 dagars gratis provperiod på betalda abonnemang.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14 dagars gratis provperiod — inget kreditkort krävs</value>
@@ -29986,13 +29986,13 @@ valfri metod(Authenticator-app, e-post och SMS).</value>
     <value>Inga meddelanden i denna kategori än.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Ingen avgift under provperioden</value>
+    <value>Kortkontroll på 0,50, återbetalas</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Inga molnleverantörer tillgängliga just nu.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Ingen kreditkort krävs · Gratis för alltid</value>
+    <value>Inget kreditkort krävs</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Du är utloggad. Klicka för att logga på.</value>
@@ -35283,7 +35283,7 @@ För att återgå till startsidan, klicka &lt;a href=&quot;{1}&quot;&gt;här&lt;
     <value>Spara {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Du faller tillbaka till Gratisplanen. Du kommer aldrig att bli utelåst från dina befintliga filer. På Windows kommer filer att krypteras om vid AES-128 istället för AES-256. På macOS och mobil kan du dekryptera och visa filer men kan inte kryptera nya förrän du förnyar.</value>
+    <value>Du går över till Viewer. Du blir aldrig utelåst från dina befintliga filer: du kan fortfarande öppna och dekryptera dem. Förnya abonnemanget för att kryptera nya filer.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>Vad händer när mitt abonnemang går ut?</value>

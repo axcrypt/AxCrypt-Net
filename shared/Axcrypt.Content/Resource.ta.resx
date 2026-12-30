@@ -20662,7 +20662,7 @@ http://www.bouncycastle.org/ இலிருந்து மென்பொர�
     <value>பாதுகாக்க அடைவுகளை இங்கே விடுங்கள்</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>இன்று கடைசி தேதி</value>
+    <value>இன்று செலுத்த வேண்டியது</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>நெதர்லாந்து (Dutch)</value>
@@ -23377,7 +23377,7 @@ http://www.bouncycastle.org/ இலிருந்து மென்பொர�
     <value>14 நாள் இலவச சோதனை · கிரெடிட் கார்டு தேவையில்லை · எப்போது வேண்டுமானாலும் ரத்து செய்யலாம்</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>பணம் செலுத்தும் திட்டங்களுக்கு 14-நாள் இலவச சோதனை &amp; இன்று கார்டு போடப்படாது.</value>
+    <value>பணம் செலுத்தும் திட்டங்களுக்கு 14-நாள் இலவச சோதனை.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14 நாள் இலவச சோதனை — கிரெடிட் கார்டு தேவையில்லை</value>
@@ -29320,13 +29320,13 @@ SE-114 29 ஸ்டாக்ஹோம்
     <value>இந்த பிரிவில் இன்னும் அறிவிப்புகள் ஏதும் இல்லை.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>சோதனை காலத்தில் கட்டணம் இல்லை</value>
+    <value>0.50 கார்டு சரிபார்ப்பு, திருப்பி அளிக்கப்படும்</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>தற்போது கிளவுட் சேவையாளர்கள் எதுவும் கிடைக்கவில்லை.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>கிரெடிட் கார்டு தேவையில்லை · எப்போதும் இலவசம்</value>
+    <value>கிரெடிட் கார்டு தேவையில்லை</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>நீங்கள் வெளியேறியுள்ளீர்கள். உள்நுழைய கிளிக் செய்க.</value>
@@ -34604,7 +34604,7 @@ AxCrypt கோப்பு பாதுகாப்பு பற்றி &apos;
     <value>{0}% சேமிக்கவும்</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>உங்கள் காலாவதியானதும் நீங்கள் இலவசத் திட்டத்திற்குத் திரும்புவீர்கள். உங்களிடம் ஏற்கனவே உள்ள கோப்புகளுக்கு உங்கள் அணுகல் ஒருபோதும் தடை செய்யப்படாது. Windows இல், AES-256 இன் பதிலாக AES-128 ஆல் கோப்புகள் மீண்டும் குறியாக்கப்படும். macOS மற்றும் கைபேசிகளில், கோப்புகளை குறியீட்டை நீக்கி பார்க்க முடியும், ஆனால் புதியவற்றை குறியாக்க முடியாது, புதுப்பிக்கும் வரை.</value>
+    <value>நீங்கள் பார்வையாளர் திட்டத்திற்கு மாறுவீர்கள். உங்கள் தற்போதைய கோப்புகளுக்கான அணுகலை ஒருபோதும் இழக்க மாட்டீர்கள்: அவற்றைத் தொடர்ந்து திறக்கவும் மறைகுறியாக்கம் நீக்கவும் முடியும். புதிய கோப்புகளைக் குறியாக்க, உங்கள் சந்தாவைப் புதுப்பிக்கவும்.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>எனது காலாவதி முடிந்தால் என்ன நடக்கும்?</value>

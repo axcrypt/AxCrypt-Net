@@ -20666,7 +20666,7 @@ http://www.bouncycastle.org/ のソフトウェアを含みます。</value>
     <value>保護するフォルダーをここにドロップ</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>今日が期限</value>
+    <value>本日のお支払い</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>ネerland語 (Dutch)</value>
@@ -23381,7 +23381,7 @@ http://www.bouncycastle.org/ のソフトウェアを含みます。</value>
     <value>14日間無料トライアル・クレジットカード不要・いつでもキャンセル可能</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>有料プランの14日間無料トライアル。本日はカードに課金されません。</value>
+    <value>有料プランの14日間無料トライアル。</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14日間無料トライアル — クレジットカードは必要ありません</value>
@@ -29325,13 +29325,13 @@ AxCrypt 1.x ファイルの自動変換を有効にしますか（推奨）？</
     <value>このカテゴリにはまだお知らせがありません。</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>トライアル期間中は無料</value>
+    <value>0.50のカード確認（返金されます）</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>現在、利用可能なクラウドプロバイダーがありません。</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>クレジットカード不要 · いつまでも無料</value>
+    <value>クレジットカード不要</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>サインアウトしています。サインインするにはクリックしてください。</value>
@@ -34609,7 +34609,7 @@ HubSpotは、CRMシステムを通じた連絡先管理など、オンライン�
     <value>{0}% オフ</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>無料版プランに戻ります。既存のファイルにアクセスできなくなることは決してありません。Windowsでは、ファイルはAES-256ではなくAES-128で再暗号化されます。macOSおよびモバイル端末では、ファイルの復号化と表示は可能ですが、更新するまで新しいファイルの暗号化はできません。</value>
+    <value>ビューアープランに移行します。既存のファイルにアクセスできなくなることは決してありません。引き続きファイルを開いて復号化できます。新しいファイルを暗号化するには、サブスクリプションを更新してください。</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>サブスクリプションが満了するとどうなりますか？</value>
