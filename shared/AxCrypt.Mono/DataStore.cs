@@ -322,6 +322,30 @@ namespace AxCrypt.Mono
             _file.MoveTo(destinationFileName);
         }
 
+        // FILE_ATTRIBUTE_PINNED, set by "Always keep on this device" in OneDrive. Not defined in FileAttributes.
+        private const FileAttributes PINNED = (FileAttributes)0x00080000;
+
+        public void CopyPinnedStateFrom(IDataStore source)
+        {
+            if (!OperatingSystem.IsWindows())
+            {
+                return;
+            }
+
+            try
+            {
+                if ((File.GetAttributes(source.FullName) & PINNED) != 0)
+                {
+                    File.SetAttributes(FullName, File.GetAttributes(FullName) | PINNED);
+                }
+            }
+            catch (Exception ex)
+            {
+                // The file is already saved; losing this setting must not fail the operation.
+                New<IReport>().Exception(ex);
+            }
+        }
+
         /// <summary>
         /// Deletes the underlying file this instance refers to.
         /// </summary>

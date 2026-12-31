@@ -119,5 +119,11 @@ namespace AxCrypt.Core.IO
         /// </summary>
         /// <param name="destinationFileName">Name of the destination file.</param>
         void MoveTo(string destinationFileName);
+
+        /// <summary>
+        /// Keeps the cloud "Always keep on this device" setting when this file replaces another one, where supported.
+        /// </summary>
+        /// <param name="source">The file being replaced.</param>
+        void CopyPinnedStateFrom(IDataStore source) { }
     }
 }
