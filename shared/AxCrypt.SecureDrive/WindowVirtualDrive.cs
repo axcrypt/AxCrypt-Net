@@ -62,6 +62,13 @@ namespace AxCrypt.SecureDrive
             private set;
         } = string.Empty;
 
+        /// <summary>The letter of the last mount. Kept when the drive stops, so that its files can still be found.</summary>
+        private string _lastStorage = string.Empty;
+
+        private bool _stopped;
+
+        public event EventHandler? StoppedUnexpectedly;
+
         /// <summary>
         /// True when WinFsp is installed on this machine and can be used by this app.
         ///
@@ -166,6 +173,10 @@ namespace AxCrypt.SecureDrive
             }
 
             string driveLetter = $"{FindFreeDriveLetter()}:";
+            lock (_lock)
+            {
+                _stopped = false;
+            }
             FileSystemHost host = new FileSystemHost(this)
             {
                 FileSystemName = "AxCrypt",
@@ -201,9 +212,71 @@ namespace AxCrypt.SecureDrive
             // Published only now that the drive exists. Storage decides where decrypted files are
             // written, so a letter left behind by a failed mount would send them to a drive that is
             // not there and no encrypted file could be opened.
-            _host = host;
-            Storage = driveLetter;
-            MountPoint = mountPoint;
+            lock (_lock)
+            {
+                _host = host;
+                _lastStorage = driveLetter;
+                if (!_stopped)
+                {
+                    Storage = driveLetter;
+                    MountPoint = mountPoint;
+                }
+            }
+        }
+
+        /// <summary>
+        /// Called by WinFsp, on its own thread, when the drive has stopped. That is normal after Unmount. Otherwise
+        /// something else stopped it: since WinFsp 2.0 the driver can be updated or removed while a drive is in use.
+        /// </summary>
+        public override void DispatcherStopped(bool normally)
+        {
+            if (normally)
+            {
+                return;
+            }
+
+            lock (_lock)
+            {
+                if (_stopped)
+                {
+                    return;
+                }
+                _stopped = true;
+                Storage = string.Empty;
+                MountPoint = string.Empty;
+            }
+
+            // Not on this thread: Unmount waits for it to end, so a handler that unmounts would never return.
+            Task.Run(() => StoppedUnexpectedly?.Invoke(this, EventArgs.Empty));
+        }
+
+        public bool IsOnDrive(string path)
+        {
+            return _lastStorage.Length > 0 && path.StartsWith(_lastStorage + "\\", StringComparison.OrdinalIgnoreCase);
+        }
+
+        public IEnumerable<InMemoryFile> ReadFolder(string folderPath)
+        {
+            string path = folderPath.TrimEnd('\\') + "\\";
+            if (!IsOnDrive(path))
+            {
+                return Array.Empty<InMemoryFile>();
+            }
+
+            lock (_lock)
+            {
+                MemNode? folder = Find(path.Substring(_lastStorage.Length));
+                if (folder?.Kids == null)
+                {
+                    return Array.Empty<InMemoryFile>();
+                }
+
+                const uint skipped = (uint)(System.IO.FileAttributes.Hidden | System.IO.FileAttributes.Temporary);
+                return folder.Kids.Values
+                    .Where(n => !n.IsDir && (n.Attrs & skipped) == 0 && !n.Name.StartsWith('~'))
+                    .Select(n => new InMemoryFile(n.Name, n.Data, DateTime.FromFileTimeUtc((long)n.MTime)))
+                    .ToList();
+            }
         }
 
         public void Unmount()
@@ -218,6 +291,7 @@ namespace AxCrypt.SecureDrive
             lock (_lock)
             {
                 _root.Kids?.Clear();
+                _lastStorage = string.Empty;
             }
 
             Storage = string.Empty;

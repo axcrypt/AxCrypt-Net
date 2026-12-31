@@ -36964,4 +36964,10 @@ Para más información, haz clic en OK para abrir nuestra página web en un expl
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>La unidad virtual no se pudo iniciar, por lo que se ha desactivado. Los archivos descifrados se guardan ahora en la carpeta temporal del disco en lugar de en la memoria. Para volver a usar la unidad virtual, instale la última versión de WinFsp desde https://winfsp.dev/rel/ y actívela en la configuración, o escriba a support@axcrypt.net.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>La unidad virtual se detuvo mientras AxCrypt estaba en uso, por lo que se ha desactivado. Los cambios que había guardado se conservan. Si un documento sigue abierto en un programa, guárdelo ahora en otra carpeta y después cífrelo. Los archivos descifrados se guardan ahora en la carpeta temporal del disco en lugar de en la memoria. Para volver a usar la unidad virtual, reinicie AxCrypt y actívela en la configuración.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>La unidad virtual se detuvo mientras AxCrypt estaba en uso, por lo que se ha desactivado. AxCrypt no pudo conservar los últimos cambios en: {0}. Si un documento sigue abierto en un programa, guárdelo ahora en otra carpeta y después cífrelo. Los archivos descifrados se guardan ahora en la carpeta temporal del disco en lugar de en la memoria. Para volver a usar la unidad virtual, reinicie AxCrypt y actívela en la configuración.</value>
+  </data>
 </root>

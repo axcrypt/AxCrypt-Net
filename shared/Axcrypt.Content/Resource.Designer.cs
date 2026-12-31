@@ -107172,6 +107172,24 @@ namespace AxCrypt.Content {
         }
 
         /// <summary>
+        ///   Looks up a localized string similar to The virtual drive stopped while AxCrypt was running, so it has been turned off. The changes you had saved are kept. If a document is still open in a program, save it in another folder now and then encrypt it. Decrypted files are now saved in the temporary folder on your disk instead of in memory. To use the virtual drive again, restart AxCrypt and turn it on in the settings..
+        /// </summary>
+        public static string VirtualDriveStoppedMessage {
+            get {
+                return ResourceManager.GetString("VirtualDriveStoppedMessage", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to The virtual drive stopped while AxCrypt was running, so it has been turned off. AxCrypt could not keep the latest changes in: {0}. If a document is still open in a program, save it in another folder now and then encrypt it. Decrypted files are now saved in the temporary folder on your disk instead of in memory. To use the virtual drive again, restart AxCrypt and turn it on in the settings..
+        /// </summary>
+        public static string VirtualDriveStoppedFilesLostMessage {
+            get {
+                return ResourceManager.GetString("VirtualDriveStoppedFilesLostMessage", resourceCulture);
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to By signing up to AxCrypt you agree to our &lt;a&gt;Terms &amp;amp; Conditions &lt;/a&gt;.
         /// </summary>
         public static string TermsAndConditionsLink {

@@ -36931,4 +36931,10 @@ AxCryptの使い方はとても簡単です。メインウィンドウから始�
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>仮想ドライブを起動できなかったため、オフにしました。復号化されたファイルは、メモリではなくディスク上の一時フォルダーに保存されます。仮想ドライブを再び使用するには、https://winfsp.dev/rel/ から最新の WinFsp をインストールして設定でオンにするか、support@axcrypt.net までお問い合わせください。</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>AxCrypt の実行中に仮想ドライブが停止したため、オフにしました。保存済みの変更は保持されています。文書がまだプログラムで開いている場合は、今すぐ別のフォルダーに保存してから暗号化してください。復号化されたファイルは、メモリではなくディスク上の一時フォルダーに保存されます。仮想ドライブを再び使用するには、AxCrypt を再起動して設定でオンにしてください。</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>AxCrypt の実行中に仮想ドライブが停止したため、オフにしました。次のファイルの最新の変更を保持できませんでした: {0}。文書がまだプログラムで開いている場合は、今すぐ別のフォルダーに保存してから暗号化してください。復号化されたファイルは、メモリではなくディスク上の一時フォルダーに保存されます。仮想ドライブを再び使用するには、AxCrypt を再起動して設定でオンにしてください。</value>
+  </data>
 </root>

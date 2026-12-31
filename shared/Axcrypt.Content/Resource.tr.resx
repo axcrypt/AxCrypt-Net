@@ -37379,4 +37379,10 @@ Daha fazla bilgi için Tamam&apos;ı tıklayarak bir web tarayıcısı aç ve in
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>Sanal sürücü başlatılamadığı için kapatıldı. Şifresi çözülen dosyalar artık bellek yerine diskinizdeki geçici klasöre kaydediliyor. Sanal sürücüyü yeniden kullanmak için https://winfsp.dev/rel/ adresinden en son WinFsp sürümünü yükleyip ayarlardan açın veya support@axcrypt.net ile iletişime geçin.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>Sanal sürücü AxCrypt çalışırken durduğu için kapatıldı. Kaydettiğiniz değişiklikler korundu. Bir belge hâlâ bir programda açıksa şimdi başka bir klasöre kaydedin ve ardından şifreleyin. Şifresi çözülen dosyalar artık bellek yerine diskinizdeki geçici klasöre kaydediliyor. Sanal sürücüyü yeniden kullanmak için AxCrypt’i yeniden başlatıp ayarlardan açın.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>Sanal sürücü AxCrypt çalışırken durduğu için kapatıldı. AxCrypt şu dosyalardaki son değişiklikleri koruyamadı: {0}. Bir belge hâlâ bir programda açıksa şimdi başka bir klasöre kaydedin ve ardından şifreleyin. Şifresi çözülen dosyalar artık bellek yerine diskinizdeki geçici klasöre kaydediliyor. Sanal sürücüyü yeniden kullanmak için AxCrypt’i yeniden başlatıp ayarlardan açın.</value>
+  </data>
 </root>
