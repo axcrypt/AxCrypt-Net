@@ -286,6 +286,34 @@ namespace AxCrypt.SecureDrive
             return STATUS_SUCCESS;
         }
 
+        /// <summary>
+        /// Called when a program opens an existing file to replace its content, which many programs do to save.
+        /// The new content follows in Write.
+        /// </summary>
+        public override int Overwrite(
+            object fileNode,
+            object fileDesc,
+            uint fileAttributes,
+            bool replaceFileAttributes,
+            ulong allocationSize,
+            out Fsp.Interop.FileInfo fileInfo)
+        {
+            const uint normal = (uint)System.IO.FileAttributes.Normal;
+            fileInfo = default;
+            var node = (MemNode)fileNode;
+
+            lock (_lock)
+            {
+                // "Normal" means no other attributes, so it cannot be combined with any.
+                uint attributes = (replaceFileAttributes ? fileAttributes : node.Attrs | fileAttributes) & ~normal;
+                node.Attrs = attributes == 0 ? normal : attributes;
+                node.Data = Array.Empty<byte>();
+                node.MTime = node.ChangeTime = (ulong)DateTime.UtcNow.ToFileTimeUtc();
+                Fill(node, ref fileInfo);
+            }
+            return STATUS_SUCCESS;
+        }
+
         public override int GetFileInfo(
             object fileNode,
             object fileDesc,
@@ -333,6 +361,19 @@ namespace AxCrypt.SecureDrive
 
             lock (_lock)
             {
+                // Windows writes memory-mapped files back in whole pages. Those writes must stay inside the
+                // file, or it grows with zeros up to the end of the page.
+                if (constrainedIo)
+                {
+                    long left = node.Data.LongLength - (long)offset;
+                    length = (uint)Math.Clamp(left, 0, length);
+                    if (length == 0)
+                    {
+                        Fill(node, ref fileInfo);
+                        return STATUS_SUCCESS;
+                    }
+                }
+
                 long off = writeToEndOfFile ? node.Data.LongLength : (long)offset;
                 long newSize = Math.Max(node.Data.LongLength, off + (long)length);
 
@@ -391,9 +432,20 @@ namespace AxCrypt.SecureDrive
         {
             fileInfo = default;
             var node = (MemNode)fileNode;
-            if (!setAllocationSize)
-                Array.Resize(ref node.Data, (int)newSize);
-            Fill(node, ref fileInfo);
+            lock (_lock)
+            {
+                // A file cannot be longer than its allocation, so a smaller allocation cuts the file. That is how
+                // Windows empties a file that a program opens with "truncate existing".
+                ulong oldSize = (ulong)node.Data.LongLength;
+                if (setAllocationSize ? newSize < oldSize : newSize != oldSize)
+                {
+                    Array.Resize(ref node.Data, (int)newSize);
+
+                    // AxCrypt compares this time to see that the file has changed and must be encrypted again.
+                    node.MTime = node.ChangeTime = (ulong)DateTime.UtcNow.ToFileTimeUtc();
+                }
+                Fill(node, ref fileInfo);
+            }
             return STATUS_SUCCESS;
         }
 
