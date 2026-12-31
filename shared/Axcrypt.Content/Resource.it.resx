@@ -20776,7 +20776,7 @@ il servizio personale diretto e il supporto sono in inglese.</value>
     <value>Sposta le tue cartelle qui per metterle al sicuro</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>In scadenza oggi</value>
+    <value>Da pagare oggi</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Nederlands (Olandese)</value>
@@ -23512,7 +23512,7 @@ Effettua il backup di tutti i tuoi file importanti - protetti e senza protezione
     <value>Prova gratuita di 14 giorni · Nessuna carta di credito richiesta · Cancella in qualsiasi momento</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>Prova gratuita di 14 giorni su piani a pagamento senza nessun addebito immediato.</value>
+    <value>Prova gratuita di 14 giorni sui piani a pagamento.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>Prova gratuita di 14 giorni — nessuna carta di credito richiesta</value>
@@ -29471,13 +29471,13 @@ un qualsiasi tipo di multifattore (app di autenticazione, e-mail e SMS).</value>
     <value>Nessun annuncio in questa categoria al momento.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Nessun accredito durante la prova</value>
+    <value>Verifica della carta di 0,50, rimborsata</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Al momento non sono disponibili provider cloud.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Nessuna carta di credito è richiesta · Per sempre libero</value>
+    <value>Nessuna carta di credito richiesta</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Sei Disconnesso. Clicca per Connetterti.</value>
@@ -34767,7 +34767,7 @@ Per andare alla pagina iniziale, clicca &lt;a href=&quot;{1}&quot;&gt;qui&lt;/a&
     <value>Risparmia {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Passi al piano Free. Non perderai mai l’accesso ai file esistenti. Su Windows, i file verranno nuovamente crittografati con AES-128 anziché AES-256. Su macOS e dispositivi mobili, potrai decrittografare e visualizzare i file, ma non potrai crittografarne di nuovi finché non rinnovi l’abbonamento.</value>
+    <value>Passi al piano Viewer. Non perderai mai l’accesso ai file esistenti: potrai ancora aprirli e decrittografarli. Per crittografare nuovi file, rinnova l’abbonamento.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>Cosa succede quando il mio abbonamento scade?</value>

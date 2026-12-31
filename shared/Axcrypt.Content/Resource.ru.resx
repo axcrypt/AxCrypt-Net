@@ -20667,7 +20667,7 @@ href=&apos;https://www. halcyon.ai/blog/verizon-dbir-shows-ransomware-involved-i
     <value>Оставьте папки здесь для безопасности</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>Срок сдачи – сегодня</value>
+    <value>К оплате сегодня</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Голландский</value>
@@ -23382,7 +23382,7 @@ href=&apos;https://www. halcyon.ai/blog/verizon-dbir-shows-ransomware-involved-i
     <value>14-дневный бесплатный пробный период · Кредитная карта не требуется · Отмените в любое время</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>14-дневная бесплатная пробная версия платных тарифных планов – сегодня с вашей карты не будет списана никакая сумма.</value>
+    <value>14-дневная бесплатная пробная версия платных тарифных планов.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14-дневный бесплатный пробный период – кредитная карта не требуется.</value>
@@ -29327,13 +29327,13 @@ SE-114 29 Стокгольм
     <value>В этой категории пока нет объявлений.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Бесплатно в течение пробного периода</value>
+    <value>Проверка карты на 0,50, сумма возвращается</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Сейчас нет доступных облачных провайдеров.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Кредитная карта не требуется · Бесплатно навсегда</value>
+    <value>Кредитная карта не требуется</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Вы выполнили Выход Из Системы. Нажмите для Входа В Систему.</value>
@@ -34606,7 +34606,7 @@ HubSpot — это интегрированное программное реш�
     <value>Сэкономите {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Вы возвращаетесь к бесплатному тарифу. Вы никогда не будете заблокированы для доступа к существующим файлам. В Windows файлы перешифровываются на AES-128 вместо AES-256. На macOS и мобильных устройствах можно расшифровывать и просматривать файлы, но не можете шифровать новые до продления.</value>
+    <value>Вы перейдёте на тариф «Просмотр». Вы никогда не потеряете доступ к своим файлам: их по-прежнему можно открывать и расшифровывать. Чтобы шифровать новые файлы, продлите подписку.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>Что произойдёт, когда моя подписка истечет?</value>

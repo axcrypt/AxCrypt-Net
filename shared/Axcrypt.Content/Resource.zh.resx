@@ -21506,7 +21506,7 @@
 </value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>今天到期</value>
+    <value>今日应付</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>荷兰语</value>
@@ -24742,7 +24742,7 @@
     <value>14 天免费试用 · 无需信用卡 · 随时取消</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>付费计划享14天免费试用，今天不会收取任何费用。</value>
+    <value>付费计划享14天免费试用。</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14 天免费试用，无需信用卡</value>
@@ -31106,14 +31106,14 @@ SE-114 29 斯德哥尔摩
 </value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>试用期间不收费</value>
+    <value>0.50 银行卡验证，将退还</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>当前没有可用的云服务提供商。
 </value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>无需信用卡 · 永久免费</value>
+    <value>无需信用卡</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>你被注销了。 点击登录。</value>
@@ -36730,7 +36730,7 @@ HubSpot 是一个集成的软件解决方案，我们通过它实现在线营销
     <value>保存{0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>您将降级为免费版。您绝不会被锁在已有文件之外。在 Windows 上，文件将改用 AES-128 而非 AES-256 重新加密。在 macOS 和移动端，您仍可解密和查看文件，但在续订之前无法加密新文件。</value>
+    <value>您将转为 Viewer 计划。您绝不会失去对现有文件的访问权限：您仍可打开和解密这些文件。如需加密新文件，请续订。</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>我的订阅到期后会怎样？</value>

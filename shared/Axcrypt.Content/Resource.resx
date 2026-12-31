@@ -23683,7 +23683,7 @@ We're sad to see you go and hope you enjoyed your time with AxCrypt!</value>
     <value>14-day free trial · No credit card required · Cancel anytime</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>14-day free trial on paid plans &amp; no card charged today.</value>
+    <value>14-day free trial on paid plans.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14-day free trial — no credit card required</value>
@@ -29639,13 +29639,13 @@ an any multifactor type(Authenticator app, Email and SMS).</value>
     <value>No announcements in this category yet.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>No charge during trial</value>
+    <value>0.50 card check, refunded</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>No cloud providers available right now.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>No credit card required · Free forever</value>
+    <value>No credit card required</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>You are Signed Out. Click to Sign In.</value>
@@ -35520,7 +35520,7 @@ To go to the start page, click &lt;a href="{1}"&gt;here&lt;/a&gt;.</value>
     <value>Save {0}%</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>You fall back to the Free plan. You will never be locked out of your existing files. On Windows, files will re-encrypt at AES-128 instead of AES-256. On macOS and mobile, you can decrypt and view files but cannot encrypt new ones until you renew.</value>
+    <value>You move to the Viewer plan. You will never be locked out of your existing files: you can still open and decrypt them. To encrypt new files, renew your subscription.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>What happens when my subscription expires?</value>

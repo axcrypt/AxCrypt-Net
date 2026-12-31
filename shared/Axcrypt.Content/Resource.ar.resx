@@ -21033,7 +21033,7 @@ BitLocker
     <value>أفلت المجلدات هنا لتأمينها</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>مستحق اليوم</value>
+    <value>المستحق اليوم</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Nederlands (الهولندية)</value>
@@ -23781,7 +23781,7 @@ BitLocker
     <value>تجربة مجانية لمدة 14 يومًا · لا حاجة إلى بطاقة ائتمانية · يمكنك الإلغاء في أي وقت</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>تجربة مجانية لمدة 14 يومًا على الخطط المدفوعة ولا تُفرض رسوم على بطاقتك اليوم.</value>
+    <value>تجربة مجانية لمدة 14 يومًا على الخطط المدفوعة.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>تجربة مجانية لمدة 14 يومًا — لا حاجة إلى بطاقة ائتمانية</value>
@@ -29778,13 +29778,13 @@ SE-114 29 ستوكهولم
     <value>لا توجد إعلانات في هذه الفئة حتى الآن.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>لا توجد رسوم خلال الفترة التجريبية</value>
+    <value>التحقق من البطاقة بمبلغ 0.50، ويُسترد</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>لا يتوفر أي مزودي خدمات سحابية حالياً.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>لا يُطلب بطاقة ائتمان · مجاني إلى الأبد</value>
+    <value>لا يُطلب بطاقة ائتمان</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>لقد تم تسجيل خروجك. انقر لتسجيل الدخول.</value>
@@ -35100,7 +35100,7 @@ SE-114 29 ستوكهولم
     <value>وفر {0}٪</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>ستنتقل إلى الخطة المجانية. ولن تُحرم أبدًا من الوصول إلى ملفاتك الحالية. على نظام نوافذ، ستتم إعادة تشفير الملفات باستخدام معيار AES-128 بدلًا من AES-256. أما على نظامي macOS والأجهزة المحمولة، فيمكنك فك تشفير الملفات وعرضها، ولكن لن تتمكن من تشفير ملفات جديدة حتى تجدّد اشتراكك.</value>
+    <value>ستنتقل إلى خطة العارض. ولن تُحرم أبدًا من الوصول إلى ملفاتك الحالية: لا يزال بإمكانك فتحها وفك تشفيرها. لتشفير ملفات جديدة، جدّد اشتراكك.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>ماذا يحدث عند انتهاء اشتراكي؟</value>

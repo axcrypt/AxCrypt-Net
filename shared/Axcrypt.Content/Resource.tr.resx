@@ -20956,7 +20956,7 @@ Yollarımızın ayrılmasına üzülsek de AxCrypt&apos;te geçirdiğin zamandan
     <value>Güvenli olmak için buraya klasörleri bırakın</value>
   </data>
   <data name="DueTodayLabel" xml:space="preserve">
-    <value>Bugün teslim tarihi</value>
+    <value>Bugün ödenecek</value>
   </data>
   <data name="DutchLanguageSelection" xml:space="preserve">
     <value>Hollanda (Hollandaca)</value>
@@ -23679,7 +23679,7 @@ href=&apos;https://account.axcrypt.net/en/Home/Login&apos;&gt;AxCrypt ID&apos;m&
     <value>14 günlük ücretsiz deneme · Kredi kartı gerekmiyor · İstediğiniz zaman iptal edin</value>
   </data>
   <data name="FourteenDayFreeTrialNoCardChargedTodayMessage" xml:space="preserve">
-    <value>Ücretli planlarda 14 günlük ücretsiz deneme ve bugün kart ücreti yok.</value>
+    <value>Ücretli planlarda 14 günlük ücretsiz deneme.</value>
   </data>
   <data name="FourteenDayFreeTrialText" xml:space="preserve">
     <value>14 günlük ücretsiz deneme — kredi kartı gerektirmiyor</value>
@@ -29693,13 +29693,13 @@ herhangi bir çok faktörlü türde (Authenticator uygulaması, E-posta ve SMS).
     <value>Bu kategoride henüz bir duyuru yok.</value>
   </data>
   <data name="NoChargeDuringTrialMessage" xml:space="preserve">
-    <value>Duruşma sırasında suçlama yok</value>
+    <value>0,50 tutarında kart doğrulaması, iade edilir</value>
   </data>
   <data name="NoCloudServicesText" xml:space="preserve">
     <value>Şu anda bulut sağlayıcısı yok.</value>
   </data>
   <data name="NoCreditCardRequiredFreeForeverMessage" xml:space="preserve">
-    <value>Kredi kartı gerekmiyor · Sonsuza dek özgür</value>
+    <value>Kredi kartı gerekmez</value>
   </data>
   <data name="NoDefaultEncryptionKeySetToolTip" xml:space="preserve">
     <value>Oturumun kapalı. Oturum açmak için tıkla.</value>
@@ -35053,7 +35053,7 @@ Anasayfaya gitmek için &lt;a href=&quot;{1}&quot;&gt;buraya&lt;/a&gt; tıkla.</
     <value>%{0} Tasarruf</value>
   </data>
   <data name="SubscriptionExpirationDescription" xml:space="preserve">
-    <value>Ücretsiz plana geri dönüyorsunuz. Mevcut dosyalarınızdan asla kilitlenmeyeceksiniz. Windows&apos;ta dosyalar AES-256 yerine AES-128&apos;de yeniden şifreleniyor. macOS ve mobilde dosyaları şifre edip görebilirsiniz ama yenilemeden yeni dosyaları şifreleyemezsiniz.</value>
+    <value>Görüntüleyici planına geçersiniz. Mevcut dosyalarınıza erişiminizi asla kaybetmezsiniz: onları açmaya ve şifrelerini çözmeye devam edebilirsiniz. Yeni dosyaları şifrelemek için aboneliğinizi yenileyin.</value>
   </data>
   <data name="SubscriptionExpirationQuestion" xml:space="preserve">
     <value>Aboneliğim süresi dolduğunda ne olacak?</value>
