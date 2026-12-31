@@ -37618,4 +37618,10 @@ i %TEMP%.</value>
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>Den virtuella enheten kunde inte starta och har därför stängts av. Dekrypterade filer sparas nu i den tillfälliga mappen på disken i stället för i minnet. Installera senaste WinFsp från https://winfsp.dev/rel/ och slå på den virtuella enheten i inställningarna om du vill använda den igen, eller kontakta support@axcrypt.net.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>Den virtuella enheten stoppades medan AxCrypt var igång och har därför stängts av. Ändringarna som du hade sparat finns kvar. Om ett dokument fortfarande är öppet i ett program, spara det nu i en annan mapp och kryptera det sedan. Dekrypterade filer sparas nu i den tillfälliga mappen på disken i stället för i minnet. Starta om AxCrypt och slå på den virtuella enheten i inställningarna om du vill använda den igen.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>Den virtuella enheten stoppades medan AxCrypt var igång och har därför stängts av. AxCrypt kunde inte behålla de senaste ändringarna i: {0}. Om ett dokument fortfarande är öppet i ett program, spara det nu i en annan mapp och kryptera det sedan. Dekrypterade filer sparas nu i den tillfälliga mappen på disken i stället för i minnet. Starta om AxCrypt och slå på den virtuella enheten i inställningarna om du vill använda den igen.</value>
+  </data>
 </root>

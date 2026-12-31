@@ -37240,4 +37240,10 @@ sans invite. Par défaut, l&apos;interface utilisateur et les invites sont suppr
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>Le lecteur virtuel n’a pas pu démarrer et a donc été désactivé. Les fichiers déchiffrés sont maintenant enregistrés dans le dossier temporaire de votre disque au lieu de la mémoire. Pour utiliser à nouveau le lecteur virtuel, installez la dernière version de WinFsp depuis https://winfsp.dev/rel/ et activez-le dans les paramètres, ou contactez support@axcrypt.net.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>Le lecteur virtuel s’est arrêté pendant qu’AxCrypt était en cours d’exécution et a donc été désactivé. Les modifications que vous aviez enregistrées sont conservées. Si un document est encore ouvert dans un programme, enregistrez-le maintenant dans un autre dossier, puis chiffrez-le. Les fichiers déchiffrés sont maintenant enregistrés dans le dossier temporaire de votre disque au lieu de la mémoire. Pour utiliser à nouveau le lecteur virtuel, redémarrez AxCrypt et activez-le dans les paramètres.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>Le lecteur virtuel s’est arrêté pendant qu’AxCrypt était en cours d’exécution et a donc été désactivé. AxCrypt n’a pas pu conserver les dernières modifications de : {0}. Si un document est encore ouvert dans un programme, enregistrez-le maintenant dans un autre dossier, puis chiffrez-le. Les fichiers déchiffrés sont maintenant enregistrés dans le dossier temporaire de votre disque au lieu de la mémoire. Pour utiliser à nouveau le lecteur virtuel, redémarrez AxCrypt et activez-le dans les paramètres.</value>
+  </data>
 </root>

@@ -39132,4 +39132,10 @@ AxCrypt团队</value>
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>虚拟驱动器无法启动，因此已关闭。解密后的文件现在保存在磁盘上的临时文件夹中，而不是内存中。如需再次使用虚拟驱动器，请从 https://winfsp.dev/rel/ 安装最新版 WinFsp 并在设置中将其打开，或联系 support@axcrypt.net。</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>虚拟驱动器在 AxCrypt 运行时停止，因此已关闭。您已保存的更改仍然保留。如果文档仍在某个程序中打开，请立即将其保存到其他文件夹，然后加密。解密后的文件现在保存在磁盘上的临时文件夹中，而不是内存中。如需再次使用虚拟驱动器，请重新启动 AxCrypt 并在设置中将其打开。</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>虚拟驱动器在 AxCrypt 运行时停止，因此已关闭。AxCrypt 无法保留以下文件的最新更改：{0}。如果文档仍在某个程序中打开，请立即将其保存到其他文件夹，然后加密。解密后的文件现在保存在磁盘上的临时文件夹中，而不是内存中。如需再次使用虚拟驱动器，请重新启动 AxCrypt 并在设置中将其打开。</value>
+  </data>
 </root>

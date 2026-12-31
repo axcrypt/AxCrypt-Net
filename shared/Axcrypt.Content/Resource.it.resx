@@ -37101,4 +37101,10 @@ crea una copia locale del contenuto della cartella. Installa è l&apos;azione pr
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>Non è stato possibile avviare l’unità virtuale, che è stata quindi disattivata. I file decrittografati vengono ora salvati nella cartella temporanea sul disco anziché in memoria. Per usare di nuovo l’unità virtuale, installa l’ultima versione di WinFsp da https://winfsp.dev/rel/ e attivala nelle impostazioni, oppure contatta support@axcrypt.net.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>L’unità virtuale si è arrestata mentre AxCrypt era in esecuzione ed è stata quindi disattivata. Le modifiche che avevi salvato sono state conservate. Se un documento è ancora aperto in un programma, salvalo ora in un’altra cartella e poi crittografalo. I file decrittografati vengono ora salvati nella cartella temporanea sul disco anziché in memoria. Per usare di nuovo l’unità virtuale, riavvia AxCrypt e attivala nelle impostazioni.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>L’unità virtuale si è arrestata mentre AxCrypt era in esecuzione ed è stata quindi disattivata. AxCrypt non è riuscito a conservare le ultime modifiche in: {0}. Se un documento è ancora aperto in un programma, salvalo ora in un’altra cartella e poi crittografalo. I file decrittografati vengono ora salvati nella cartella temporanea sul disco anziché in memoria. Per usare di nuovo l’unità virtuale, riavvia AxCrypt e attivala nelle impostazioni.</value>
+  </data>
 </root>

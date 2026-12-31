@@ -36959,4 +36959,10 @@ Für mehr Informationen klicken Sie auf OK um einen Webbrowser zu unserer Websit
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>Das virtuelle Laufwerk konnte nicht gestartet werden und wurde deshalb ausgeschaltet. Entschlüsselte Dateien werden jetzt im temporären Ordner auf deiner Festplatte statt im Arbeitsspeicher gespeichert. Um das virtuelle Laufwerk wieder zu verwenden, installiere die neueste Version von WinFsp von https://winfsp.dev/rel/ und schalte es in den Einstellungen ein, oder wende dich an support@axcrypt.net.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>Das virtuelle Laufwerk wurde beendet, während AxCrypt lief, und ist deshalb jetzt ausgeschaltet. Die Änderungen, die du gespeichert hattest, bleiben erhalten. Wenn ein Dokument noch in einem Programm geöffnet ist, speichere es jetzt in einem anderen Ordner und verschlüssele es danach. Entschlüsselte Dateien werden jetzt im temporären Ordner auf deiner Festplatte statt im Arbeitsspeicher gespeichert. Um das virtuelle Laufwerk wieder zu verwenden, starte AxCrypt neu und schalte es in den Einstellungen ein.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>Das virtuelle Laufwerk wurde beendet, während AxCrypt lief, und ist deshalb jetzt ausgeschaltet. AxCrypt konnte die letzten Änderungen in diesen Dateien nicht erhalten: {0}. Wenn ein Dokument noch in einem Programm geöffnet ist, speichere es jetzt in einem anderen Ordner und verschlüssele es danach. Entschlüsselte Dateien werden jetzt im temporären Ordner auf deiner Festplatte statt im Arbeitsspeicher gespeichert. Um das virtuelle Laufwerk wieder zu verwenden, starte AxCrypt neu und schalte es in den Einstellungen ein.</value>
+  </data>
 </root>

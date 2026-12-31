@@ -37068,4 +37068,10 @@ AxCrypt사용은 매우 쉽습니다. 매인 윈도우 창으로 시작하거나
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>가상 드라이브를 시작할 수 없어 꺼졌습니다. 이제 복호화된 파일은 메모리가 아닌 디스크의 임시 폴더에 저장됩니다. 가상 드라이브를 다시 사용하려면 https://winfsp.dev/rel/ 에서 최신 WinFsp를 설치한 후 설정에서 켜거나 support@axcrypt.net 으로 문의하세요.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>AxCrypt 실행 중에 가상 드라이브가 중지되어 꺼졌습니다. 저장한 변경 내용은 유지됩니다. 문서가 아직 프로그램에서 열려 있으면 지금 다른 폴더에 저장한 다음 암호화하세요. 이제 복호화된 파일은 메모리가 아닌 디스크의 임시 폴더에 저장됩니다. 가상 드라이브를 다시 사용하려면 AxCrypt를 다시 시작하고 설정에서 켜세요.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>AxCrypt 실행 중에 가상 드라이브가 중지되어 꺼졌습니다. 다음 파일의 최신 변경 내용을 유지하지 못했습니다: {0}. 문서가 아직 프로그램에서 열려 있으면 지금 다른 폴더에 저장한 다음 암호화하세요. 이제 복호화된 파일은 메모리가 아닌 디스크의 임시 폴더에 저장됩니다. 가상 드라이브를 다시 사용하려면 AxCrypt를 다시 시작하고 설정에서 켜세요.</value>
+  </data>
 </root>

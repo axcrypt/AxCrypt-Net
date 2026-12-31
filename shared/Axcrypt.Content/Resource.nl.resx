@@ -37108,4 +37108,10 @@ creëer een compleet lokale kopie van de bundel in de directory. Installeren is 
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>De virtuele schijf kon niet worden gestart en is daarom uitgeschakeld. Ontsleutelde bestanden worden nu opgeslagen in de tijdelijke map op uw schijf in plaats van in het geheugen. Installeer de nieuwste versie van WinFsp via https://winfsp.dev/rel/ en schakel de virtuele schijf in bij de instellingen om deze weer te gebruiken, of neem contact op met support@axcrypt.net.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>De virtuele schijf is gestopt terwijl AxCrypt actief was en is daarom uitgeschakeld. De wijzigingen die u had opgeslagen, zijn bewaard. Als een document nog in een programma is geopend, sla het dan nu op in een andere map en versleutel het daarna. Ontsleutelde bestanden worden nu opgeslagen in de tijdelijke map op uw schijf in plaats van in het geheugen. Start AxCrypt opnieuw en schakel de virtuele schijf in bij de instellingen om deze weer te gebruiken.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>De virtuele schijf is gestopt terwijl AxCrypt actief was en is daarom uitgeschakeld. AxCrypt kon de laatste wijzigingen niet bewaren in: {0}. Als een document nog in een programma is geopend, sla het dan nu op in een andere map en versleutel het daarna. Ontsleutelde bestanden worden nu opgeslagen in de tijdelijke map op uw schijf in plaats van in het geheugen. Start AxCrypt opnieuw en schakel de virtuele schijf in bij de instellingen om deze weer te gebruiken.</value>
+  </data>
 </root>

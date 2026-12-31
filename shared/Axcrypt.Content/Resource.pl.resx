@@ -36944,4 +36944,10 @@ ani komunikatów. Domyślnie wyświetlany jest interfejs użytkownika i wszystki
   <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
     <value>Nie udało się uruchomić dysku wirtualnego, dlatego został wyłączony. Odszyfrowane pliki są teraz zapisywane w folderze tymczasowym na dysku zamiast w pamięci. Aby ponownie korzystać z dysku wirtualnego, zainstaluj najnowszą wersję WinFsp ze strony https://winfsp.dev/rel/ i włącz go w ustawieniach lub skontaktuj się z support@axcrypt.net.</value>
   </data>
+  <data name="VirtualDriveStoppedMessage" xml:space="preserve">
+    <value>Dysk wirtualny zatrzymał się podczas działania AxCrypt, dlatego został wyłączony. Zapisane wcześniej zmiany zostały zachowane. Jeśli dokument jest nadal otwarty w programie, zapisz go teraz w innym folderze, a następnie zaszyfruj. Odszyfrowane pliki są teraz zapisywane w folderze tymczasowym na dysku zamiast w pamięci. Aby ponownie korzystać z dysku wirtualnego, uruchom ponownie AxCrypt i włącz go w ustawieniach.</value>
+  </data>
+  <data name="VirtualDriveStoppedFilesLostMessage" xml:space="preserve">
+    <value>Dysk wirtualny zatrzymał się podczas działania AxCrypt, dlatego został wyłączony. AxCrypt nie mógł zachować ostatnich zmian w: {0}. Jeśli dokument jest nadal otwarty w programie, zapisz go teraz w innym folderze, a następnie zaszyfruj. Odszyfrowane pliki są teraz zapisywane w folderze tymczasowym na dysku zamiast w pamięci. Aby ponownie korzystać z dysku wirtualnego, uruchom ponownie AxCrypt i włącz go w ustawieniach.</value>
+  </data>
 </root>

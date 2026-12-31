@@ -106,6 +106,25 @@ namespace AxCrypt.Core.Session
             Status = status;
         }
 
+        /// <summary>
+        /// The same file, with its decrypted copy moved to another place.
+        /// </summary>
+        public ActiveFile(ActiveFile activeFile, IDataStore decryptedFileInfo, ActiveFileStatus status)
+        {
+            if (activeFile == null)
+            {
+                throw new ArgumentNullException("activeFile");
+            }
+            if (decryptedFileInfo == null)
+            {
+                throw new ArgumentNullException("decryptedFileInfo");
+            }
+
+            Initialize(activeFile);
+            DecryptedFileInfo = New<IDataStore>(decryptedFileInfo.FullName);
+            Status = status;
+        }
+
         public ActiveFile(ActiveFile activeFile, Guid cryptoId)
         {
             if (activeFile == null)
