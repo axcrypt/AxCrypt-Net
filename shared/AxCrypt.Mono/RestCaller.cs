@@ -65,6 +65,8 @@ namespace AxCrypt.Mono
 
             if (!New<IInternetState>().Connected)
             {
+                // No network: go offline, as the exception's constructor used to do.
+                New<AxCryptOnlineState>().IsOnline = false;
                 throw new OfflineApiException(ExceptionMessage("Internet Unavailable", request));
             }
 
@@ -94,15 +96,23 @@ namespace AxCrypt.Mono
             }
             catch (TaskCanceledException tcex)
             {
-                throw new OfflineApiException(ExceptionMessage("Offline", request), tcex);
+                // HttpClient timed out: the server is slow, not the network. The caller decides whether to go
+                // offline (ApiCaller only does so after repeated timeouts).
+                throw OfflineApiException.Timeout(ExceptionMessage("Timeout", request), tcex);
+            }
+            catch (WebException wex) when (wex.Status == WebExceptionStatus.Timeout)
+            {
+                throw OfflineApiException.Timeout(ExceptionMessage("Timeout", request), wex);
             }
             catch (WebException wex)
             {
+                New<AxCryptOnlineState>().IsOnline = false;
                 throw new OfflineApiException(ExceptionMessage("Offline", request), wex);
             }
             catch (HttpRequestException hrex)
             {
                 New<IInternetState>().Clear();
+                New<AxCryptOnlineState>().IsOnline = false;
                 throw new OfflineApiException(ExceptionMessage("Offline", request), hrex);
             }
         }
