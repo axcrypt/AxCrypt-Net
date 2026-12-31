@@ -40,6 +40,8 @@ namespace AxCrypt.Core.StoreApi
 
         Task<AxCrypt.Abstractions.Rest.RestResponse> GetPaymentLogsMetricsAsync(RequestOptions requestOptions);
 
+        Task<AxCrypt.Abstractions.Rest.RestResponse> GetPayPalLogsMetricsAsync(RequestOptions requestOptions);
+
         Task<AxCrypt.Abstractions.Rest.RestResponse> GetAggregatedStatsAsync(RequestOptions requestOptions);
 
         Task<AxCrypt.Abstractions.Rest.RestResponse> GetMonthlyUsersStatsAsync(string userEmail);
