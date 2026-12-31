@@ -37098,4 +37098,7 @@ crea una copia locale del contenuto della cartella. Installa è l&apos;azione pr
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Sicurezza a conoscenza zero</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>Non è stato possibile avviare l’unità virtuale, che è stata quindi disattivata. I file decrittografati vengono ora salvati nella cartella temporanea sul disco anziché in memoria. Per usare di nuovo l’unità virtuale, installa l’ultima versione di WinFsp da https://winfsp.dev/rel/ e attivala nelle impostazioni, oppure contatta support@axcrypt.net.</value>
+  </data>
 </root>

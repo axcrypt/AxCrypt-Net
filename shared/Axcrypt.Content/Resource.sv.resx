@@ -37615,4 +37615,7 @@ i %TEMP%.</value>
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Säkerhet utan förkunskapskrav</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>Den virtuella enheten kunde inte starta och har därför stängts av. Dekrypterade filer sparas nu i den tillfälliga mappen på disken i stället för i minnet. Installera senaste WinFsp från https://winfsp.dev/rel/ och slå på den virtuella enheten i inställningarna om du vill använda den igen, eller kontakta support@axcrypt.net.</value>
+  </data>
 </root>

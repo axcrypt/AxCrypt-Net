@@ -36956,4 +36956,7 @@ Für mehr Informationen klicken Sie auf OK um einen Webbrowser zu unserer Websit
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Zero-Knowledge-Sicherheit</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>Das virtuelle Laufwerk konnte nicht gestartet werden und wurde deshalb ausgeschaltet. Entschlüsselte Dateien werden jetzt im temporären Ordner auf deiner Festplatte statt im Arbeitsspeicher gespeichert. Um das virtuelle Laufwerk wieder zu verwenden, installiere die neueste Version von WinFsp von https://winfsp.dev/rel/ und schalte es in den Einstellungen ein, oder wende dich an support@axcrypt.net.</value>
+  </data>
 </root>

@@ -39129,4 +39129,7 @@ AxCrypt团队</value>
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>零知识安全保护</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>虚拟驱动器无法启动，因此已关闭。解密后的文件现在保存在磁盘上的临时文件夹中，而不是内存中。如需再次使用虚拟驱动器，请从 https://winfsp.dev/rel/ 安装最新版 WinFsp 并在设置中将其打开，或联系 support@axcrypt.net。</value>
+  </data>
 </root>

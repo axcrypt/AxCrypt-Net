@@ -37376,4 +37376,7 @@ Daha fazla bilgi için Tamam&apos;ı tıklayarak bir web tarayıcısı aç ve in
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Sıfır bilgi güvenliği</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>Sanal sürücü başlatılamadığı için kapatıldı. Şifresi çözülen dosyalar artık bellek yerine diskinizdeki geçici klasöre kaydediliyor. Sanal sürücüyü yeniden kullanmak için https://winfsp.dev/rel/ adresinden en son WinFsp sürümünü yükleyip ayarlardan açın veya support@axcrypt.net ile iletişime geçin.</value>
+  </data>
 </root>

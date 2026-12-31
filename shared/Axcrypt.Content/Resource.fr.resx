@@ -37237,4 +37237,7 @@ sans invite. Par défaut, l&apos;interface utilisateur et les invites sont suppr
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Le système de sécurité à Zéro-connaissance</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>Le lecteur virtuel n’a pas pu démarrer et a donc été désactivé. Les fichiers déchiffrés sont maintenant enregistrés dans le dossier temporaire de votre disque au lieu de la mémoire. Pour utiliser à nouveau le lecteur virtuel, installez la dernière version de WinFsp depuis https://winfsp.dev/rel/ et activez-le dans les paramètres, ou contactez support@axcrypt.net.</value>
+  </data>
 </root>

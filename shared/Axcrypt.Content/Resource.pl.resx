@@ -36941,4 +36941,7 @@ ani komunikatów. Domyślnie wyświetlany jest interfejs użytkownika i wszystki
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Bezpieczeństwo zerowej wiedzy</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>Nie udało się uruchomić dysku wirtualnego, dlatego został wyłączony. Odszyfrowane pliki są teraz zapisywane w folderze tymczasowym na dysku zamiast w pamięci. Aby ponownie korzystać z dysku wirtualnego, zainstaluj najnowszą wersję WinFsp ze strony https://winfsp.dev/rel/ i włącz go w ustawieniach lub skontaktuj się z support@axcrypt.net.</value>
+  </data>
 </root>

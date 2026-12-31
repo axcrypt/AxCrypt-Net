@@ -36928,4 +36928,7 @@ AxCryptの使い方はとても簡単です。メインウィンドウから始�
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>ゼロナレッジセキュリティ</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>仮想ドライブを起動できなかったため、オフにしました。復号化されたファイルは、メモリではなくディスク上の一時フォルダーに保存されます。仮想ドライブを再び使用するには、https://winfsp.dev/rel/ から最新の WinFsp をインストールして設定でオンにするか、support@axcrypt.net までお問い合わせください。</value>
+  </data>
 </root>

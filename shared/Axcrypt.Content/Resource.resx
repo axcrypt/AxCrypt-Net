@@ -35796,6 +35796,9 @@ Please visit our &lt;a href="{0}"&gt;community support&lt;/a&gt;.</value>
   <data name="WinFspRequiredMessage" xml:space="preserve">
     <value>AxCrypt needs WinFsp installed to keep temporary files in memory. Install it from https://winfsp.dev/rel/ and then turn this option on again. Open the download page now?</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>The virtual drive could not start, so it has been turned off. Decrypted files are now saved in the temporary folder on your disk instead of in memory. To use the virtual drive again, install the latest WinFsp from https://winfsp.dev/rel/ and turn it on in the settings, or contact support@axcrypt.net.</value>
+  </data>
   <data name="TermsAndConditionsLink" xml:space="preserve">
     <value>By signing up to AxCrypt you agree to our &lt;a&gt;Terms &amp;amp; Conditions &lt;/a&gt;</value>
   </data>

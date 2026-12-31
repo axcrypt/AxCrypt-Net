@@ -36961,4 +36961,7 @@ Para más información, haz clic en OK para abrir nuestra página web en un expl
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>Seguridad de conocimiento cero</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>La unidad virtual no se pudo iniciar, por lo que se ha desactivado. Los archivos descifrados se guardan ahora en la carpeta temporal del disco en lugar de en la memoria. Para volver a usar la unidad virtual, instale la última versión de WinFsp desde https://winfsp.dev/rel/ y actívela en la configuración, o escriba a support@axcrypt.net.</value>
+  </data>
 </root>

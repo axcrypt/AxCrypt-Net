@@ -36923,4 +36923,7 @@ AxCrypt பயன்படுத்துவது மிகவும் எள�
   <data name="ZeroknowledgeLinkLabel" xml:space="preserve">
     <value>சுழித்தெரிவு பாதுகாப்பு</value>
   </data>
+  <data name="VirtualDriveTurnedOffMessage" xml:space="preserve">
+    <value>மெய்நிகர் இயக்ககத்தைத் தொடங்க முடியவில்லை, எனவே அது முடக்கப்பட்டது. மறைகுறியாக்கம் நீக்கப்பட்ட கோப்புகள் இப்போது நினைவகத்திற்குப் பதிலாக உங்கள் வட்டிலுள்ள தற்காலிகக் கோப்புறையில் சேமிக்கப்படுகின்றன. மெய்நிகர் இயக்ககத்தை மீண்டும் பயன்படுத்த, https://winfsp.dev/rel/ இலிருந்து சமீபத்திய WinFsp ஐ நிறுவி அமைப்புகளில் இயக்கவும், அல்லது support@axcrypt.net ஐத் தொடர்பு கொள்ளவும்.</value>
+  </data>
 </root>
