@@ -159,6 +159,24 @@ namespace AxCrypt.Core.SecuredMessenger
 
         public bool IsSelected { get; set; }
 
+        /// <summary>The topic's subject as stored by the server, still encrypted. Empty for older messages.</summary>
+        public string EncryptedSubject { get; set; } = string.Empty;
+
+        /// <summary>The Business group of a group conversation; 0 for one-to-one conversations.</summary>
+        public long GroupId { get; set; }
+
+        /// <summary>The Business group's current name, as the server reports it.</summary>
+        public string GroupName { get; set; } = string.Empty;
+
+        /// <summary>On a conversation list row: messages in the conversation received and not read yet.</summary>
+        public int UnreadCount { get; set; }
+
+        /// <summary>On a conversation list row: messages in the conversation; 0 when the server didn't say.</summary>
+        public int MessageCount { get; set; }
+
+        /// <summary>On a conversation list row: who wrote the newest message; empty when the server didn't say.</summary>
+        public string LatestSender { get; set; } = string.Empty;
+
         #region IEquatable<Message> Members
 
         public bool Equals(SecuredMessage other)
