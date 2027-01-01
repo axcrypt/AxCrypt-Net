@@ -11,7 +11,7 @@ namespace AxCrypt.Core.StoreApi
     {
         Task<UserApiModel> GetUserAsync(string userEmail);
 
-        //Task<bool> CreateUserAsync(UserApiModel user);
+        Task<long> GetUserIdAsync(string userEmail);
 
         Task<bool> UpdateUserAsync(UserApiModel user);
 
@@ -19,22 +19,9 @@ namespace AxCrypt.Core.StoreApi
 
         Task<bool> UpdateArchiveUserAsync(string fromUser, string toUser);
 
-        //Task<bool> UpdateIsApprovedAsync(UserApiModel userApiModel);
-
-
         Task<UserApiModel> CreateAsync(UserApiModel userApiModel);
 
-        //Task<bool> UpdateAsync(string userEmail, UserApiModel secret);
-
         Task<UserApiModel> GetUserDetailsAsync(string userEmail);
-
-        // Task<bool> DeleteAsync(string userEmail);
-
-        //Task<bool> UpdateArchiveUserAsync(string oldUserEmail, string newUserEmail);
-
-        //Task<bool> MigrateUserAsync(UserApiModel userApiModel);
-
-        //Task<UserApiModel> GetUserAsync(string userEmail);
 
         Task<bool> UpdateUserActivateIfPendingEmailChangeAsync(UserApiModel userApiModel);
 
